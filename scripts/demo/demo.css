@@ -88,21 +88,51 @@
 .demo-local-cta-text span { font-size: 13px; color: var(--text-dim); line-height: 1.5; }
 .demo-readonly-panel .select:disabled { opacity: .72; cursor: not-allowed; }
 
+/* Acción secundaria bajo la tarjeta principal (demo de un solo libro) */
+.demo-home-actions { display: flex; justify-content: flex-start; margin: -4px 0 6px; }
+.demo-home-actions .btn { color: var(--text-faint); padding-left: 4px; }
+.demo-home-actions .btn:hover { color: var(--text); }
+
 /* ─────────────────────────── Responsive ─────────────────────────── */
 @media (max-width: 720px) {
   .demo-cols { grid-template-columns: 1fr; }
 }
 @media (max-width: 600px) {
-  .demo-banner { padding: 12px 13px; gap: 10px; border-radius: 16px; margin-bottom: 16px; }
-  .demo-banner-icon { width: 34px; height: 34px; border-radius: 10px; }
-  .demo-banner-text { flex-basis: calc(100% - 48px); }
-  .demo-banner-title { font-size: 13.5px; }
-  .demo-banner-sub { font-size: 12px; }
-  .demo-banner-actions { width: 100%; }
-  .demo-banner-actions .btn { flex: 1 1 0; padding-left: 8px; padding-right: 8px; }
+  .demo-banner { padding: 10px 12px; gap: 8px 10px; border-radius: 14px; margin-bottom: 14px; align-items: flex-start; }
+  .demo-banner-icon { display: none; }
+  .demo-banner-text { flex: 1 1 100%; min-width: 0; gap: 2px; }
+  .demo-banner-title { font-size: 13px; gap: 6px; line-height: 1.25; }
+  .demo-badge { font-size: 9.5px; padding: 2px 7px; }
+  .demo-banner-sub { display: none; }
+  .demo-banner-actions { width: 100%; gap: 6px; flex-wrap: nowrap; }
+  .demo-banner-actions .btn { flex: 1 1 0; min-height: 36px; padding: 7px 10px; font-size: 12.5px; }
   .demo-modal .modal-foot .btn { flex: 1 1 auto; }
-  .demo-book-note { align-items: flex-start; }
-  .demo-book-note .btn { width: 100%; }
+  .demo-book-note { align-items: flex-start; padding: 9px 11px; font-size: 12px; gap: 8px; }
+  .demo-book-note .btn { display: none; }
   .demo-local-cta { padding: 14px; }
   .demo-local-cta .btn { width: 100%; }
+
+  /* Home más limpia en móvil (demo de un solo libro) */
+  .demo-mode .lib-hero { margin-bottom: 14px; gap: 4px; }
+  .demo-mode .lib-hero .eyebrow { font-size: 11px; margin-bottom: 0; }
+  .demo-mode .lib-hero .page-title { font-size: 28px; line-height: 1.1; }
+  .demo-mode .lib-hero .page-sub { font-size: 13px; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .demo-mode .continue-card { padding: 14px; gap: 12px; align-items: center; }
+  .demo-mode .continue-card .cover { width: 72px; border-radius: 10px; }
+  .demo-mode .continue-label { font-size: 10px; margin-bottom: 4px; }
+  .demo-mode .continue-title { font-size: 20px; margin-bottom: 2px; }
+  .demo-mode .continue-sub { font-size: 12px; margin-bottom: 8px; }
+  .demo-mode .continue-progress-row { font-size: 11px; }
+  .demo-mode .continue-actions { width: 100%; flex-direction: row; gap: 8px; }
+  .demo-mode .continue-actions .btn { flex: 1 1 0; min-height: 40px; }
+  .demo-mode .continue-actions .btn:not(.btn-primary) { display: none; }
+  .demo-mode .demo-home-actions { margin: -2px 0 2px; }
+}
+@media (max-width: 420px) {
+  .demo-banner { padding: 9px 10px; margin-bottom: 12px; }
+  .demo-banner-title { font-size: 12.5px; }
+  .demo-banner-title [data-demo-banner-title] { display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; }
+  .demo-banner-actions .btn { min-height: 34px; font-size: 12px; }
+  .demo-mode .status-pill { display: none; }
+  .demo-mode #btnInstall { padding-left: 10px; padding-right: 10px; }
 }

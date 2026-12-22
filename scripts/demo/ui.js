@@ -178,28 +178,42 @@
     const root = $('#view-library');
     if (!root) return;
     const b = (S.books && S.books[0]) || null;
+    const single = (S.books || []).length === 1;
     root.querySelectorAll('.dropzone').forEach((el) => el.remove());
 
     const hero = root.querySelector('.lib-hero');
     if (hero) {
       const eyebrow = hero.querySelector('.eyebrow');
-      if (eyebrow) eyebrow.textContent = 'Biblioteca de la demo · 1 libro';
+      if (eyebrow) eyebrow.textContent = single ? 'Demo pública' : 'Biblioteca de la demo';
       const title = hero.querySelector('.page-title');
-      if (title) title.textContent = b ? `«${b.title}», lista para escuchar` : 'Tu audiolibro, listo para escuchar';
+      if (title) title.textContent = b ? `«${b.title}»` : 'Tu audiolibro, listo para escuchar';
       const sub = hero.querySelector('.page-sub');
       if (sub) {
         sub.textContent = b
-          ? `Esta demo pública incluye «${b.title}»${b.author ? ` de ${b.author}` : ''} completa: ${b.chapter_count || 0} capítulos con voz neuronal, texto sincronizado palabra por palabra, marcadores y exportaciones. Pulsa reproducir y disfrútala.`
+          ? `Escucha el libro completo con voz neuronal y texto sincronizado palabra por palabra. Sin instalar nada.`
           : 'Esta demo pública incluye un audiolibro completo con voz neuronal, texto sincronizado palabra por palabra, marcadores y exportaciones.';
       }
     }
 
-    const addBtn = root.querySelector('.section-head [data-import]');
-    if (addBtn) {
-      const wrap = addBtn.parentElement;
-      addBtn.remove();
-      if (wrap && !wrap.children.length) {
-        wrap.innerHTML = `<span class="chip chip-ok">${svg('check', 12)} Listo para escuchar</span>`;
+    // En una demo de un solo libro, la tarjeta "Continuar" ya es suficiente:
+    // ocultamos las estadísticas y la estantería duplicada para que móvil se vea limpio.
+    if (single) {
+      root.querySelectorAll('.stats-row, .section-head, .book-grid').forEach((el) => el.remove());
+      const cont = root.querySelector('.continue-card');
+      if (cont && !root.querySelector('.demo-home-actions')) {
+        const actions = document.createElement('div');
+        actions.className = 'demo-home-actions';
+        actions.innerHTML = `<button class="btn btn-ghost btn-sm" type="button" data-demo-about>${svg('info', 15)} Qué incluye esta demo</button>`;
+        cont.insertAdjacentElement('afterend', actions);
+      }
+    } else {
+      const addBtn = root.querySelector('.section-head [data-import]');
+      if (addBtn) {
+        const wrap = addBtn.parentElement;
+        addBtn.remove();
+        if (wrap && !wrap.children.length) {
+          wrap.innerHTML = `<span class="chip chip-ok">${svg('check', 12)} Listo para escuchar</span>`;
+        }
       }
     }
     syncDemoBanner();
