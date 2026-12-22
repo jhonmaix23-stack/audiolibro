@@ -15,12 +15,16 @@ Aplicación **100 % gratis, local y de uso personal** para convertir tus propios
 
 La carpeta `docs/` contiene una **demo estática** lista para publicar con GitHub Pages. Incluye *La metamorfosis* de Franz Kafka ya narrada (7 capítulos, ~1 h 42 min) con la voz Dave:
 
-- Reproducción real por capítulos, karaoke frase a frase y palabra a palabra, cambio de capítulo, velocidad, temporizador de sueño y marcadores con nota (se guardan en el navegador).
+- **Biblioteca real en el navegador**: pulsa **Subir libro** (o arrastra archivos) y añade tus propios **PDF, EPUB, TXT, MD o HTML** (hasta 220 MB por archivo). El texto se extrae y se guarda solo en tu navegador (IndexedDB), sin enviar nada a ningún servidor.
+- **Lector con la voz del dispositivo**: los libros subidos se leen en voz alta con SpeechSynthesis (frase a frase, con resaltado, velocidad, voz, tamaño de letra, salto de párrafo y progreso persistente). La portada del PDF se genera automáticamente y el título/autor se detectan cuando el archivo los incluye.
+- Reproducción real por capítulos del libro de muestra, karaoke frase a frase y palabra a palabra, cambio de capítulo, velocidad, temporizador de sueño y marcadores con nota (se guardan en el navegador).
 - Seis exportaciones ya generadas (M4B, MP3 ZIP, OPUS, SRT, VTT y JSON) que se descargan directamente desde el alojamiento estático.
 - PWA instalable: la interfaz y los datos ligeros quedan cacheados para abrirla sin conexión; el audio y las exportaciones se sirven desde la red.
-- Textos y avisos adaptados («Demo pública», modal «Qué es esta demo», bloqueo con explicación de las acciones que solo existen en local).
+- Textos y avisos adaptados («Demo pública» y «Qué es esta demo» en Ajustes).
 
-**Qué no se puede hacer en la demo:** importar libros, elegir otras voces, generar o regenerar audio, editar capítulos o metadatos, añadir reglas de pronunciación, borrar o limpiar la caché. Todo eso está disponible en la versión local.
+**Qué no se puede hacer en la demo:** narrar con voces neuronales (Piper/Kokoro), exportar tus propios libros, editar capítulos o metadatos del libro de muestra, añadir reglas de pronunciación ni borrar o limpiar la caché. Todo eso está disponible en la versión local. Los libros subidos en la demo se leen con las voces que tenga instaladas tu navegador o sistema; si no aparece ninguna voz en español, instálala desde los ajustes de accesibilidad del dispositivo.
+
+> En la demo, los lectores de PDF y EPUB (PDF.js y JSZip) se descargan desde CDN la primera vez y quedan cacheados por el Service Worker para próximas importaciones sin conexión. Por eso la primera importación de un PDF/EPUB necesita conexión.
 
 ### Cómo se publica
 
@@ -50,7 +54,7 @@ La demo se construye a partir de la biblioteca local (base de datos, texto y aud
 
 - `--site-url` añade las etiquetas Open Graph (vista previa al compartir el enlace) y `--repo-url` añade el enlace al repositorio en el modal de la demo.
 - `--book-id` y `--voice` permiten elegir otro libro o voz de la biblioteca local.
-- La demo es la propia interfaz de `web/` con rutas relativas más una capa de adaptación en `scripts/demo/`: `adapter.js` responde a las llamadas `/api/*` con los JSON de `docs/data/`, `ui.js` adapta textos y acciones, `sw.js` es el Service Worker estático y `demo.css` añade estilos propios.
+- La demo es la propia interfaz de `web/` con rutas relativas más una capa de adaptación en `scripts/demo/`: `adapter.js` responde a las llamadas `/api/*` con los JSON de `docs/data/`, `ui.js` adapta textos y acciones, `reader.js` implementa la biblioteca, la importación en el navegador y el lector con voz del dispositivo, `sw.js` es el Service Worker estático y `demo.css` añade estilos propios.
 
 ---
 
@@ -236,7 +240,7 @@ audiolibro/
 │   └── js/                 util · player · library · book · modals · misc · boot
 ├── scripts/
 │   ├── build_demo.py       Genera la demo estática en docs/
-│   └── demo/               Adaptador, UI, Service Worker y estilos de la demo
+│   └── demo/               Adaptador, UI, lector, Service Worker y estilos de la demo
 ├── docs/                   Demo pública generada (lista para GitHub Pages)
 ├── models/                 Modelos de voz (no versionados; piper/, kokoro/)
 └── data/                   Base de datos, libros, audio, caché y exportaciones (no versionado)
@@ -248,7 +252,7 @@ audiolibro/
 - Cada capítulo se guarda como AAC mono 24 kHz 64 kbps en `data/audio/<book_id>/<voz>/ch_XXXX.m4a`, con los tiempos por frase y palabra en SQLite.
 - Frontend sin paso de compilación: scripts clásicos con `defer` (`util.js` → `player.js` → `library.js` → `book.js` → `modals.js` → `misc.js` → `boot.js`).
 - El Service Worker local cachea el shell de la interfaz (no la API ni el audio) solo en localhost/HTTPS; al cambiar estáticos se sube `CACHE_NAME` en `web/sw.js`.
-- En la demo de `docs/`, el Service Worker (`scripts/demo/sw.js`) usa rutas relativas, cachea el shell y los JSON ligeros, y deja el audio y las exportaciones grandes directamente a la red.
+- En la demo de `docs/`, el Service Worker (`scripts/demo/sw.js`) usa rutas relativas, cachea el shell, los JSON ligeros y los lectores de PDF/EPUB (PDF.js y JSZip), y deja el audio y las exportaciones grandes directamente a la red. Los libros subidos y su progreso viven en IndexedDB/`localStorage` del navegador.
 - Los capítulos y el audio de cada voz se almacenan por separado; las exportaciones se crean en una carpeta temporal dentro de `data/exports/` y se borran tras la descarga.
 
 ---
@@ -266,10 +270,12 @@ audiolibro/
 | Una palabra se pronuncia mal | Añádela al diccionario del libro (**··· → Diccionario de pronunciación**) o a las reglas globales (**Ajustes**), y regenera el audio. |
 | La app instalada muestra una versión antigua | Recarga forzada o vuelve a abrirla; si has tocado el código, sube `CACHE_NAME` en `web/sw.js` (y en `scripts/demo/sw.js` para la demo). |
 | Kokoro tarda mucho | Es normal en CPU; usa Piper (Dave/Claude/Daniela) para mayor velocidad. |
-| La demo de Pages no deja importar ni generar | Es intencionado: la demo es estática y de solo lectura. Para crear tus propios audiolibros usa la versión local. |
+| La demo de Pages no genera audio ni exporta mis libros | La demo es estática: solo narra con voz neuronal y exporta el libro de muestra. Tus PDF/EPUB/TXT se leen con la voz del navegador. Para narrar tus propios audiolibros usa la versión local. |
+| La demo no lee en voz alta | El navegador no tiene voces instaladas o el sistema bloqueó la síntesis. Prueba con Chrome, Edge o Safari actualizados; en Android/iOS instala una voz en español en los ajustes de accesibilidad. |
+| Un PDF o EPUB no se abre en la demo | Comprueba la conexión (PDF.js/JSZip se descargan de CDN la primera vez) y que el archivo no tenga DRM ni sea un PDF escaneado sin texto. |
 
 ---
 
 ## 11. Privacidad y uso responsable
 
-En la versión local, los libros, el texto, las portadas, el audio y los ajustes se guardan únicamente en tu equipo. La aplicación no tiene cuentas, telemetría ni conexiones a servicios externos. En la demo pública, tu progreso, marcadores y preferencias se guardan solo en el almacenamiento local de tu navegador. Úsala solo con libros propios, de dominio público o sin DRM.
+En la versión local, los libros, el texto, las portadas, el audio y los ajustes se guardan únicamente en tu equipo. La aplicación no tiene cuentas, telemetría ni conexiones a servicios externos. En la demo pública, tu progreso, marcadores, preferencias y los libros que subas (texto y portada) se guardan solo en el navegador (IndexedDB y almacenamiento local); los lectores de PDF/EPUB se piden a CDN la primera vez. Úsala solo con libros propios, de dominio público o sin DRM.

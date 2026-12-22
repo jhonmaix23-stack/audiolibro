@@ -13,7 +13,7 @@
   const PAGE_BASE = new URL('./', location.href);
   const dataUrl = (rel) => new URL(rel, PAGE_BASE).href;
 
-  const BLOCK_MSG = 'Esta demo pública es estática y de solo lectura. Para importar libros, generar audio o editar el contenido, usa la versión completa del proyecto en tu equipo.';
+  const BLOCK_MSG = 'Esta demo pública no puede narrar con voces neuronales ni editar el libro de muestra. Puedes subir tus propios PDF, EPUB o TXT para leerlos con la voz del navegador; para la voz neuronal usa la versión local.';
 
   const KEYS = {
     progress: 'al_demo_progress_v1',

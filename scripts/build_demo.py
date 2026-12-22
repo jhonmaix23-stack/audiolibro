@@ -178,7 +178,7 @@ def build_index_html(book_payload: dict, site_url: str | None, repo_url: str | N
     html = must_replace(
         html,
         '  <script src="/static/js/boot.js" defer></script>',
-        '  <script src="/static/js/boot.js" defer></script>\n  <script src="/static/js/demo-ui.js" defer></script>',
+        '  <script src="/static/js/boot.js" defer></script>\n  <script src="/static/js/demo-ui.js" defer></script>\n  <script src="/static/js/demo-reader.js" defer></script>',
     )
 
     # Aviso al abrir el HTML con doble clic (file://): en la demo no hay que hablar del servidor local
@@ -305,6 +305,7 @@ def main() -> None:
     boot_js.write_text(boot_src, encoding="utf-8")
     shutil.copyfile(DEMO_DIR / "adapter.js", out_dir / "static" / "js" / "demo-adapter.js")
     shutil.copyfile(DEMO_DIR / "ui.js", out_dir / "static" / "js" / "demo-ui.js")
+    shutil.copyfile(DEMO_DIR / "reader.js", out_dir / "static" / "js" / "demo-reader.js")
     shutil.copyfile(DEMO_DIR / "demo.css", out_dir / "static" / "demo.css")
     shutil.copyfile(DEMO_DIR / "sw.js", out_dir / "sw.js")
     dump_json(out_dir / "manifest.webmanifest", build_manifest(), pretty=True)

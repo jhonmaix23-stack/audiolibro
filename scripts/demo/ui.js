@@ -2,9 +2,10 @@
    Audiolibro · demo-ui.js
    Capa de experiencia para la demo pública y estática de GitHub Pages.
    - Añade el aviso de «Demo pública» y el modal «Qué es esta demo».
-   - Desactiva con un mensaje claro las acciones que solo existen en local
-     (importar, generar, cambiar voz, editar, borrar…).
-   - Ajusta los textos de las vistas para que todo encaje con la demo.
+   - La biblioteca y el lector real viven en demo-reader.js: subir PDF/EPUB/TXT
+     y leerlos con la voz del navegador.
+   - Desactiva solo lo que necesita el motor local (voz neuronal, edición,
+     generación, borrado del libro de muestra…).
    - Usa la vista previa de voz estática (./data/preview.wav).
    ═══════════════════════════════════════════════════════════════════════ */
 (function () {
@@ -32,7 +33,6 @@
 
   /* ─────────────────────────── Acciones bloqueadas ─────────────────────────── */
   const LOCK_REASONS = [
-    ['[data-import], [data-import-path], #libDropzone', 'import'],
     ['[data-generate], [data-generate-force], [data-cancel-job], [data-export-generate]', 'generate'],
     ['[data-change-voice], [data-set-default-voice], #setDefaultVoice', 'voice'],
     ['[data-edit-meta], [data-chapters-modal], [data-reader-title], [data-pron]', 'edit'],
@@ -42,7 +42,7 @@
   ];
 
   const REASONS = {
-    import: 'Importar tus propios libros (PDF, EPUB, TXT, MD, DOCX o HTML) necesita el motor local de la app, que no se ejecuta en una página estática.',
+    import: 'La importación con voz neuronal necesita el motor local. En esta demo sí puedes subir PDF, EPUB, TXT, MD o HTML y leerlos con la voz de tu navegador.',
     generate: 'La generación de voz neuronal con Piper/Kokoro y ffmpeg se ejecuta en tu propio equipo, en la versión local. En esta demo el audio ya viene preparado.',
     voice: 'En la demo pública solo se incluye la voz Dave (Piper) con la que está narrada La metamorfosis. La versión local permite elegir entre 8 voces neuronales.',
     edit: 'Editar metadatos, portada, capítulos o pronunciación requiere la versión local: aquí el libro es de solo lectura.',
@@ -66,32 +66,32 @@
       </div>
       <div class="modal-body">
         ${why ? `<div class="alert">${esc(why)}</div>` : ''}
-        <p class="demo-lead">Esta es una <b>demo pública y estática</b> de <b>Audiolibro</b>, una app gratuita que convierte tus propios libros en audiolibros con voz neuronal, texto sincronizado y karaoke. Aquí el audiolibro ya está narrado para que puedas probarlo desde el móvil sin instalar nada.</p>
+        <p class="demo-lead">Esta es una <b>demo pública y estática</b> de <b>Audiolibro</b>, una app gratuita que convierte tus propios libros en audiolibros con voz neuronal, texto sincronizado y karaoke. Aquí puedes escuchar el libro de muestra ya narrado y <b>subir tus propios PDF, EPUB o TXT</b> para leerlos con la voz de tu dispositivo, sin instalar nada.</p>
         <div class="demo-cols">
           <div class="demo-feature-col">
             <div class="demo-col-title">${svg('check', 15)} Puedes hacer ahora</div>
             <ul>
               <li>${bookLine}</li>
-              <li>Ver el texto sincronizado <b>frase a frase y palabra a palabra</b>.</li>
+              <li><b>Subir tus propios PDF, EPUB, TXT, MD o HTML</b> y leerlos con la voz del dispositivo.</li>
+              <li>Ver el texto sincronizado <b>frase a frase y palabra a palabra</b> en el libro de muestra.</li>
               <li>Elegir capítulo, velocidad, tema de lectura, tipografía y tamaño.</li>
               <li>Añadir <b>marcadores</b> con nota; se guardan en este navegador.</li>
-              <li>Descargar <b>M4B, MP3 (ZIP), OPUS, SRT, VTT y JSON</b> de sincronización.</li>
-              <li>Instalarla como app (PWA) y usar los atajos de teclado.</li>
+              <li>Descargar <b>M4B, MP3 (ZIP), OPUS, SRT, VTT y JSON</b> del libro de muestra.</li>
             </ul>
           </div>
           <div class="demo-feature-col">
             <div class="demo-col-title">${svg('headphones', 15)} Solo en la versión local</div>
             <ul>
-              <li>Importar tus libros: PDF, EPUB, TXT, MD, DOCX o HTML.</li>
-              <li>Elegir entre <b>8 voces neuronales</b> Piper y Kokoro.</li>
+              <li>Narrar tus libros con <b>8 voces neuronales</b> Piper y Kokoro.</li>
               <li>Generar o regenerar el audio con la voz que prefieras.</li>
+              <li>Importar también DOCX y conservar portada y capítulos detectados.</li>
               <li>Editar capítulos, metadatos, portada y pronunciación.</li>
-              <li>Gestionar el almacenamiento y borrar libros o audios.</li>
+              <li>Exportar tus propios libros y gestionar el almacenamiento.</li>
             </ul>
             <div class="demo-note">La versión completa usa Python, Piper/Kokoro, ffmpeg y SQLite, y se ejecuta gratis en tu propio equipo. El código y las instrucciones están en el repositorio.</div>
           </div>
         </div>
-        <div class="demo-local-note">${svg('info', 15)} <span>Tu progreso, marcadores y preferencias de lectura se guardan solo en este navegador. Esta demo no tiene servidor, cuentas ni envía nada a Internet.</span></div>
+        <div class="demo-local-note">${svg('info', 15)} <span>Tu progreso, marcadores, libros subidos y preferencias se guardan solo en este navegador (IndexedDB y almacenamiento local). Esta demo no tiene servidor, cuentas ni envía nada a Internet.</span></div>
       </div>
       <div class="modal-foot">
         ${repo ? `<a class="btn btn-soft" href="${esc(repo)}" target="_blank" rel="noopener noreferrer">${svg('file', 16)} Ver el proyecto en GitHub</a>` : ''}
@@ -106,8 +106,8 @@
     return `<section id="demoBanner" class="demo-banner" aria-label="Información de la demo pública">
       <div class="demo-banner-icon" aria-hidden="true">${svg('sparkles', 20)}</div>
       <div class="demo-banner-text">
-        <div class="demo-banner-title"><span class="demo-badge">Demo pública</span><span data-demo-banner-title>Un audiolibro completo, listo para escuchar</span></div>
-        <div class="demo-banner-sub" data-demo-meta>Voz neuronal · Karaoke palabra por palabra · Exportaciones incluidas</div>
+        <div class="demo-banner-title"><span class="demo-badge">Demo pública</span><span data-demo-banner-title>Escucha la muestra o sube tu propio libro</span></div>
+        <div class="demo-banner-sub" data-demo-meta>Voz neuronal de muestra · Tus libros con la voz del navegador</div>
       </div>
       <div class="demo-banner-actions">
         <button class="btn btn-primary btn-sm" type="button" data-demo-listen>${svg('play', 15)} Escuchar</button>
@@ -120,15 +120,13 @@
     const b = (S.books && S.books[0]) || S.content || null;
     if (!b) return;
     const title = document.querySelector('[data-demo-banner-title]');
-    if (title && b.title) title.textContent = `«${b.title}» ya está lista para escuchar`;
+    if (title && b.title) title.textContent = `«${b.title}» y tus propios libros`;
     const meta = document.querySelector('[data-demo-meta]');
     if (meta) {
       const bits = [];
       if (b.author) bits.push(b.author);
-      if (b.chapter_count) bits.push(`${b.chapter_count} capítulos`);
       if (b.duration_ms) bits.push(fmtDur(b.duration_ms));
-      bits.push('Karaoke palabra por palabra');
-      bits.push('Exportaciones incluidas');
+      bits.push('Sube un PDF, EPUB o TXT y léelo al instante');
       meta.textContent = bits.join(' · ');
     }
   }
@@ -154,16 +152,15 @@
     const brandTag = $('.brand-tag');
     if (brandTag) brandTag.textContent = 'Demo pública · Voz neuronal';
 
-    // Mantenemos "Subir libro" visible (el usuario lo pidió). En demo abre una pantalla
-    // explicativa; la explicación de "Qué es esta demo" vive en Ajustes.
+    // "Subir libro" abre el selector real: PDF/EPUB/TXT se leen con la voz del navegador.
     const importBtn = $('#btnImport');
     if (importBtn) {
       importBtn.innerHTML = `${svg('upload', 18)} Subir libro`;
-      importBtn.title = 'Subir un libro (disponible en la versión local)';
+      importBtn.title = 'Subir un libro (PDF, EPUB, TXT, MD o HTML)';
     }
 
     const sideHint = $('.side-hint');
-    if (sideHint) sideHint.textContent = 'Demo pública: puedes escuchar la muestra. Para subir y narrar tus libros, usa la versión local.';
+    if (sideHint) sideHint.textContent = 'Demo pública: escucha la muestra o sube tus libros para leerlos con la voz del navegador. La voz neuronal se genera en la versión local.';
 
     const main = $('#main');
     if (main && !$('#demoBanner')) main.insertAdjacentHTML('afterbegin', bannerHtml());
@@ -180,6 +177,18 @@
   function enhanceLibraryView() {
     const root = $('#view-library');
     if (!root) return;
+
+    // La portada y la biblioteca real (muestra + libros subidos) las pinta demo-reader.js
+    if (window.DemoWeb && typeof window.DemoWeb.renderHome === 'function') {
+      try {
+        window.DemoWeb.renderHome(root);
+        syncDemoBanner();
+        return;
+      } catch (err) {
+        if (window.console && console.warn) console.warn('[demo-ui] renderHome', err);
+      }
+    }
+
     const b = (S.books && S.books[0]) || null;
     const single = (S.books || []).length === 1;
     root.querySelectorAll('.dropzone').forEach((el) => el.remove());
@@ -260,7 +269,7 @@
       const title = hero.querySelector('.page-title');
       if (title) title.textContent = 'Así suena tu audiolibro';
       const sub = hero.querySelector('.page-sub');
-      if (sub) sub.textContent = 'La metamorfosis está narrada con Dave, una voz neuronal en español de España (Piper) que se ejecuta en el equipo que genera el audiolibro. En esta demo pública solo se incluye esta voz ya renderizada; la versión local añade 8 voces Piper y Kokoro para elegir.';
+      if (sub) sub.textContent = 'La metamorfosis está narrada con Dave, una voz neuronal en español de España (Piper) que se ejecuta en el equipo que genera el audiolibro. Los libros que subes en la demo se leen con la voz de tu navegador; la versión local añade 8 voces Piper y Kokoro para narrar con voz neuronal.';
     }
   }
 
@@ -304,7 +313,7 @@
       </div>
       <div class="panel">
         <div class="panel-title">${svg('info', 17)} ¿Dónde se guarda lo que hago?</div>
-        <div class="panel-sub" style="margin-bottom:0">Tu progreso de escucha, marcadores, tema de lectura, tamaño de letra, velocidad y volumen se guardan solo en este navegador (almacenamiento local). No se envía nada a ningún servidor y puedes empezar de cero borrando los datos del sitio desde tu navegador.</div>
+        <div class="panel-sub" style="margin-bottom:0">Tu progreso de escucha, marcadores, tema de lectura, tamaño de letra, velocidad y volumen se guardan solo en este navegador. Los libros que subes (PDF, EPUB, TXT, MD o HTML) se guardan en IndexedDB dentro de este navegador. No se envía nada a ningún servidor y puedes empezar de cero borrando los datos del sitio desde tu navegador.</div>
       </div>
       <div class="demo-local-cta">
         <div class="demo-local-cta-text">
@@ -345,7 +354,7 @@
       const panel = document.createElement('div');
       panel.className = 'panel';
       panel.innerHTML = `<div class="panel-title">${svg('info', 17)} Qué es esta demo</div>
-        <div class="panel-sub">Esta es una demo pública y estática de Audiolibro. Puedes escuchar la muestra completa, usar karaoke, marcadores y descargar exportaciones. Para subir y narrar tus propios libros usa la versión local.</div>
+        <div class="panel-sub">Esta es una demo pública y estática de Audiolibro. Puedes escuchar la muestra completa, usar karaoke, marcadores y descargar sus exportaciones, además de subir tus propios PDF, EPUB o TXT para leerlos con la voz del navegador. La narración con voces neuronales y las exportaciones de tus libros requieren la versión local.</div>
         <div style="margin-top:10px"><button class="btn btn-soft" type="button" data-demo-about data-demo-about-settings>${svg('sparkles', 16)} Ver explicación completa</button></div>`;
       const heroEl = root.querySelector('.lib-hero');
       if (heroEl && heroEl.nextSibling) heroEl.parentNode.insertBefore(panel, heroEl.nextSibling);
@@ -574,44 +583,6 @@
     }
   });
 
-  function openDemoUploadModal() {
-    const repo = repoUrl();
-    const m = openModal(`<div class="modal wide" role="dialog" aria-modal="true" aria-label="Subir libro">
-      <div class="modal-head">
-        <div class="modal-title">${svg('upload', 18)} Subir libro</div>
-        <button class="icon-btn" data-x type="button" aria-label="Cerrar">${svg('x', 20)}</button>
-      </div>
-      <div class="modal-body">
-        <div class="alert">Esta demo pública es estática (GitHub Pages) y no puede generar voces neuronales ni procesar libros. Para subir y narrar tus propios libros necesitas la versión local.</div>
-        <p class="demo-lead" style="margin-bottom:14px">En la versión local puedes importar <b>PDF, EPUB, TXT, MD, DOCX o HTML</b>, elegir voz neuronal (Piper/Kokoro), generar el audio y exportarlo. Todo se queda en tu equipo.</p>
-        <div class="demo-cols">
-          <div class="demo-feature-col">
-            <div class="demo-col-title">${svg('upload', 15)} Cómo subir tus libros (local)</div>
-            <ul>
-              <li>Descarga el proyecto desde GitHub.</li>
-              <li>Ejecuta <b>./iniciar.sh</b> en tu equipo.</li>
-              <li>Abre <b>http://localhost:8787</b> y pulsa <b>Subir libro</b>.</li>
-              <li>Elige voz, genera el audio y escucha con karaoke.</li>
-            </ul>
-          </div>
-          <div class="demo-feature-col">
-            <div class="demo-col-title">${svg('info', 15)} Qué puedes hacer aquí</div>
-            <ul>
-              <li>Escuchar la muestra completa de <b>La metamorfosis</b>.</li>
-              <li>Probar el reproductor, karaoke y marcadores.</li>
-              <li>Descargar las exportaciones (M4B, MP3, OPUS, SRT, VTT, JSON).</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-      <div class="modal-foot">
-        ${repo ? `<a class="btn btn-primary" href="${esc(repo)}" target="_blank" rel="noopener noreferrer">${svg('file', 16)} Ver proyecto en GitHub</a>` : ''}
-        <button class="btn" data-x type="button">Cerrar</button>
-      </div>
-    </div>`);
-    return m;
-  }
-
   /* ─────────────────────────── Interceptar acciones no disponibles ─────────────────────────── */
   document.addEventListener('click', (e) => {
     const t = e.target;
@@ -629,12 +600,17 @@
       startListening();
       return;
     }
-    // "Subir libro" en demo: pantalla dedicada (no el modal genérico "qué es esta demo")
+    // "Subir libro": selector real de archivos (PDF, EPUB, TXT, MD o HTML).
+    // El texto se guarda en el navegador y se lee con la voz del dispositivo.
     if (t.closest('[data-import], [data-import-path]')) {
       e.preventDefault();
       e.stopPropagation();
       try { closeMenu(); } catch (_) {}
-      openDemoUploadModal();
+      if (window.DemoWeb && typeof window.DemoWeb.openFilePicker === 'function') {
+        window.DemoWeb.openFilePicker();
+      } else {
+        openDemoInfoModal('import');
+      }
       return;
     }
 
@@ -648,27 +624,6 @@
       return;
     }
   }, true);
-
-  // Bloquear arrastrar y soltar archivos (la importación no existe en la demo)
-  let lastDropToast = 0;
-  ['dragenter', 'dragover', 'drop'].forEach((evName) => {
-    window.addEventListener(evName, (e) => {
-      const dt = e.dataTransfer;
-      if (!dt) return;
-      let hasFiles = false;
-      try { hasFiles = Array.from(dt.types || []).includes('Files'); } catch (_) {}
-      if (!hasFiles) return;
-      e.preventDefault();
-      e.stopPropagation();
-      if (evName === 'drop') {
-        const now = Date.now();
-        if (now - lastDropToast > 2500) {
-          lastDropToast = now;
-          toast('En esta demo no se pueden importar archivos; el libro ya está incluido', 'info', 2800);
-        }
-      }
-    }, true);
-  });
 
   // El selector de voz de Ajustes no debe quedar editable
   document.addEventListener('change', (e) => {

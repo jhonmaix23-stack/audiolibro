@@ -1,7 +1,7 @@
 /* Audiolibro · Service Worker de la demo pública (GitHub Pages)
    Cachea el shell y los datos ligeros para abrir la interfaz sin conexión.
    El audio por capítulos y las exportaciones grandes van siempre a la red. */
-const CACHE_NAME = 'audiolibro-demo-v1';
+const CACHE_NAME = 'audiolibro-demo-v2';
 const SCOPE = self.registration.scope;
 const abs = (rel) => new URL(rel, SCOPE).href;
 
@@ -20,6 +20,7 @@ const SHELL = [
   './static/js/misc.js',
   './static/js/boot.js',
   './static/js/demo-ui.js',
+  './static/js/demo-reader.js',
   './static/icons/favicon-32.png',
   './static/icons/icon-192.png',
   './static/icons/icon-512.png',
@@ -52,6 +53,22 @@ self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+
+  // Lectores externos (PDF.js y JSZip desde CDN): caché primero para poder
+  // importar también sin conexión una vez descargados.
+  if (url.hostname === 'cdnjs.cloudflare.com' && /pdf\.js|pdf\.worker|jszip/i.test(url.pathname)) {
+    event.respondWith(
+      caches.match(req).then((cached) => cached || fetch(req).then((res) => {
+        if (res && (res.ok || res.type === 'opaque')) {
+          const copy = res.clone();
+          caches.open(CACHE_NAME).then((c) => c.put(req, copy)).catch(() => {});
+        }
+        return res;
+      }))
+    );
+    return;
+  }
+
   if (url.origin !== self.location.origin) return;
   if (!url.pathname.startsWith(new URL(SCOPE).pathname)) return; // fuera del ámbito de la demo
   if (url.pathname.startsWith(new URL(SCOPE).pathname + 'api/')) return; // el adaptador responde en cliente; nunca debe llegar a red
