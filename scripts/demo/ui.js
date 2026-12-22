@@ -17,6 +17,46 @@
   const PAGE_BASE = new URL('./', location.href).href;
   const demoDataUrl = (rel) => new URL(rel, PAGE_BASE).href;
 
+  /* Temas visuales de la demo (estética papel de ReadFlow) */
+  const DEMO_THEMES = [
+    { id: 'claro', label: 'Claro', bg: '#FDFBF7', fg: '#2C2219', accent: '#C17144', meta: '#FDFBF7' },
+    { id: 'sepia', label: 'Sepia', bg: '#F2E6D0', fg: '#382A18', accent: '#A65E2E', meta: '#F2E6D0' },
+    { id: 'oscuro', label: 'Oscuro', bg: '#14110E', fg: '#F1E9DF', accent: '#E39A62', meta: '#14110E' },
+    { id: 'medianoche', label: 'Medianoche', bg: '#0E1422', fg: '#E8EDF8', accent: '#8FB4FF', meta: '#0E1422' },
+    { id: 'bosque', label: 'Bosque', bg: '#0F1A15', fg: '#E9F1E9', accent: '#D7A55E', meta: '#0F1A15' },
+  ];
+  const LS_THEME = 'al_web_theme_v1';
+
+  function savedDemoTheme() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(LS_THEME) || '"claro"');
+      return DEMO_THEMES.some((t) => t.id === raw) ? raw : 'claro';
+    } catch (_) { return 'claro'; }
+  }
+
+  function applyDemoThemeDom(theme) {
+    const id = DEMO_THEMES.some((t) => t.id === theme) ? theme : 'claro';
+    document.body.setAttribute('data-demo-theme', id);
+    const meta = document.querySelector('meta[name="theme-color"]');
+    const info = DEMO_THEMES.find((t) => t.id === id);
+    if (meta && info) meta.setAttribute('content', info.meta);
+    document.querySelectorAll('button[data-demo-theme]').forEach((btn) => {
+      const on = btn.getAttribute('data-demo-theme') === id;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.classList.toggle('active', on);
+    });
+  }
+
+  function setDemoTheme(theme, syncSample) {
+    const id = DEMO_THEMES.some((t) => t.id === theme) ? theme : 'claro';
+    if (window.DemoWeb && typeof window.DemoWeb.setTheme === 'function') {
+      window.DemoWeb.setTheme(id, { syncSample: syncSample !== false });
+    } else {
+      try { localStorage.setItem(LS_THEME, JSON.stringify(id)); } catch (_) {}
+      applyDemoThemeDom(id);
+    }
+  }
+
   function repoUrl() {
     try {
       const meta = document.querySelector('meta[name="audiolibro-repo"]');
@@ -73,9 +113,10 @@
             <ul>
               <li>${bookLine}</li>
               <li><b>Subir tus propios PDF, EPUB, TXT, MD o HTML</b> y leerlos con la voz del dispositivo.</li>
+              <li>Leer <b>PDF con sus páginas reales</b>, zoom, brillo, modo concentración y auto-página mientras te lee en voz alta.</li>
+              <li>Elegir entre <b>5 temas</b> (claro, sepia, oscuro, medianoche y bosque) y tamaño de letra.</li>
               <li>Ver el texto sincronizado <b>frase a frase y palabra a palabra</b> en el libro de muestra.</li>
-              <li>Elegir capítulo, velocidad, tema de lectura, tipografía y tamaño.</li>
-              <li>Añadir <b>marcadores</b> con nota; se guardan en este navegador.</li>
+              <li>Añadir <b>marcadores</b>; se guardan en este navegador.</li>
               <li>Descargar <b>M4B, MP3 (ZIP), OPUS, SRT, VTT y JSON</b> del libro de muestra.</li>
             </ul>
           </div>
@@ -119,6 +160,7 @@
 
   function initDemoShell() {
     document.body.classList.add('demo-mode');
+    applyDemoThemeDom(savedDemoTheme());
 
     const brandTag = $('.brand-tag');
     if (brandTag) brandTag.textContent = 'Demo pública';
@@ -314,7 +356,28 @@
       const title = hero.querySelector('.page-title');
       if (title) title.textContent = 'Personaliza tu experiencia';
       const sub = hero.querySelector('.page-sub');
-      if (sub) sub.textContent = 'El tema de lectura, la tipografía, el tamaño y las preferencias del reproductor se guardan en este navegador. Las opciones de voz y pronunciación pertenecen a la versión local.';
+      if (sub) sub.textContent = 'La apariencia, el tema de lectura, la tipografía, el tamaño y las preferencias del reproductor se guardan en este navegador. Las opciones de voz y pronunciación pertenecen a la versión local.';
+    }
+
+    // Apariencia de toda la demo: 5 temas conmutables (estética papel de ReadFlow)
+    if (!root.querySelector('[data-demo-appearance]')) {
+      const current = document.body.getAttribute('data-demo-theme') || savedDemoTheme();
+      const swatches = DEMO_THEMES.map((t) => {
+        const on = t.id === current;
+        return `<button class="demo-theme-swatch${on ? ' active' : ''}" type="button" data-demo-theme="${t.id}" aria-pressed="${on ? 'true' : 'false'}" title="Tema ${esc(t.label)}">
+          <span class="demo-theme-dot" style="--sw-bg:${t.bg};--sw-fg:${t.fg};--sw-accent:${t.accent}" aria-hidden="true">Aa</span>
+          <span>${esc(t.label)}</span>
+        </button>`;
+      }).join('');
+      const panel = document.createElement('div');
+      panel.className = 'panel demo-appearance-panel';
+      panel.setAttribute('data-demo-appearance', '');
+      panel.innerHTML = `<div class="panel-title">${svg('moon', 17)} Apariencia</div>
+        <div class="panel-sub">Elige el aspecto de la biblioteca, del lector y de los paneles. El cambio se guarda en este navegador.</div>
+        <div class="demo-theme-grid" role="group" aria-label="Tema de la interfaz">${swatches}</div>`;
+      const heroEl = root.querySelector('.lib-hero');
+      if (heroEl && heroEl.nextSibling) heroEl.parentNode.insertBefore(panel, heroEl.nextSibling);
+      else root.insertBefore(panel, root.firstChild);
     }
 
     // "Qué es esta demo" vive en Ajustes (pedido por el usuario)
@@ -325,8 +388,10 @@
         <div class="panel-sub">Esta es una demo pública y estática de Audiolibro. Puedes escuchar la muestra completa, usar karaoke, marcadores y descargar sus exportaciones, además de subir tus propios PDF, EPUB o TXT para leerlos con la voz del navegador. La narración con voces neuronales y las exportaciones de tus libros requieren la versión local.</div>
         <div style="margin-top:10px"><button class="btn btn-soft" type="button" data-demo-about data-demo-about-settings>${svg('sparkles', 16)} Ver explicación completa</button></div>`;
       const heroEl = root.querySelector('.lib-hero');
-      if (heroEl && heroEl.nextSibling) heroEl.parentNode.insertBefore(panel, heroEl.nextSibling);
-      else root.appendChild(panel);
+      const after = root.querySelector('[data-demo-appearance]') || heroEl;
+      if (after && after.nextSibling) after.parentNode.insertBefore(panel, after.nextSibling);
+      else if (after && after.parentNode) after.parentNode.insertBefore(panel, after.nextSibling);
+      else root.insertBefore(panel, root.firstChild);
     }
 
     const panels = Array.from(root.querySelectorAll('.panel'));
@@ -564,6 +629,13 @@
       e.preventDefault();
       e.stopPropagation();
       openDemoInfoModal('');
+      return;
+    }
+    const swatch = t.closest('button[data-demo-theme]');
+    if (swatch) {
+      e.preventDefault();
+      e.stopPropagation();
+      setDemoTheme(swatch.getAttribute('data-demo-theme'), true);
       return;
     }
     if (t.closest('[data-demo-listen]')) {

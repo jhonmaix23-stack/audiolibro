@@ -1,7 +1,7 @@
 /* Audiolibro · Service Worker de la demo pública (GitHub Pages)
    Cachea el shell y los datos ligeros para abrir la interfaz sin conexión.
    El audio por capítulos y las exportaciones grandes van siempre a la red. */
-const CACHE_NAME = 'audiolibro-demo-v3';
+const CACHE_NAME = 'audiolibro-demo-v4';
 const SCOPE = self.registration.scope;
 const abs = (rel) => new URL(rel, SCOPE).href;
 
@@ -26,6 +26,9 @@ const SHELL = [
   './static/icons/icon-512.png',
   './static/icons/icon-maskable-512.png',
   './static/icons/apple-touch-icon.png',
+  './static/fonts/dm-sans-latin.woff2',
+  './static/fonts/playfair-display-latin.woff2',
+  './static/fonts/jetbrains-mono-latin.woff2',
 ];
 
 self.addEventListener('install', (event) => {

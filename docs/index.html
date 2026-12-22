@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0b0d12">
+  <meta name="theme-color" content="#FDFBF7">
   <meta name="description" content="Demo pública de Audiolibro: escucha «La metamorfosis» de Franz Kafka con voz neuronal, texto sincronizado palabra por palabra, marcadores y exportaciones. Sin instalar nada.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
@@ -39,7 +39,7 @@
                 '<li>Abre la dirección publicada en GitHub Pages (o pide el enlace).</li>' +
                 '<li>Si tienes el proyecto en tu equipo, sirve esta carpeta con <code style="background:#0b0d12;padding:2px 6px;border-radius:6px;color:#ffd48a">python3 -m http.server</code> y entra en <code style="background:#0b0d12;padding:2px 6px;border-radius:6px">http://localhost:8000/</code>.</li>' +
               '</ol>' +
-              '<p style="margin:0;color:#8f99ad;font-size:13px">La importación de libros, la síntesis de voz y la edición pertenecen a la versión local completa del proyecto.</p>' +
+              '<p style="margin:0;color:#8f99ad;font-size:13px">La demo permite leer la muestra y subir tus propios PDF, EPUB o TXT; la narración con voz neuronal y la edición pertenecen a la versión local completa.</p>' +
               '<p style="margin:14px 0 0;font-size:13px">Código y versión local completa: <a href="https://github.com/jhonmaix23-stack/audiolibro" style="color:#f2b24c;font-weight:700">https://github.com/jhonmaix23-stack/audiolibro</a></p>' +
             '</div>' +
           '</div>';
@@ -47,7 +47,16 @@
     }
   </script>
 </head>
-<body>
+<body class="demo-mode" data-demo-theme="claro">
+  <script>
+    (function () {
+      try {
+        var t = JSON.parse(localStorage.getItem('al_web_theme_v1') || '"claro"');
+        if (['claro', 'sepia', 'oscuro', 'medianoche', 'bosque'].indexOf(t) < 0) t = 'claro';
+        document.body.setAttribute('data-demo-theme', t);
+      } catch (_) {}
+    })();
+  </script>
   <div id="offlineBanner" class="offline-banner hidden" role="status">
     <span class="offline-dot"></span> Sin conexión con el servidor. La interfaz sigue disponible; vuelve a intentarlo cuando recuperes la conexión.
   </div>

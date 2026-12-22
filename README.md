@@ -15,8 +15,10 @@ Aplicación **100 % gratis, local y de uso personal** para convertir tus propios
 
 La carpeta `docs/` contiene una **demo estática** lista para publicar con GitHub Pages. Incluye *La metamorfosis* de Franz Kafka ya narrada (7 capítulos, ~1 h 42 min) con la voz Dave:
 
-- **Biblioteca real en el navegador**: pulsa **Subir libro** (o arrastra archivos) y añade tus propios **PDF, EPUB, TXT, MD o HTML** (hasta 220 MB por archivo). El texto se extrae y se guarda solo en tu navegador (IndexedDB), sin enviar nada a ningún servidor.
-- **Lector con la voz del dispositivo**: los libros subidos se leen en voz alta con SpeechSynthesis (frase a frase, con resaltado, velocidad, voz, tamaño de letra, salto de párrafo y progreso persistente). La portada del PDF se genera automáticamente y el título/autor se detectan cuando el archivo los incluye.
+- **Biblioteca real en el navegador**: pulsa **Subir libro** (o arrastra archivos) y añade tus propios **PDF, EPUB, TXT, MD o HTML** (hasta 220 MB por archivo). El texto extraído y el PDF original se guardan solo en tu navegador (IndexedDB), sin enviar nada a ningún servidor.
+- **Lector PDF con páginas reales** (estilo ReadFlow, con PDF.js): dibuja cada página en un lienzo, permite cambiar de página, hacer zoom, ajustar el brillo y avanzar de página automáticamente al terminar de leerla con la voz del dispositivo. Incluye marcadores por página, barra de progreso y modo concentración.
+- **Lector de texto para EPUB, TXT, MD y HTML**: lectura con SpeechSynthesis frase a frase, resaltado de la frase actual, velocidad, voz, tamaño de letra, salto de párrafo, marcadores y progreso persistente. La portada del PDF se genera automáticamente y el título/autor se detectan cuando el archivo los incluye (descartando autores basura de conversores).
+- **Apariencia y temas**: estética papel cálida con fuentes autoalojadas (Playfair Display, DM Sans y JetBrains Mono), 5 temas (**Claro**, **Sepia**, **Oscuro**, **Medianoche** y **Bosque**) elegibles en Ajustes o en el panel Aa del lector, y sincronizados con el libro de muestra.
 - Reproducción real por capítulos del libro de muestra, karaoke frase a frase y palabra a palabra, cambio de capítulo, velocidad, temporizador de sueño y marcadores con nota (se guardan en el navegador).
 - Seis exportaciones ya generadas (M4B, MP3 ZIP, OPUS, SRT, VTT y JSON) que se descargan directamente desde el alojamiento estático.
 - PWA instalable: la interfaz y los datos ligeros quedan cacheados para abrirla sin conexión; el audio y las exportaciones se sirven desde la red.
@@ -54,7 +56,7 @@ La demo se construye a partir de la biblioteca local (base de datos, texto y aud
 
 - `--site-url` añade las etiquetas Open Graph (vista previa al compartir el enlace) y `--repo-url` añade el enlace al repositorio en el modal de la demo.
 - `--book-id` y `--voice` permiten elegir otro libro o voz de la biblioteca local.
-- La demo es la propia interfaz de `web/` con rutas relativas más una capa de adaptación en `scripts/demo/`: `adapter.js` responde a las llamadas `/api/*` con los JSON de `docs/data/`, `ui.js` adapta textos y acciones, `reader.js` implementa la biblioteca, la importación en el navegador y el lector con voz del dispositivo, `sw.js` es el Service Worker estático y `demo.css` añade estilos propios.
+- La demo es la propia interfaz de `web/` con rutas relativas más una capa de adaptación en `scripts/demo/`: `adapter.js` responde a las llamadas `/api/*` con los JSON de `docs/data/`, `ui.js` adapta textos y acciones, `reader.js` implementa la biblioteca, la importación en el navegador y los lectores (PDF con páginas reales y texto con voz del dispositivo), `sw.js` es el Service Worker estático (caché `audiolibro-demo-v4`), `demo.css` añade los temas y estilos propios, y `fonts/` contiene las fuentes woff2 autoalojadas que se copian a `docs/static/fonts/`.
 
 ---
 
@@ -252,7 +254,7 @@ audiolibro/
 - Cada capítulo se guarda como AAC mono 24 kHz 64 kbps en `data/audio/<book_id>/<voz>/ch_XXXX.m4a`, con los tiempos por frase y palabra en SQLite.
 - Frontend sin paso de compilación: scripts clásicos con `defer` (`util.js` → `player.js` → `library.js` → `book.js` → `modals.js` → `misc.js` → `boot.js`).
 - El Service Worker local cachea el shell de la interfaz (no la API ni el audio) solo en localhost/HTTPS; al cambiar estáticos se sube `CACHE_NAME` en `web/sw.js`.
-- En la demo de `docs/`, el Service Worker (`scripts/demo/sw.js`) usa rutas relativas, cachea el shell, los JSON ligeros y los lectores de PDF/EPUB (PDF.js y JSZip), y deja el audio y las exportaciones grandes directamente a la red. Los libros subidos y su progreso viven en IndexedDB/`localStorage` del navegador.
+- En la demo de `docs/`, el Service Worker (`scripts/demo/sw.js`, caché `audiolibro-demo-v4`) usa rutas relativas, cachea el shell, las fuentes, los JSON ligeros y los lectores de PDF/EPUB (PDF.js y JSZip), y deja el audio y las exportaciones grandes directamente a la red. Los libros subidos (texto, páginas y PDF original) y su progreso viven en IndexedDB (`audiolibro-web`, versión 2)/`localStorage` del navegador.
 - Los capítulos y el audio de cada voz se almacenan por separado; las exportaciones se crean en una carpeta temporal dentro de `data/exports/` y se borran tras la descarga.
 
 ---
@@ -278,4 +280,4 @@ audiolibro/
 
 ## 11. Privacidad y uso responsable
 
-En la versión local, los libros, el texto, las portadas, el audio y los ajustes se guardan únicamente en tu equipo. La aplicación no tiene cuentas, telemetría ni conexiones a servicios externos. En la demo pública, tu progreso, marcadores, preferencias y los libros que subas (texto y portada) se guardan solo en el navegador (IndexedDB y almacenamiento local); los lectores de PDF/EPUB se piden a CDN la primera vez. Úsala solo con libros propios, de dominio público o sin DRM.
+En la versión local, los libros, el texto, las portadas, el audio y los ajustes se guardan únicamente en tu equipo. La aplicación no tiene cuentas, telemetría ni conexiones a servicios externos. En la demo pública, tu progreso, marcadores, preferencias y los libros que subas (texto, portada y PDF original) se guardan solo en el navegador (IndexedDB y almacenamiento local); los lectores de PDF/EPUB se piden a CDN la primera vez. Úsala solo con libros propios, de dominio público o sin DRM.

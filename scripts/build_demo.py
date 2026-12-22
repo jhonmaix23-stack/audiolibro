@@ -162,6 +162,26 @@ def build_index_html(book_payload: dict, site_url: str | None, repo_url: str | N
     html = must_replace(html, '  <link rel="manifest" href="/manifest.webmanifest">',
                         "\n".join(extra_meta) + '\n  <link rel="manifest" href="/manifest.webmanifest">')
 
+    # La demo usa un tema claro cálido por defecto; el tema guardado se aplica antes de pintar
+    html = must_replace(
+        html,
+        '<meta name="theme-color" content="#0b0d12">',
+        '<meta name="theme-color" content="#FDFBF7">',
+    )
+    html = must_replace(
+        html,
+        '<body>',
+        """<body class="demo-mode" data-demo-theme="claro">
+  <script>
+    (function () {
+      try {
+        var t = JSON.parse(localStorage.getItem('al_web_theme_v1') || '"claro"');
+        if (['claro', 'sepia', 'oscuro', 'medianoche', 'bosque'].indexOf(t) < 0) t = 'claro';
+        document.body.setAttribute('data-demo-theme', t);
+      } catch (_) {}
+    })();
+  </script>""",
+    )
     # CSS extra de la demo
     html = must_replace(
         html,
@@ -205,7 +225,7 @@ def build_index_html(book_payload: dict, site_url: str | None, repo_url: str | N
         "                '<li>Abre la dirección publicada en GitHub Pages (o pide el enlace).</li>' +\n"
         "                '<li>Si tienes el proyecto en tu equipo, sirve esta carpeta con <code style=\"background:#0b0d12;padding:2px 6px;border-radius:6px;color:#ffd48a\">python3 -m http.server</code> y entra en <code style=\"background:#0b0d12;padding:2px 6px;border-radius:6px\">http://localhost:8000/</code>.</li>' +\n"
         "              '</ol>' +\n"
-        "              '<p style=\"margin:0;color:#8f99ad;font-size:13px\">La importación de libros, la síntesis de voz y la edición pertenecen a la versión local completa del proyecto.</p>' +\n"
+        "              '<p style=\"margin:0;color:#8f99ad;font-size:13px\">La demo permite leer la muestra y subir tus propios PDF, EPUB o TXT; la narración con voz neuronal y la edición pertenecen a la versión local completa.</p>' +\n"
         f"              '{repo_link}' +\n"
         "            '</div>' +\n"
         "          '</div>';\n"
@@ -307,6 +327,9 @@ def main() -> None:
     shutil.copyfile(DEMO_DIR / "ui.js", out_dir / "static" / "js" / "demo-ui.js")
     shutil.copyfile(DEMO_DIR / "reader.js", out_dir / "static" / "js" / "demo-reader.js")
     shutil.copyfile(DEMO_DIR / "demo.css", out_dir / "static" / "demo.css")
+    fonts_src = DEMO_DIR / "fonts"
+    if fonts_src.is_dir():
+        shutil.copytree(fonts_src, out_dir / "static" / "fonts")
     shutil.copyfile(DEMO_DIR / "sw.js", out_dir / "sw.js")
     dump_json(out_dir / "manifest.webmanifest", build_manifest(), pretty=True)
 
