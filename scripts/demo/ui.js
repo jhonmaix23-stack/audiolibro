@@ -101,36 +101,7 @@
     return m;
   }
 
-  /* ─────────────────────────── Banner y shell ─────────────────────────── */
-  function bannerHtml() {
-    return `<section id="demoBanner" class="demo-banner" aria-label="Información de la demo pública">
-      <div class="demo-banner-icon" aria-hidden="true">${svg('sparkles', 20)}</div>
-      <div class="demo-banner-text">
-        <div class="demo-banner-title"><span class="demo-badge">Demo pública</span><span data-demo-banner-title>Escucha la muestra o sube tu propio libro</span></div>
-        <div class="demo-banner-sub" data-demo-meta>Voz neuronal de muestra · Tus libros con la voz del navegador</div>
-      </div>
-      <div class="demo-banner-actions">
-        <button class="btn btn-primary btn-sm" type="button" data-demo-listen>${svg('play', 15)} Escuchar</button>
-        <button class="btn btn-sm" type="button" data-demo-about>${svg('info', 15)} Qué es esta demo</button>
-      </div>
-    </section>`;
-  }
-
-  function syncDemoBanner() {
-    const b = (S.books && S.books[0]) || S.content || null;
-    if (!b) return;
-    const title = document.querySelector('[data-demo-banner-title]');
-    if (title && b.title) title.textContent = `«${b.title}» y tus propios libros`;
-    const meta = document.querySelector('[data-demo-meta]');
-    if (meta) {
-      const bits = [];
-      if (b.author) bits.push(b.author);
-      if (b.duration_ms) bits.push(fmtDur(b.duration_ms));
-      bits.push('Sube un PDF, EPUB o TXT y léelo al instante');
-      meta.textContent = bits.join(' · ');
-    }
-  }
-
+  /* ─────────────────────────── Shell de la demo ─────────────────────────── */
   function startListening() {
     const b = (S.books && S.books[0]) || S.content || null;
     if (!b) { toast('Cargando la biblioteca…', 'info', 1500); return; }
@@ -150,27 +121,27 @@
     document.body.classList.add('demo-mode');
 
     const brandTag = $('.brand-tag');
-    if (brandTag) brandTag.textContent = 'Demo pública · Voz neuronal';
+    if (brandTag) brandTag.textContent = 'Demo pública';
 
     // "Subir libro" abre el selector real: PDF/EPUB/TXT se leen con la voz del navegador.
     const importBtn = $('#btnImport');
     if (importBtn) {
+      importBtn.setAttribute('data-import', '');
       importBtn.innerHTML = `${svg('upload', 18)} Subir libro`;
       importBtn.title = 'Subir un libro (PDF, EPUB, TXT, MD o HTML)';
     }
 
     const sideHint = $('.side-hint');
-    if (sideHint) sideHint.textContent = 'Demo pública: escucha la muestra o sube tus libros para leerlos con la voz del navegador. La voz neuronal se genera en la versión local.';
+    if (sideHint) sideHint.textContent = 'Demo pública: escucha la muestra o sube tus libros para leerlos con la voz del navegador.';
 
-    const main = $('#main');
-    if (main && !$('#demoBanner')) main.insertAdjacentHTML('afterbegin', bannerHtml());
+    // La vista de biblioteca ocupa toda la pantalla en móvil (sin barra superior).
+    const initialView = (typeof S !== 'undefined' && S && S.view) || 'library';
+    document.body.classList.toggle('demo-view-library', initialView === 'library');
 
     const statusText = $('#topbarStatusText');
     if (statusText) statusText.textContent = 'Demo';
     const statusPill = $('#topbarStatus');
     if (statusPill) statusPill.title = 'Demo estática servida desde GitHub Pages';
-
-    syncDemoBanner();
   }
 
   /* ─────────────────────────── Ajustes visuales por vista ─────────────────────────── */
@@ -182,7 +153,6 @@
     if (window.DemoWeb && typeof window.DemoWeb.renderHome === 'function') {
       try {
         window.DemoWeb.renderHome(root);
-        syncDemoBanner();
         return;
       } catch (err) {
         if (window.console && console.warn) console.warn('[demo-ui] renderHome', err);
@@ -228,7 +198,6 @@
         }
       }
     }
-    syncDemoBanner();
   }
 
   function enhanceBookBanners() {
@@ -256,7 +225,6 @@
         el.setAttribute('aria-disabled', 'true');
       });
     }
-    syncDemoBanner();
   }
 
   function enhanceVoicesView() {
@@ -498,6 +466,10 @@
     };
   }
 
+  wrap('showView', () => {
+    const view = (typeof S !== 'undefined' && S && S.view) || 'library';
+    document.body.classList.toggle('demo-view-library', view === 'library');
+  });
   wrap('renderLibrary', () => enhanceLibraryView());
   wrap('renderBook', () => enhanceBookView());
   wrap('renderBookBanners', () => enhanceBookBanners());
@@ -598,6 +570,14 @@
       e.preventDefault();
       e.stopPropagation();
       startListening();
+      return;
+    }
+    if (t.closest('[data-home-install]')) {
+      e.preventDefault();
+      e.stopPropagation();
+      try { closeDrawer(); } catch (_) {}
+      if (typeof triggerInstall === 'function') triggerInstall();
+      else if (typeof window.triggerInstall === 'function') window.triggerInstall();
       return;
     }
     // "Subir libro": selector real de archivos (PDF, EPUB, TXT, MD o HTML).

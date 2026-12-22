@@ -762,9 +762,8 @@
     if (pick.type === 'sample') {
       const b = pick.book;
       const pct = samplePercent(b);
-      const label = pct > 0 ? 'Continuar escuchando' : 'Escucha la muestra';
-      const sub = [b.author || 'Anónimo', b.chapter_count ? `${b.chapter_count} capítulos` : '', fmtDur(b.duration_ms) || '', 'Voz neuronal']
-        .filter(Boolean).join(' · ');
+      const label = pct > 0 ? 'Continuar escuchando' : 'Muestra en audio';
+      const sub = [b.author || 'Anónimo', fmtDur(b.duration_ms)].filter(Boolean).join(' · ');
       return `<section class="home-continue" data-book-open="${b.id}" role="button" tabindex="0" aria-label="${esc(b.title)}">
         <div class="home-continue-cover">${sampleCover(b, 'md')}</div>
         <div class="home-continue-info">
@@ -773,15 +772,13 @@
           <div class="home-continue-sub">${esc(sub)}</div>
           <div class="home-continue-progress"><div class="progress"><div class="progress-bar" style="width:${pct}%"></div></div><span>${pct}%</span></div>
         </div>
-        <div class="home-continue-actions">
-          <button class="btn btn-primary" type="button" data-book-play="${b.id}">${svg('play', 17)}<span>${pct > 0 ? 'Continuar' : 'Escuchar'}</span></button>
-        </div>
+        <button class="home-continue-play" type="button" data-book-play="${b.id}" aria-label="${pct > 0 ? 'Continuar' : 'Reproducir'} ${esc(b.title)}">${svg('play', 20)}</button>
       </section>`;
     }
     const m = pick.meta;
     const pct = webPercent(m);
     const label = pct > 0 ? 'Continuar leyendo' : 'Listo para leer';
-    const sub = [m.author || 'Voz del navegador', kindLabel(m.kind), fmtMinutes(estMinutes(m.chars))].join(' · ');
+    const sub = [m.author || kindLabel(m.kind), fmtMinutes(estMinutes(m.chars))].filter(Boolean).join(' · ');
     return `<section class="home-continue" data-web-open="${m.id}" role="button" tabindex="0" aria-label="${esc(m.title)}">
       <div class="home-continue-cover">${coverMarkup(m, 'md')}</div>
       <div class="home-continue-info">
@@ -790,43 +787,27 @@
         <div class="home-continue-sub">${esc(sub)}</div>
         <div class="home-continue-progress"><div class="progress"><div class="progress-bar" style="width:${pct}%"></div></div><span>${pct}%</span></div>
       </div>
-      <div class="home-continue-actions">
-        <button class="btn btn-primary" type="button" data-web-play="${m.id}">${svg('play', 17)}<span>${pct > 0 ? 'Continuar' : 'Leer'}</span></button>
-      </div>
+      <button class="home-continue-play" type="button" data-web-play="${m.id}" aria-label="${pct > 0 ? 'Continuar' : 'Leer'} ${esc(m.title)}">${svg('play', 20)}</button>
     </section>`;
   }
 
   function sampleCard(book) {
     const pct = samplePercent(book);
     return `<article class="home-book" data-book-open="${book.id}" role="button" tabindex="0" aria-label="${esc(book.title)}">
-      <div class="home-book-cover">
-        ${sampleCover(book)}
-        <span class="home-tag">Voz neuronal</span>
-        <button class="home-play" type="button" data-book-play="${book.id}" aria-label="Reproducir ${esc(book.title)}">${svg('play', 18)}</button>
-      </div>
+      <div class="home-book-cover">${sampleCover(book)}</div>
       <div class="home-book-title">${esc(book.title)}</div>
       <div class="home-book-author">${esc(book.author || 'Anónimo')}</div>
-      <div class="home-book-foot">
-        <div class="progress"><div class="progress-bar" style="width:${pct}%"></div></div>
-        <span>${pct ? `${pct}%` : fmtDur(book.duration_ms) || 'Muestra'}</span>
-      </div>
+      ${pct > 0 ? `<div class="home-book-progress" aria-hidden="true"><i style="width:${pct}%"></i></div>` : ''}
     </article>`;
   }
 
   function webCard(meta) {
     const pct = webPercent(meta);
     return `<article class="home-book" data-web-open="${meta.id}" role="button" tabindex="0" aria-label="${esc(meta.title)}">
-      <div class="home-book-cover">
-        ${coverMarkup(meta)}
-        <span class="home-tag">Voz del navegador</span>
-        <button class="home-del" type="button" data-web-delete="${meta.id}" title="Eliminar de este navegador" aria-label="Eliminar ${esc(meta.title)}">${svg('trash', 15)}</button>
-      </div>
+      <div class="home-book-cover">${coverMarkup(meta)}</div>
       <div class="home-book-title">${esc(meta.title)}</div>
       <div class="home-book-author">${esc(meta.author || kindLabel(meta.kind))}</div>
-      <div class="home-book-foot">
-        <div class="progress"><div class="progress-bar" style="width:${pct}%"></div></div>
-        <span>${pct ? `${pct}%` : fmtMinutes(estMinutes(meta.chars))}</span>
-      </div>
+      ${pct > 0 ? `<div class="home-book-progress" aria-hidden="true"><i style="width:${pct}%"></i></div>` : ''}
     </article>`;
   }
 
@@ -838,31 +819,32 @@
     let minutes = sample ? Math.round((Number(sample.duration_ms) || 0) / 60000) : 0;
     for (const m of metas) minutes += estMinutes(m.chars);
     const cont = pickContinue();
+    const sub = [`${count} ${count === 1 ? 'libro' : 'libros'}`, minutes ? fmtMinutes(minutes) : ''].filter(Boolean).join(' · ');
 
     root.innerHTML = `<div class="home">
       <header class="home-head">
         <div class="home-head-text">
-          <div class="eyebrow">Tu biblioteca</div>
           <h1 class="home-title">${greeting()}</h1>
-          <p class="home-sub">${count} ${count === 1 ? 'título' : 'títulos'}${minutes ? ` · ${fmtMinutes(minutes)} de audio y lectura` : ''}. Sube un PDF, EPUB o TXT y escúchalo al instante.</p>
+          <p class="home-sub">${esc(sub)}</p>
         </div>
-        <button class="btn btn-primary home-upload" type="button" data-import>${svg('plus', 18)}<span>Subir libro</span></button>
+        <div class="home-head-actions">
+          <button class="home-install" type="button" data-home-install aria-label="Instalar aplicación" title="Instalar aplicación">${svg('download', 19)}</button>
+          <button class="btn btn-primary home-upload" type="button" data-import>${svg('plus', 18)}<span>Subir libro</span></button>
+        </div>
       </header>
       ${continueHtml(cont)}
       <div class="home-sec">
         <h2>Tus libros <span>${count}</span></h2>
-        <button class="home-link" type="button" data-import>${svg('upload', 15)} Añadir</button>
       </div>
-      <div class="home-grid">
+      ${count ? `<div class="home-grid">
         ${sample ? sampleCard(sample) : ''}
         ${metas.map(webCard).join('')}
-        <button class="home-add" type="button" data-import>
-          <span class="home-add-ic">${svg('plus', 24)}</span>
-          <b>Subir libro</b>
-          <span>PDF · EPUB · TXT</span>
-        </button>
-      </div>
-      <p class="home-foot">${svg('info', 14)} <span>Los libros que subes se guardan solo en este navegador y se leen con la voz de tu dispositivo. Nada se envía a Internet.</span></p>
+      </div>` : `<div class="home-empty">
+        <div class="home-empty-ic">${svg('folder', 26)}</div>
+        <b>Tu biblioteca está vacía</b>
+        <span>Sube un PDF, EPUB o TXT y escúchalo o léelo al instante.</span>
+        <button class="btn btn-primary" type="button" data-import>${svg('plus', 18)} Subir libro</button>
+      </div>`}
     </div>`;
 
     const nav = one('#navBookCount');
@@ -996,6 +978,7 @@
         <label class="wr-field"><span>Velocidad <b id="wrRateVal">1×</b></span><input id="wrRateRange" type="range" min="0.6" max="2" step="0.05" value="1"></label>
         <div class="wr-field wr-field-row"><span>Tamaño de letra</span><div class="wr-size"><button type="button" data-wr-font="-1">A−</button><b id="wrFontVal">19</b><button type="button" data-wr-font="1">A+</button></div></div>
         <p class="wr-hint">La voz la pone tu dispositivo. Si no aparece ninguna voz en español, instala una desde los ajustes de accesibilidad del sistema.</p>
+        <button class="wr-delete" type="button" data-wr-delete>${svg('trash', 16)}<span>Eliminar de este navegador</span></button>
       </div>
     </div>`);
 
@@ -1366,6 +1349,8 @@
         if (history.state && history.state.webReader) history.replaceState(null, '', location.pathname + location.search);
       } catch (_) {}
       closeReader();
+      R.id = null;
+      R.meta = null;
     }
     await removeRecord(id);
     const map = progressMap();
@@ -1412,6 +1397,11 @@
     const t = e.target;
     if (!t || !t.closest) return;
 
+    if (t.closest('[data-wr-delete]')) {
+      e.preventDefault();
+      if (R.meta) deleteWebBook(R.meta.id);
+      return;
+    }
     if (t.closest('[data-wr-close]')) { e.preventDefault(); requestClose(); return; }
     if (t.closest('[data-wr-settings]')) { e.preventDefault(); togglePanel(); return; }
     if (t.closest('[data-wr-prev]')) { e.preventDefault(); stepParagraph(-1); return; }

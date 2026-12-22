@@ -1,7 +1,7 @@
 /* Audiolibro · Service Worker de la demo pública (GitHub Pages)
    Cachea el shell y los datos ligeros para abrir la interfaz sin conexión.
    El audio por capítulos y las exportaciones grandes van siempre a la red. */
-const CACHE_NAME = 'audiolibro-demo-v2';
+const CACHE_NAME = 'audiolibro-demo-v3';
 const SCOPE = self.registration.scope;
 const abs = (rel) => new URL(rel, SCOPE).href;
 
@@ -31,7 +31,8 @@ const SHELL = [
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(SHELL))
+      // cache:'reload' evita que el shell nuevo se llene con copias viejas de la caché HTTP
+      .then((cache) => cache.addAll(SHELL.map((rel) => new Request(abs(rel), { cache: 'reload' }))))
       .catch(() => {})
       .then(() => self.skipWaiting())
   );
