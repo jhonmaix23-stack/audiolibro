@@ -1,0 +1,17 @@
+# Entorno virtual y cachés de Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datos locales (base de datos, libros importados, audio, exportaciones)
+/data/
+
+# Modelos de voz (Piper / Kokoro): pesan cientos de MB y se descargan aparte
+/models/
+
+# Sistema y temporales
+.DS_Store
+Thumbs.db
+*.log
+/tmp/

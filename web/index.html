@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Audiolibro: tu biblioteca de audiolibros con voz neuronal local, sincronización palabra por palabra y exportación M4B/MP3. Gratis y privada.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Audiolibro">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/static/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/icons/icon-192.png">
+  <link rel="stylesheet" href="/static/styles.css">
+  <title>Audiolibro · Tu biblioteca narrada</title>
+  <script>
+    /* Si alguien abre este archivo con doble clic (file://), no hay servidor:
+       los scripts /static/... y la API /api/... no existen. Mostramos una explicación clara. */
+    if (location.protocol === 'file:') {
+      document.addEventListener('DOMContentLoaded', function () {
+        document.body.innerHTML =
+          '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#0b0d12;color:#eef1f7;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif">' +
+            '<div style="max-width:620px;background:#151a26;border:1px solid #2a3244;border-radius:18px;padding:28px 26px;line-height:1.65;box-shadow:0 20px 60px rgba(0,0,0,.45)">' +
+              '<div style="font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#f2b24c;margin-bottom:8px">Audiolibro · aviso</div>' +
+              '<h1 style="font-size:24px;margin:0 0 10px">Esta página necesita su servidor local</h1>' +
+              '<p style="margin:0 0 14px;color:#aab3c5">Has abierto <code style="background:#0b0d12;padding:2px 6px;border-radius:6px">index.html</code> directamente. Eso solo muestra el esqueleto: la biblioteca, la importación de PDF/EPUB, las voces neuronales (Piper/Kokoro), el audio y las exportaciones se ejecutan en el servidor local, no dentro del HTML.</p>' +
+              '<p style="margin:0 0 8px;color:#eef1f7;font-weight:700">Cómo abrirla bien:</p>' +
+              '<ol style="margin:0 0 16px;padding-left:22px;color:#aab3c5">' +
+                '<li>En este equipo, abre una terminal en la carpeta del proyecto y ejecuta <code style="background:#0b0d12;padding:2px 6px;border-radius:6px;color:#ffd48a">./iniciar.sh</code></li>' +
+                '<li>Entra en <a href="http://localhost:8787" style="color:#f2b24c;font-weight:700">http://localhost:8787</a></li>' +
+                '<li>Desde el móvil o la tablet, usa <b>http://IP-del-equipo:8787</b> en la misma Wi-Fi.</li>' +
+              '</ol>' +
+              '<p style="margin:0;color:#8f99ad;font-size:13px">No es una página estática: el motor de voces, la base de datos y ffmpeg se ejecutan en tu equipo. El archivo HTML por sí solo no puede narrar ni guardar libros.</p>' +
+            '</div>' +
+          '</div>';
+      });
+    }
+  </script>
+</head>
+<body>
+  <div id="offlineBanner" class="offline-banner hidden" role="status">
+    <span class="offline-dot"></span> Sin conexión con el servidor. La interfaz sigue disponible; vuelve a intentarlo cuando recuperes la conexión.
+  </div>
+
+  <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true"></div>
+
+  <div class="app-shell">
+    <aside id="sidebar" class="sidebar" aria-label="Navegación principal">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8M8 11h6"/></svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">Audiolibro</div>
+          <div class="brand-tag">Voz neuronal · 100% local</div>
+        </div>
+      </div>
+
+      <button id="btnImport" class="btn btn-primary btn-block" type="button">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 21h14a2 2 0 0 0 2-2v-3"/><path d="M3 16v3a2 2 0 0 0 2 2"/></svg>
+        Importar libro
+      </button>
+
+      <nav class="side-nav" aria-label="Secciones">
+        <button class="nav-item active" data-view="library" type="button">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Biblioteca</span>
+          <span id="navBookCount" class="nav-badge"></span>
+        </button>
+        <button class="nav-item" data-view="voices" type="button">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+          <span>Voces</span>
+        </button>
+        <button class="nav-item" data-view="storage" type="button">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="2" y1="12" y2="12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/><line x1="6" x2="6.01" y1="16" y2="16"/><line x1="10" x2="10.01" y1="16" y2="16"/></svg>
+          <span>Almacenamiento</span>
+        </button>
+        <button class="nav-item" data-view="settings" type="button">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+          <span>Ajustes</span>
+        </button>
+      </nav>
+
+      <div class="side-section-title">Mi biblioteca</div>
+      <div id="libList" class="lib-list"></div>
+
+      <div class="sidebar-footer">
+        <div id="storageMini" class="storage-mini"></div>
+        <div class="side-hint">Funciona en tu red local. Añade la app a tu pantalla de inicio en Android, iOS o laptop.</div>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header id="topbar" class="topbar">
+        <button id="btnMenu" class="icon-btn mobile-only" type="button" aria-label="Abrir menú">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+        <div id="topbarTitle" class="topbar-title">Biblioteca</div>
+        <div class="topbar-actions">
+          <button id="btnInstall" class="btn btn-ghost btn-sm hidden" type="button">Instalar app</button>
+          <span id="topbarStatus" class="status-pill ok"><span class="dot"></span><span id="topbarStatusText">Local</span></span>
+        </div>
+      </header>
+
+      <main id="main" class="main">
+        <section id="view-library" class="view" aria-label="Biblioteca"></section>
+        <section id="view-book" class="view hidden" aria-label="Libro"></section>
+        <section id="view-voices" class="view hidden" aria-label="Voces"></section>
+        <section id="view-storage" class="view hidden" aria-label="Almacenamiento"></section>
+        <section id="view-settings" class="view hidden" aria-label="Ajustes"></section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Barra de reproducción -->
+  <footer id="playerbar" class="playerbar hidden" aria-label="Reproductor">
+    <div class="pb-progress-mobile"><div id="pbProgFillM" class="pb-prog-fill"></div></div>
+    <div class="pb-left" id="pbLeft" role="button" tabindex="0" aria-label="Abrir reproductor completo">
+      <div id="pbCover" class="cover cover-sm"></div>
+      <div class="pb-meta">
+        <div id="pbTitle" class="pb-title">—</div>
+        <div id="pbChapter" class="pb-sub">—</div>
+      </div>
+    </div>
+    <div class="pb-center">
+      <div class="pb-controls">
+        <button id="pbPrevCh" class="icon-btn pb-desk" type="button" title="Capítulo anterior" aria-label="Capítulo anterior"></button>
+        <button id="pbBack" class="icon-btn pb-desk" type="button" title="Retroceder 10 segundos" aria-label="Retroceder 10 segundos"></button>
+        <button id="pbPlay" class="play-btn" type="button" title="Reproducir / pausar" aria-label="Reproducir"></button>
+        <button id="pbFwd" class="icon-btn pb-desk" type="button" title="Avanzar 10 segundos" aria-label="Avanzar 10 segundos"></button>
+        <button id="pbNextCh" class="icon-btn pb-desk" type="button" title="Capítulo siguiente" aria-label="Capítulo siguiente"></button>
+      </div>
+      <div class="pb-progress-row">
+        <span id="pbCur" class="pb-time">0:00</span>
+        <div class="range-wrap pb-range">
+          <div id="pbProgFill" class="pb-prog-fill"></div>
+          <input id="pbSeek" type="range" min="0" max="1000" value="0" step="1" aria-label="Progreso del capítulo">
+        </div>
+        <span id="pbDur" class="pb-time">0:00</span>
+      </div>
+    </div>
+    <div class="pb-right">
+      <button id="pbSpeed" class="pill-btn" type="button" title="Velocidad de reproducción">1×</button>
+      <button id="pbSleep" class="icon-btn pb-desk" type="button" title="Temporizador de sueño" aria-label="Temporizador de sueño"></button>
+      <button id="pbBookmark" class="icon-btn pb-desk" type="button" title="Añadir marcador" aria-label="Añadir marcador"></button>
+      <div class="vol-wrap pb-desk">
+        <button id="pbMute" class="icon-btn" type="button" title="Silenciar" aria-label="Silenciar"></button>
+        <input id="pbVol" type="range" min="0" max="1" step="0.01" value="1" aria-label="Volumen">
+      </div>
+      <button id="pbNextM" class="icon-btn pb-mobile" type="button" title="Capítulo siguiente" aria-label="Capítulo siguiente"></button>
+      <button id="pbExpand" class="icon-btn pb-desk" type="button" title="Reproductor completo" aria-label="Reproductor completo"></button>
+    </div>
+  </footer>
+
+  <!-- Hoja del reproductor completo -->
+  <div id="playerSheet" class="sheet hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Reproductor completo"></div>
+
+  <!-- Modales -->
+  <div id="modalRoot"></div>
+
+  <!-- Notificaciones -->
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+
+  <audio id="audioEl" preload="auto"></audio>
+  <script src="/static/js/util.js" defer></script>
+  <script src="/static/js/player.js" defer></script>
+  <script src="/static/js/library.js" defer></script>
+  <script src="/static/js/book.js" defer></script>
+  <script src="/static/js/modals.js" defer></script>
+  <script src="/static/js/misc.js" defer></script>
+  <script src="/static/js/boot.js" defer></script>
+</body>
+</html>

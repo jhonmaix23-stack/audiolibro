@@ -1,0 +1,3631 @@
+1
+00:00:00,200 --> 00:00:05,842
+Una mañana, tras un sueño intranquilo, Gregorio Samsa se despertó convertido en un monstruoso insecto.
+
+2
+00:00:06,142 --> 00:00:18,774
+Estaba echado de espaldas sobre un duro caparazón y, al alzar la cabeza, vio su vientre convexo y oscuro, surcado por curvadas callosidades, sobre el que casi no se aguantaba la colcha, que estaba a punto de escurrirse hasta el suelo.
+
+3
+00:00:19,074 --> 00:00:26,214
+Numerosas patas, penosamente delgadas en comparación con el grosor normal de sus piernas, se agitaban sin concierto.
+
+4
+00:00:26,814 --> 00:00:28,057
+—¿Qué me ha ocurrido?
+
+5
+00:00:28,657 --> 00:00:30,131
+No estaba soñando.
+
+6
+00:00:30,431 --> 00:00:35,040
+Su habitación, una habitación normal, aunque muy pequeña, tenía el aspecto habitual.
+
+7
+00:00:35,340 --> 00:00:46,416
+Sobre la mesa había desparramado un muestrario de paños —Samsa era viajante de comercio—, y de la pared colgaba una estampa recientemente recortada de una revista ilustrada y puesta en un marco dorado.
+
+8
+00:00:46,716 --> 00:00:56,863
+La estampa mostraba a una mujer tocada con un gorro de pieles, envuelta en una estola también de pieles, y que, muy erguida, esgrimía un amplio manguito, asimismo de piel, que ocultaba todo su antebrazo.
+
+9
+00:00:57,463 --> 00:01:06,449
+Gregorio miró hacia la ventana; estaba nublado, y sobre el cinc del alféizar repiqueteaban las gotas de lluvia, lo que le hizo sentir una gran melancolía.
+
+10
+00:01:07,049 --> 00:01:11,542
+«Bueno —pensó—; ¿y si siguiese durmiendo un rato y me olvidase de todas estas locuras?»
+
+11
+00:01:11,842 --> 00:01:19,621
+Pero no era posible, pues Gregorio tenía la costumbre de dormir sobre el lado derecho, y su actual estado no le permitía adoptar tal postura.
+
+12
+00:01:19,921 --> 00:01:22,731
+Por más que se esforzara volvía a quedar de espaldas.
+
+13
+00:01:23,031 --> 00:01:35,569
+Intentó en vano esta operación numerosas veces; cerró los ojos para no tener que ver aquella confusa agitación de patas, que no cesó hasta que notó en el costado un dolor leve y punzante, un dolor jamás sentido hasta entonces.
+
+14
+00:01:36,169 --> 00:01:39,752
+—¡Qué cansada es la profesión que he elegido! —se dijo—.
+
+15
+00:01:40,052 --> 00:01:41,515
+Siempre de viaje.
+
+16
+00:01:41,815 --> 00:02:00,171
+Las preocupaciones son mucho mayores cuando se trabaja fuera, por no hablar de las molestias propias de los viajes: estar pendiente de los enlaces de los trenes; la comida mala, irregular; relaciones que cambian constantemente, que nunca llegan a ser verdaderamente cordiales, y en las que no tienen cabida los sentimientos.
+
+17
+00:02:00,471 --> 00:02:01,945
+¡Al diablo con todo!
+
+18
+00:02:02,545 --> 00:02:05,041
+Sintió en el vientre una ligera picazón.
+
+19
+00:02:05,341 --> 00:02:11,367
+Lentamente, se estiró sobre la espalda en dirección a la cabecera de la cama, para poder alzar mejor la cabeza.
+
+20
+00:02:11,667 --> 00:02:15,487
+Vio que el sitio que le picaba estaba cubierto de extraños puntitos blancos.
+
+21
+00:02:15,787 --> 00:02:21,859
+Intentó rascarse con una pata; pero tuvo que retirarla inmediatamente, pues el roce le producía escalofríos.
+
+22
+00:02:22,459 --> 00:02:24,955
+—Estoy atontado de tanto madrugar —se dijo—.
+
+23
+00:02:25,255 --> 00:02:27,031
+No duermo lo suficiente.
+
+24
+00:02:27,331 --> 00:02:29,665
+Hay viajantes que viven mucho mejor.
+
+25
+00:02:29,965 --> 00:02:36,071
+Cuando a media mañana regreso a la fonda para anotar los pedidos, me los encuentro desayunando cómodamente sentados.
+
+26
+00:02:36,371 --> 00:02:40,121
+Si yo, con el jefe que tengo, hiciese lo mismo, me despedirían en el acto.
+
+27
+00:02:40,421 --> 00:02:43,626
+Lo cual, probablemente sería lo mejor que me podría pasar.
+
+28
+00:02:43,926 --> 00:02:47,200
+Si no fuese por mis padres, ya hace tiempo que me hubiese marchado.
+
+29
+00:02:47,500 --> 00:02:51,099
+Hubiera ido a ver el director y le habría dicho todo lo que pienso.
+
+30
+00:02:51,399 --> 00:02:58,969
+Se caería de la mesa, ésa sobre la que se sienta para, desde aquella altura, hablar a los empleados, que, como es sordo, han de acercársele mucho.
+
+31
+00:02:59,269 --> 00:03:01,614
+Pero todavía no he perdido la esperanza.
+
+32
+00:03:01,914 --> 00:03:08,160
+En cuanto haya reunido la cantidad necesaria para pagarle la deuda de mis padres —unos cinco o seis años todavía—, me va a oír.
+
+33
+00:03:08,460 --> 00:03:12,257
+Bueno; pero, por ahora, lo que tengo que hacer es levantarme, que el tren sale a las cinco.
+
+34
+00:03:12,857 --> 00:03:16,607
+Volvió los ojos hacia el despertador, que tictaqueaba encima del baúl.
+
+35
+00:03:17,207 --> 00:03:20,058
+—¡Dios mío! —exclamó para sí.
+
+36
+00:03:20,658 --> 00:03:25,151
+Eran más de las seis y media, y las manecillas seguían avanzando tranquilamente.
+
+37
+00:03:25,451 --> 00:03:28,528
+En realidad, ya eran casi las siete menos cuarto.
+
+38
+00:03:28,828 --> 00:03:30,894
+¿Es que no había sonado el despertador?
+
+39
+00:03:31,194 --> 00:03:34,863
+Desde la cama se veía que estaba puesto a las cuatro; por tanto, tenía que haber sonado.
+
+40
+00:03:35,163 --> 00:03:39,482
+Pero ¿era posible seguir durmiendo a pesar de aquel sonido que hacía estremecer hasta los muebles?
+
+41
+00:03:39,782 --> 00:03:41,733
+Su sueño no había sido tranquilo.
+
+42
+00:03:42,033 --> 00:03:45,481
+Pero, por eso mismo, debía de haber dormido al final más profundamente.
+
+43
+00:03:45,781 --> 00:03:47,127
+¿Qué podía hacer ahora?
+
+44
+00:03:47,427 --> 00:03:51,688
+El tren siguiente salía a las siete; para cogerlo tendría que darse muchísima prisa.
+
+45
+00:03:51,988 --> 00:03:56,574
+El muestrario no estaba aún empaquetado, y él mismo no se sentía nada dispuesto.
+
+46
+00:03:56,874 --> 00:04:06,708
+Además, aunque alcanzase el tren, no evitaría reprimenda del amo, pues el mozo del almacén, que había acudido al tren a las cinco, debía de haber dado ya cuenta de su falta.
+
+47
+00:04:07,008 --> 00:04:10,735
+El mozo era un esbirro del dueño, sin dignidad ni consideración.
+
+48
+00:04:11,035 --> 00:04:13,426
+Y si dijese que estaba enfermo, ¿qué pasaría?
+
+49
+00:04:13,726 --> 00:04:21,331
+Pero esto, además de ser muy penoso, despertaría sospechas, pues Gregorio, en los cinco años que llevaba empleado, no había estado nunca enfermo.
+
+50
+00:04:21,631 --> 00:04:24,429
+Vendría el gerente con el médico del Montepío.
+
+51
+00:04:24,729 --> 00:04:37,987
+Se desharía en reproches, delante de los padres, respecto a la holgazanería de Gregorio, y refutaría cualquier objeción con el dictamen del doctor, para quien todos los hombres están siempre sanos y sólo padecen de horror al trabajo.
+
+52
+00:04:38,287 --> 00:04:42,641
+Y la verdad es que, en este caso, su diagnóstico no habría sido del todo infundado.
+
+53
+00:04:42,941 --> 00:04:49,930
+Salvo cierta somnolencia, fuera de lugar después de tan prolongado sueño, Gregorio se sentía francamente bien, además de muy hambriento.
+
+54
+00:04:50,530 --> 00:05:00,480
+Mientras pensaba atropelladamente, sin decidirse a levantarse, y justo en el momento en que el despertador daba las siete menos cuarto, llamaron a la puerta que estaba junto a la cabecera de la cama.
+
+55
+00:05:01,080 --> 00:05:04,110
+—Gregorio —dijo la voz de su madre—, son las siete menos cuarto.
+
+56
+00:05:04,410 --> 00:05:06,268
+¿No tenías que ir de viaje?
+
+57
+00:05:06,868 --> 00:05:08,377
+¡Qué voz tan dulce!
+
+58
+00:05:08,677 --> 00:05:23,341
+Gregorio se horrorizó al oír en cambio suya propia, que era la de siempre, pero mezclada con un penoso y estridente silbido, en el cual las palabras, al principio claras, se confundían luego y sonaban de forma tal que uno no estaba seguro de haberlas oído.
+
+59
+00:05:23,641 --> 00:05:29,492
+Gregorio hubiera querido dar una explicación detallada; pero, al oír su propia voz, se limitó a decir:
+
+60
+00:05:30,092 --> 00:05:31,183
+—Sí, sí.
+
+61
+00:05:31,483 --> 00:05:32,807
+Gracias, madre.
+
+62
+00:05:33,107 --> 00:05:34,338
+Ya me levanto.
+
+63
+00:05:34,938 --> 00:05:42,310
+A través de la puerta de madera, la transformación de la voz de Gregorio no debió notarse, pues la madre se tranquilizó con esta respuesta y se retiró.
+
+64
+00:05:42,610 --> 00:05:47,916
+Pero este breve diálogo reveló que Gregorio, contrariamente a lo que se creía, estaba todavía en casa.
+
+65
+00:05:48,216 --> 00:05:51,803
+Llegó el padre a su vez y, golpeando ligeramente la puerta, llamó:
+
+66
+00:05:52,403 --> 00:05:53,448
+—¡Gregorio!
+
+67
+00:05:53,748 --> 00:05:54,805
+¡Gregorio!
+
+68
+00:05:55,105 --> 00:05:56,080
+¿Qué pasa?
+
+69
+00:05:56,680 --> 00:06:00,360
+Esperó un momento y volvió a insistir, alzando la voz:
+
+70
+00:06:00,960 --> 00:06:01,994
+—¡Gregorio!
+
+71
+00:06:02,594 --> 00:06:06,518
+Mientras tanto, detrás de la otra puerta, la hermana le preguntaba suavemente:
+
+72
+00:06:07,118 --> 00:06:08,824
+—Gregorio, ¿no estás bien?
+
+73
+00:06:09,124 --> 00:06:10,471
+¿Necesitas algo?
+
+74
+00:06:11,071 --> 00:06:20,057
+—Ya estoy bien —respondió Gregorio a ambos a un tiempo, esforzándose por pronunciar con claridad, y hablando con gran lentitud, para disimular el insólito sonido de su voz.
+
+75
+00:06:20,357 --> 00:06:24,154
+El padre reanudó su desayuno, pero la hermana siguió susurrando:
+
+76
+00:06:24,754 --> 00:06:26,507
+—Abre, Gregorio, por favor.
+
+77
+00:06:27,107 --> 00:06:37,022
+Gregorio no tenía la menor intención de abrir, felicitándose, por el contrario, de la precaución —contraída en los viajes— de encerrarse en su cuarto por la noche, aun en su propia casa.
+
+78
+00:06:37,622 --> 00:06:43,357
+Lo primero que tenía que hacer era levantarse tranquilamente, arreglarse sin que le molestaran y, sobre todo, desayunar.
+
+79
+00:06:43,657 --> 00:06:49,102
+Sólo después de hecho todo esto pensaría en lo demás, pues se daba cuenta de que en la cama no podía pensar con claridad.
+
+80
+00:06:49,402 --> 00:07:04,437
+Recordaba haber sentido en más de una ocasión un vago malestar en la cama, producido, sin duda, por alguna postura incómoda, la cual, una vez levantado, se disipaba rápidamente; y tenía curiosidad por ver desvanecerse paulatinamente sus imaginaciones de hoy.
+
+81
+00:07:04,737 --> 00:07:11,482
+En cuanto al cambio de su voz era simplemente el preludio de un resfriado, enfermedad profesional del viajante de comercio.
+
+82
+00:07:12,082 --> 00:07:14,265
+Apartar la colcha era cosa fácil.
+
+83
+00:07:14,565 --> 00:07:17,886
+Le bastaría con arquearse un poco y la colcha caería por sí sola.
+
+84
+00:07:18,186 --> 00:07:22,110
+Pero la dificultad estaba en la extraordinaria anchura de Gregorio.
+
+85
+00:07:22,410 --> 00:07:31,675
+Para incorporarse, podía haberse apoyado en brazos y manos; pero, en su lugar, tenía ahora innumerables patas en constante agitación y le era imposible controlarlas.
+
+86
+00:07:31,975 --> 00:07:34,262
+Y el caso es que quería incorporarse.
+
+87
+00:07:34,562 --> 00:07:41,307
+Se estiraba; lograba por fin dominar una de sus patas; pero, mientras tanto, las demás proseguían su anárquica y penosa agitación.
+
+88
+00:07:41,907 --> 00:07:44,810
+«No es bueno haraganear en la cama», pensó Gregorio.
+
+89
+00:07:45,410 --> 00:07:48,335
+Primero intentó sacar la parte inferior del cuerpo.
+
+90
+00:07:48,635 --> 00:07:55,857
+Pero dicha parte inferior —que no había visto todavía y que, por tanto, no podía imaginar con exactitud— resultó sumamente difícil de mover.
+
+91
+00:07:56,157 --> 00:07:58,606
+Inició la operación muy lentamente.
+
+92
+00:07:58,906 --> 00:08:02,134
+Hizo acopio de energías y se arrastró hacia delante.
+
+93
+00:08:02,434 --> 00:08:12,233
+Pero calculó mal la dirección, se dio un fuerte golpe contra los pies de la cama, y el dolor subsiguiente le reveló que la parte inferior de su cuerpo era quizá, en su nuevo estado, la más sensible.
+
+94
+00:08:12,533 --> 00:08:17,897
+Intentó, pues, sacar la parte superior, y volvió cuidadosamente la cabeza hacia el borde del lecho.
+
+95
+00:08:18,197 --> 00:08:26,022
+Hizo esto sin problemas y, a pesar de su anchura y su peso, el cuerpo siguió por fin, lentamente, el movimiento iniciado por la cabeza.
+
+96
+00:08:26,322 --> 00:08:35,203
+Pero entonces tuvo miedo de continuar avanzando de aquella forma, porque, si se dejaba caer así, sin duda se haría daño en la cabeza; y ahora menos que nunca quería Gregorio perder el sentido.
+
+97
+00:08:35,503 --> 00:08:37,210
+Prefería quedarse en la cama.
+
+98
+00:08:37,810 --> 00:08:59,474
+Pero cuando, después de realizar a la inversa los mismos movimientos, en medio de grandes esfuerzos y jadeos, se halló de nuevo en la misma posición y volvió a ver sus patas moviéndose frenéticamente, comprendió que no podía hacer otra cosa, y volvió a pensar que no debía seguir en la cama y que lo más sensato era arriesgarlo todo, aunque sólo tuviera una mínima posibilidad.
+
+99
+00:08:59,774 --> 00:09:04,883
+Pero en seguida recordó que meditar serenamente era mejor que tomar decisiones drásticas.
+
+100
+00:09:05,183 --> 00:09:13,031
+Sus ojos se clavaron en la ventana; pero, por desgracia, la niebla que aquella mañana ocultaba por completo el lado opuesto de la calle, pocos ánimos le infundió.
+
+101
+00:09:13,631 --> 00:09:16,023
+«Las siete ya —pensó al oír el despertador—.
+
+102
+00:09:16,323 --> 00:09:18,703
+¡Las siete ya, y todavía sigue la niebla!»
+
+103
+00:09:19,303 --> 00:09:27,186
+Durante unos momentos permaneció echado, inmóvil y respirando lentamente, como si esperase que el silencio le devolviera a su estado normal.
+
+104
+00:09:27,786 --> 00:09:33,347
+Pero, al poco rato, pensó: «Antes de que den las siete y cuarto es indispensable que me haya levantado.
+
+105
+00:09:33,647 --> 00:09:38,790
+Además, seguramente vendrá alguien del almacén a preguntar por mí, pues abren antes de las siete.»
+
+106
+00:09:39,090 --> 00:09:42,573
+Se dispuso a salir de la cama, balanceándose sobre su borde.
+
+107
+00:09:42,873 --> 00:09:49,688
+Dejándose caer de esta forma, la cabeza, que pensaba mantener firmemente erguida, probablemente no sufriría daño ninguno.
+
+108
+00:09:49,988 --> 00:09:54,783
+La espalda parecía resistente, y no le pasaría nada al dar con ella en la alfombra.
+
+109
+00:09:55,083 --> 00:10:01,411
+Únicamente le hacía vacilar el temor al estrépito que esto habría de producir, y que sin duda asustaría a su familia.
+
+110
+00:10:01,711 --> 00:10:04,729
+Pero no quedaba más remedio que correr el riesgo.
+
+111
+00:10:05,329 --> 00:10:15,999
+Ya estaba Gregorio con casi medio cuerpo fuera de la cama (el nuevo método era como un juego, pues consistía simplemente en balancearse hacia atrás), cuando cayó en cuenta de que todo sería muy sencillo si alguien viniese en su ayuda.
+
+112
+00:10:16,299 --> 00:10:20,490
+Con dos personas robustas (y pensaba en su padre y en la criada) bastaría.
+
+113
+00:10:20,790 --> 00:10:33,352
+Sólo tendrían que pasar los brazos por debajo de su abombada espalda, sacarle de la cama y, agachándose luego con la carga, dejar que se estirara en el suelo, en donde era de suponer que las patas se mostrarían útiles.
+
+114
+00:10:33,652 --> 00:10:39,817
+Ahora bien, y prescindiendo del hecho de que las puertas estaban cerradas con llave, ¿convenía realmente pedir ayuda?
+
+115
+00:10:40,117 --> 00:10:43,739
+Pese a lo apurado de su situación, no pudo por menos de sonreír.
+
+116
+00:10:44,339 --> 00:10:52,397
+Había adelantado ya tanto, que un solo balanceo, algo más enérgico que los anteriores, bastaría para hacerle bascular sobre el borde de la cama.
+
+117
+00:10:52,697 --> 00:10:58,711
+Además pronto no le quedaría más remedio que decidirse, pues sólo faltaban cinco minutos para las siete y cuarto.
+
+118
+00:10:59,011 --> 00:11:01,541
+En ese momento, llamaron a la puerta del piso.
+
+119
+00:11:02,141 --> 00:11:08,422
+«Debe ser alguien del almacén», pensó Gregorio, mientras sus patas se agitaban cada vez más rápidamente.
+
+120
+00:11:08,722 --> 00:11:11,416
+Por un momento permaneció todo en silencio.
+
+121
+00:11:11,716 --> 00:11:15,571
+«No abren», pensó entonces, aferrándose a tan descabellada esperanza.
+
+122
+00:11:15,871 --> 00:11:21,362
+Pero, como no podía por menos de suceder, oyó aproximarse a la puerta las fuertes pisadas de la criada.
+
+123
+00:11:21,662 --> 00:11:23,171
+Y la puerta se abrió.
+
+124
+00:11:23,471 --> 00:11:28,046
+A Gregorio le bastó oír la primera palabra del visitante para percatarse de quién era.
+
+125
+00:11:28,346 --> 00:11:30,052
+Era el gerente en persona.
+
+126
+00:11:30,352 --> 00:11:37,342
+¿Por qué estaría Gregorio condenado a trabajar en la cual la más mínima ausencia despertaba inmediatamente las más terribles sospechas?
+
+127
+00:11:37,642 --> 00:11:40,416
+¿Es que los empleados eran todos unos sinvergüenzas?
+
+128
+00:11:40,716 --> 00:11:49,238
+¿Es que no podía haber entre ellos algún hombre de bien que, después de perder un par de horas en la mañana, se volviese loco de remordimiento y no estuviera en condiciones de abandonar la cama?
+
+129
+00:11:49,538 --> 00:12:03,783
+¿Es que no bastaba con mandar a un chico a preguntar (suponiendo que tuviese fundamento esa manía de averiguar), sino que tenía que venir el mismísimo gerente a enterar a una inocente familia de que sólo él tenía autoridad para intervenir en la investigación de tan grave asunto?
+
+130
+00:12:04,083 --> 00:12:09,772
+Y Gregorio, excitado por estos pensamientos más que decidido a ello, se tiró violentamente de la cama.
+
+131
+00:12:10,072 --> 00:12:12,383
+Se oyó un golpe sordo, pero no demasiado.
+
+132
+00:12:12,683 --> 00:12:21,112
+La alfombra amortiguó la caída; la espalda tenía mayor elasticidad de lo que Gregorio había supuesto, y esto evitó que el ruido fuese tan estrepitoso como había temido.
+
+133
+00:12:21,412 --> 00:12:28,738
+Pero no tuvo cuidado de mantener la cabeza suficientemente erguida; se lastimó y el dolor le hizo frotarla furiosamente contra la alfombra.
+
+134
+00:12:29,238 --> 00:12:29,239
+Parte 2
+
+135
+00:12:29,438 --> 00:12:33,513
+—Algo ha ocurrido ahí dentro —dijo el gerente en la habitación de la izquierda.
+
+136
+00:12:33,813 --> 00:12:40,396
+Gregorio intentó imaginar que al gerente pudiera sucederle algún día lo mismo que hoy a él, cosa ciertamente posible.
+
+137
+00:12:40,696 --> 00:12:48,591
+Pero el gerente, como replicando con energía a esta suposición, dio unos cuantos pasos por el cuarto vecino, haciendo crujir sus zapatos de charol.
+
+138
+00:12:48,891 --> 00:12:52,269
+Desde la habitación contigua de la derecha, la hermana susurró:
+
+139
+00:12:52,869 --> 00:12:55,574
+—Gregorio, está aquí el gerente del almacén.
+
+140
+00:12:56,174 --> 00:13:02,154
+—Ya lo sé —contestó Gregorio débilmente, sin atreverse a levantar la voz hasta el punto de hacerse oír por su hermana.
+
+141
+00:13:02,754 --> 00:13:10,613
+—Gregorio —dijo por fin el padre desde la habitación contigua de la izquierda—, ha venido el señor gerente y pregunta por qué no tomaste el primer tren.
+
+142
+00:13:10,913 --> 00:13:12,771
+No sabemos que contestar.
+
+143
+00:13:13,071 --> 00:13:15,869
+Además, desea hablar personalmente contigo.
+
+144
+00:13:16,169 --> 00:13:18,352
+Con que haz el favor de abrir la puerta.
+
+145
+00:13:18,652 --> 00:13:21,972
+El señor tendrá la bondad de disculpar el desorden del cuarto.
+
+146
+00:13:22,572 --> 00:13:27,038
+—¡Buenos días, señor Samsa! —terció entonces amablemente el gerente.
+
+147
+00:13:27,638 --> 00:13:32,607
+—No se encuentra bien —dijo la madre a este último mientras el padre continuaba hablando junto a la puerta—.
+
+148
+00:13:32,907 --> 00:13:34,311
+Está enfermo, créame.
+
+149
+00:13:34,611 --> 00:13:36,713
+¿Cómo si no, iba a perder el tren?
+
+150
+00:13:37,013 --> 00:13:39,532
+Gregorio no piensa más que en el almacén.
+
+151
+00:13:39,832 --> 00:13:42,584
+¡Si casi me molesta que no salga ninguna noche!
+
+152
+00:13:42,884 --> 00:13:48,271
+Ahora, por ejemplo, ha estado aquí ocho días; pues bien, ¡ni una sola noche ha salido de casa!
+
+153
+00:13:48,571 --> 00:13:53,528
+Se sienta con nosotros alrededor de la mesa lee el periódico en silencio o estudia itinerarios.
+
+154
+00:13:53,828 --> 00:13:56,092
+Su única distracción es la carpintería.
+
+155
+00:13:56,392 --> 00:13:58,912
+En dos o tres tardes ha tallado un marquito.
+
+156
+00:13:59,212 --> 00:14:01,835
+Cuando lo vea, se va a asombrar; es precioso.
+
+157
+00:14:02,135 --> 00:14:05,433
+Está colocado en su cuarto; ahora lo verá en cuanto abra Gregorio.
+
+158
+00:14:05,733 --> 00:14:11,642
+Por otra parte, me alegro de que haya venido usted, pues nosotros no hubiéramos podido convencer a Gregorio de que abra la puerta.
+
+159
+00:14:11,942 --> 00:14:13,405
+¡Es tan testarudo!
+
+160
+00:14:13,705 --> 00:14:17,095
+Seguramente no se encuentra bien, aunque antes dijo lo contrario.
+
+161
+00:14:17,695 --> 00:14:22,606
+—Voy en seguida —dijo débilmente Gregorio, sin moverse para no perder palabra de la conversación.
+
+162
+00:14:23,206 --> 00:14:25,958
+—Seguro que es como dice usted señora —repuso el jefe—.
+
+163
+00:14:26,258 --> 00:14:28,301
+Espero que no sea nada serio.
+
+164
+00:14:28,601 --> 00:14:37,459
+Aunque, por otra parte, he de decir que nosotros, los comerciantes, tenemos que saber afrontar a menudo ligeras indisposiciones, anteponiendo a todo los negocios.
+
+165
+00:14:38,059 --> 00:14:42,309
+—Bueno —preguntó el padre, impacientándose y volviendo a llamar a la puerta—; ¿puede entrar ya el señor?
+
+166
+00:14:42,909 --> 00:14:44,639
+—No —respondió Gregorio.
+
+167
+00:14:45,239 --> 00:14:50,707
+En la habitación de la izquierda se hizo un apenado silencio, y en la de la derecha comenzó a sollozar la hermana.
+
+168
+00:14:51,307 --> 00:14:53,420
+¿Por qué no iba a reunirse con los demás?
+
+169
+00:14:53,720 --> 00:14:57,609
+Claro, acababa de levantarse y ni siquiera habría empezado a vestirse.
+
+170
+00:14:57,909 --> 00:14:59,279
+Pero ¿por qué lloraba?
+
+171
+00:14:59,579 --> 00:15:09,227
+Acaso porque el hermano no se levantaba, porque no abría la puerta, porque corría riesgo de perder su empleo, con lo cual el dueño volvería a atormentar a los padres con las viejas deudas.
+
+172
+00:15:09,527 --> 00:15:12,813
+Pero, por el momento, estas preocupaciones no venían a cuento.
+
+173
+00:15:13,113 --> 00:15:17,316
+Gregorio estaba allí, y no pensaba ni remotamente en abandonar a los suyos.
+
+174
+00:15:17,616 --> 00:15:24,001
+Yacía sobre la alfombra, y nadie que supiera en qué estado se encontraba hubiera pensado que podía hacer pasar a su jefe.
+
+175
+00:15:24,301 --> 00:15:30,431
+Pero esta leve descortesía, que más adelante explicaría satisfactoriamente, no era motivo suficiente para despedirle.
+
+176
+00:15:30,731 --> 00:15:36,327
+Y Gregorio pensó que, de momento, en vez de molestarle con quejas y sermones era mejor dejarle en paz.
+
+177
+00:15:36,627 --> 00:15:43,198
+Pero la incertidumbre en que se hallaban con respecto a él era precisamente lo que inquietaba a los otros, disculpando su actitud.
+
+178
+00:15:43,798 --> 00:15:47,850
+—Señor Samsa —dijo por fin, el gerente con voz engolada—, ¿qué significa esto?
+
+179
+00:15:48,150 --> 00:15:52,330
+Se ha atrincherado usted en su cuarto y no contesta más que con monosílabos.
+
+180
+00:15:52,630 --> 00:15:59,991
+In quieta usted inútilmente a sus padres y, dicho sea de paso, falta a su obligación con el almacén de una manera inconcebible.
+
+181
+00:16:00,291 --> 00:16:06,246
+Le hablo en nombre de sus padres y de la empresa, y le ruego encarecidamente que se explique en seguida y con claridad.
+
+182
+00:16:06,546 --> 00:16:11,690
+Estoy asombrado; yo le tenía a usted por un hombre formal y juicioso, y no entiendo estas extravagancias.
+
+183
+00:16:11,990 --> 00:16:20,093
+La verdad es que el señor director me insinuó esta mañana una posible explicación de su ausencia: el cobro que se le encomendó que hiciese efectivo anoche.
+
+184
+00:16:20,393 --> 00:16:30,250
+Yo dije que respondía personalmente que no había ni que pensar en tal posibilidad; pero por ahora, ante esta incompresible actitud, no siento ya deseos de seguir intercediendo por usted.
+
+185
+00:16:30,550 --> 00:16:33,290
+Su posición no es, desde luego, muy sólida.
+
+186
+00:16:33,590 --> 00:16:41,613
+Mi intención era decirle todo esto a solas; pero como a usted al parecer no le importa hacerme perder el tiempo, no veo por qué no habrían de oírlo sus señores padres.
+
+187
+00:16:41,913 --> 00:16:44,955
+Últimamente su trabajo ha dejado bastante que desear.
+
+188
+00:16:45,255 --> 00:16:49,736
+Es verdad que no está en la época más propicia para los negocios; nosotros mismos lo reconocemos.
+
+189
+00:16:50,036 --> 00:16:53,856
+Pero, señor Samsa, no hay época, no puede haberla, en que los negocios se paralicen.
+
+190
+00:16:54,456 --> 00:16:58,415
+—Ya voy —gritó Gregorio fuera de sí, olvidándose en su excitación de todo lo demás—.
+
+191
+00:16:58,715 --> 00:17:00,201
+Voy inmediatamente.
+
+192
+00:17:00,501 --> 00:17:03,113
+Una ligera indisposición me retenía en la cama.
+
+193
+00:17:03,413 --> 00:17:05,189
+Estoy todavía acostado.
+
+194
+00:17:05,489 --> 00:17:07,277
+Pero ya me siento bien.
+
+195
+00:17:07,577 --> 00:17:09,238
+Ahora mismo me levanto.
+
+196
+00:17:09,538 --> 00:17:10,745
+¡Un momento!
+
+197
+00:17:11,045 --> 00:17:13,054
+Aún no me encuentro tan bien como creía.
+
+198
+00:17:13,354 --> 00:17:14,816
+Pero ya estoy mejor.
+
+199
+00:17:15,116 --> 00:17:17,380
+¡No entiendo cómo me ha podido ocurrir!
+
+200
+00:17:17,680 --> 00:17:19,805
+Ayer me encontraba perfectamente.
+
+201
+00:17:20,105 --> 00:17:22,032
+Sí, mis padres lo saben.
+
+202
+00:17:22,332 --> 00:17:25,362
+Mejor dicho, ya ayer percibí los primeros síntomas.
+
+203
+00:17:25,662 --> 00:17:27,357
+¿Cómo no me lo habrán notado?
+
+204
+00:17:27,657 --> 00:17:29,643
+¿Por qué no lo diría yo en el almacén?
+
+205
+00:17:29,943 --> 00:17:33,774
+Pero siempre se cree uno que pondrá bien sin necesidad de quedarse en casa.
+
+206
+00:17:34,074 --> 00:17:36,768
+¡Por favor, tenga consideración de mis padres!
+
+207
+00:17:37,068 --> 00:17:41,352
+No hay motivo para los reproches que me acaba de hacer; nunca me han dicho nada parecido.
+
+208
+00:17:41,652 --> 00:17:45,471
+Sin duda, no ha visto usted los últimos pedidos que he transmitido.
+
+209
+00:17:45,771 --> 00:17:48,233
+Además, saldré en el tren de las ocho.
+
+210
+00:17:48,533 --> 00:17:51,725
+Con estas dos horas de descanso he recuperado las fuerzas.
+
+211
+00:17:52,025 --> 00:17:53,871
+No se entretenga usted más.
+
+212
+00:17:54,171 --> 00:17:56,041
+En seguida voy al almacén.
+
+213
+00:17:56,341 --> 00:18:00,927
+Explique allí esto, se lo suplico, y presente mis respetos al director.
+
+214
+00:18:01,527 --> 00:18:11,209
+Mientras decía atropelladamente todo esto, Gregorio, gracias a la habilidad adquirida en la cama, se acercó sin dificultad al baúl e intentó enderezarse apoyándose en él.
+
+215
+00:18:11,509 --> 00:18:14,888
+Quería abrir la puerta, presentarse ante el gerente, hablar con él.
+
+216
+00:18:15,188 --> 00:18:19,994
+Sentía curiosidad por saber lo que dirían cuando le viesen los que tan insistentemente le llamaban.
+
+217
+00:18:20,294 --> 00:18:23,371
+Si se asustaban, no era culpa de él y no tenía nada que temer.
+
+218
+00:18:23,671 --> 00:18:31,334
+Si, por el contrario, se quedaban tranquilos, tampoco él tenía por que excitarse, y podía, si se daba prisa, estar a las ocho en la estación.
+
+219
+00:18:31,634 --> 00:18:36,765
+Varias veces resbaló contra las lisas paredes del baúl; pero, al fin logró incorporarse.
+
+220
+00:18:37,065 --> 00:18:40,432
+El dolor en el abdomen, aunque muy intenso, no le preocupaba.
+
+221
+00:18:40,732 --> 00:18:46,398
+Se dejó caer contra el respaldo de una silla cercana, a cuyos bordes se agarró fuertemente con sus patas.
+
+222
+00:18:46,698 --> 00:18:50,552
+Logró tranquilizarse, y calló para escuchar lo que decía el gerente.
+
+223
+00:18:51,152 --> 00:18:55,188
+—¿Han entendido una sola palabra? —preguntó éste a los padres—.
+
+224
+00:18:55,488 --> 00:18:57,171
+¿No será que se hace el loco?
+
+225
+00:18:57,771 --> 00:19:01,134
+—¡Por el amor de Dios! —exclamó la madre llorando—.
+
+226
+00:19:01,434 --> 00:19:04,743
+Tal vez se encuentre muy mal y nosotros le estamos mortificando.
+
+227
+00:19:05,043 --> 00:19:07,098
+—Y seguidamente llamó—: ¡Grete!
+
+228
+00:19:07,398 --> 00:19:08,326
+¡Grete!
+
+229
+00:19:08,926 --> 00:19:15,052
+—¿Qué quieres madre? —contestó la hermana desde el otro lado de la habitación de Gregorio, a través de la cual hablaban.
+
+230
+00:19:15,652 --> 00:19:19,031
+—Tienes que ir en seguida a buscar al médico Gregorio está enfermo.
+
+231
+00:19:19,331 --> 00:19:20,654
+Ve corriendo.
+
+232
+00:19:20,954 --> 00:19:22,603
+¿Has oído cómo hablaba?
+
+233
+00:19:23,203 --> 00:19:28,834
+—Es una voz de animal —dijo el gerente, que hablaba en voz muy baja, en comparación con los gritos de la madre.
+
+234
+00:19:29,434 --> 00:19:30,258
+—¡Ana!
+
+235
+00:19:30,558 --> 00:19:35,917
+¡Ana! —llamó el padre, volviéndose hacia la cocina a través del recibidor y dando palmadas—.
+
+236
+00:19:36,217 --> 00:19:38,783
+Vaya inmediatamente a buscar un cerrajero.
+
+237
+00:19:39,383 --> 00:19:47,668
+Se oyó por el recibidor el rumor de las faldas de dos jóvenes que salían corriendo (¿cómo se habría vestido la hermana?), y el ruido brusco de la puerta del piso abrirse.
+
+238
+00:19:47,968 --> 00:19:50,011
+Pero no se escuchó ningún portazo.
+
+239
+00:19:50,311 --> 00:19:56,221
+Debían de haber dejado la puerta abierta, como suele suceder en las casas en donde ha ocurrido una desgracia.
+
+240
+00:19:56,821 --> 00:19:59,503
+Gregorio, sin embargo, estaba mucho más tranquilo.
+
+241
+00:19:59,803 --> 00:20:15,627
+Sus palabras resultaban ininteligibles, aunque a él le parecían muy claras, más claras que antes, sin duda porque ya se le iba acostumbrando el oído; pero lo importante era que ya se habían percatado los demás de que algo anormal le sucedía y se disponían a acudir en su ayuda.
+
+242
+00:20:15,927 --> 00:20:21,140
+Se sintió aliviado por la prontitud y energía con que habían tomado las primeras medidas.
+
+243
+00:20:21,440 --> 00:20:29,265
+Se sintió nuevamente incluido entre los seres humanos, y esperaba tanto del médico como del cerrajero acciones insólitas y maravillosas.
+
+244
+00:20:29,865 --> 00:20:44,854
+A fin de poder intervenir lo más claramente posible en las conversaciones decisivas que se avecinaban, carraspeó ligeramente; lo hizo muy levemente, por temor a que también este ruido sonase a algo que no fuese una tos humana, pues ya no tenía seguridad de poder apreciarlo.
+
+245
+00:20:45,154 --> 00:20:48,602
+Mientras tanto, en la habitación contigua reinaba un profundo silencio.
+
+246
+00:20:48,902 --> 00:20:53,406
+Tal vez los padres, sentados a la mesa con el gerente, estuvieran hablando en voz baja.
+
+247
+00:20:53,706 --> 00:20:56,679
+Tal vez permanecieran pegados a la puerta, escuchando.
+
+248
+00:20:57,279 --> 00:21:06,021
+Gregorio se deslizó lentamente con la silla hacia la puerta; al llegar allí, soltó la silla se dejó caer contra la puerta y se sostuvo en pie, pegado a ella por la viscosidad de sus patas.
+
+249
+00:21:06,321 --> 00:21:09,316
+Descansó así un momento del esfuerzo realizado.
+
+250
+00:21:09,616 --> 00:21:12,240
+Luego intentó hacer girar la llave con la boca.
+
+251
+00:21:12,540 --> 00:21:16,441
+Por desgracia, no parecía tener dientes propiamente dichos.
+
+252
+00:21:16,741 --> 00:21:18,761
+¿Con qué iba entonces a coger la llave?
+
+253
+00:21:19,061 --> 00:21:31,972
+Pero, en cambio, sus mandíbulas eran muy fuertes y, gracias a ellas, pudo poner la llave en movimiento, sin reparar en el daño que seguramente se hacía, pues un líquido oscuro le salió por la boca, resbalando por la llave y goteando hasta el suelo.
+
+254
+00:21:32,572 --> 00:21:35,520
+—Escuchen —dijo el gerente—; está girando la llave.
+
+255
+00:21:36,120 --> 00:21:38,709
+Estas palabras alentaron mucho a Gregorio.
+
+256
+00:21:39,009 --> 00:21:43,967
+Pero todos, el padre, la madre, deberían haber gritado: «¡Adelante, Gregorio!»
+
+257
+00:21:44,267 --> 00:21:47,378
+Sí, deberían haber gritado: «¡Adelante!
+
+258
+00:21:47,678 --> 00:21:49,234
+¡Duro con la cerradura!»
+
+259
+00:21:49,534 --> 00:21:55,537
+Imaginando la ansiedad con que todos seguirían sus esfuerzos, mordió con desesperación la llave, desfallecido.
+
+260
+00:21:55,837 --> 00:22:05,519
+A medida que la llave giraba en la cerradura, Gregorio se bamboleaba en el aire, colgando por la boca, forcejeando, empujando la llave hacia abajo con todo el peso de su cuerpo.
+
+261
+00:22:05,819 --> 00:22:10,161
+El sonido metálico de la cerradura al abrirse le volvió completamente en sí.
+
+262
+00:22:10,761 --> 00:22:17,855
+«Bueno —se dijo con un suspiro de alivio—; no ha sido necesario que viniera el cerrajero», y dio con la cabeza en el pestillo para acabar de abrir.
+
+263
+00:22:18,455 --> 00:22:22,298
+Este modo de abrir la puerta fue la causa de que no le viesen inmediatamente.
+
+264
+00:22:22,598 --> 00:22:28,507
+Gregorio tuvo que girar lentamente contra una de las hojas de la puerta, con gran cuidado para no caer de espaldas.
+
+265
+00:22:28,807 --> 00:22:45,224
+Y aún estaba ocupado en llevar a cabo tan difícil operación, sin tiempo para pensar otra cosa, cuando oyó una exclamación del gerente que sonó como el aullido del viento, y le vio, junto a la puerta, taparse la boca con la mano y retroceder lentamente, como empujado por una fuerza invisible.
+
+266
+00:22:45,824 --> 00:23:01,637
+La madre —que, a pesar de la presencia del gerente, estaba allí sin arreglar, con el pelo revuelto— miró a Gregorio, juntando las manos, avanzó liego dos pasos hacia él, y se desplomó por fin, en medio de sus faldas desplegadas a su alrededor, con la cabeza caída sobre su pecho.
+
+267
+00:23:01,937 --> 00:23:18,075
+El padre amenazó con el puño, con expresión hostil, como si quisiera empujar a Gregorio hacia el interior de la habitación; se volvió luego, saliendo con paso inseguro al recibidor y, cubriéndose los ojos con las manos, manos rompió a llorar de tal modo, que el llanto sacudía su robusto pecho.
+
+268
+00:23:18,675 --> 00:23:28,752
+Gregorio no llegó, pues, a salir de su habitación; permaneció apoyado en la hoja de la puerta, mostrando sólo la mitad de su cuerpo, con la cabeza ladeada, contemplando a los presentes.
+
+269
+00:23:29,052 --> 00:23:34,950
+La lluvia había amainado, y al otro lado de la calle se recortaba nítido un trozo de edificio negruzco de enfrente.
+
+270
+00:23:35,250 --> 00:23:40,080
+Era un hospital, cuya monótona fachada jalonaban numerosas ventanas idénticas.
+
+271
+00:23:40,380 --> 00:23:44,617
+La lluvia caía ahora en goterones aislados, que se veían llegar claramente al suelo.
+
+272
+00:23:44,917 --> 00:23:53,195
+Sobre la mesa estaban los utensilios del desayuno; para el padre, era la comida principal del día, que prolongaba con la lectura de varios periódicos.
+
+273
+00:23:53,495 --> 00:24:07,392
+En la pared que Gregorio tenía enfrente, colgaba un retrato de éste durante su servicio militar, con uniforme de teniente, la mano en el puño de la espada, sonriendo despreocupadamente, con un aire que parecía exigir respeto para su uniforme y su actitud.
+
+274
+00:24:07,692 --> 00:24:17,607
+Esa habitación daba al recibidor; por la puerta abierta se veía la del piso, también abierta, el rellano de la escalera y el primer tramo de ésta que conducía a los pisos inferiores.
+
+275
+00:24:18,207 --> 00:24:22,085
+—Bueno —dijo Gregorio, convencido de ser el único que había conservado la calma—.
+
+276
+00:24:22,385 --> 00:24:25,357
+Enseguida me visto, recojo el muestrario y me voy.
+
+277
+00:24:25,657 --> 00:24:27,805
+Me dejaréis que salga de viaje, ¿verdad?
+
+278
+00:24:28,105 --> 00:24:31,530
+Ya ve usted, señor gerente, que no soy testarudo y que trabajo con gusto.
+
+279
+00:24:31,830 --> 00:24:35,058
+Viajar es cansado; pero yo no sabría vivir sin viajar.
+
+280
+00:24:35,358 --> 00:24:36,878
+¿Adónde va usted?
+
+281
+00:24:37,178 --> 00:24:38,351
+¿Al almacén?
+
+282
+00:24:38,651 --> 00:24:39,417
+¿Sí?
+
+283
+00:24:39,717 --> 00:24:41,877
+¿Lo contará todo tal como ha sucedido?
+
+284
+00:24:42,177 --> 00:24:53,903
+Uno puede tener un bajón momentáneo; pero es precisamente entonces cuando deben acordarse los jefes de lo útil que uno ha sido y pensar que, una vez superado el contratiempo, trabajará con redobladas energías.
+
+285
+00:24:54,203 --> 00:24:57,454
+Yo, como usted bien sabe, le estoy muy agradecido al señor director.
+
+286
+00:24:57,754 --> 00:25:00,865
+Por otra parte, tengo que atender a mis padres y a mi hermana.
+
+287
+00:25:01,165 --> 00:25:03,383
+Es verdad que hoy me encuentro en un apuro.
+
+288
+00:25:03,683 --> 00:25:05,877
+Pero trabajando saldré bien de él.
+
+289
+00:25:06,177 --> 00:25:08,963
+No me ponga las cosas más difíciles de lo que están.
+
+290
+00:25:09,263 --> 00:25:10,726
+Póngase de mi parte.
+
+291
+00:25:11,026 --> 00:25:13,325
+Ya sé que al viajante no se le quiere.
+
+292
+00:25:13,625 --> 00:25:17,236
+Todos creen que gana el dinero a espuertas, sin trabajar apenas.
+
+293
+00:25:17,536 --> 00:25:30,806
+No hay ninguna razón para que este prejuicio desaparezca; pero usted está más enterado de lo que son las cosas que el resto del personal, incluso que el propio director, que, en su calidad de propietario, se equivoca con frecuencia respecto a un empleado.
+
+294
+00:25:31,106 --> 00:25:54,163
+Usted sabe muy bien que el viajante, como está fuera del almacén la mayor parte del año, es fácil blanco de habladurías, equívocos y quejas infundadas, contra las cuales no le es fácil defenderse, ya que la mayoría de las veces no llegan a sus oídos, y sólo al regresar reventado de un viaje empieza a notar directamente las consecuencias negativas de una acusación desconocida.
+
+295
+00:25:54,463 --> 00:25:58,852
+No se vaya sin decirme algo que me pruebe que me da usted la razón, por lo menos en parte.
+
+296
+00:25:59,452 --> 00:26:08,717
+Pero, desde las primeras palabras de Gregorio, el gerente había dado media vuelta y le contemplaba por encima del hombro, con una mueca de repugnancia en el rostro.
+
+297
+00:26:09,017 --> 00:26:12,442
+Mientras Gregorio hablaba, no permaneció un momento quieto.
+
+298
+00:26:12,742 --> 00:26:19,023
+Se retiró hacia la puerta sin quitarle la vista de encima, muy lentamente, como si una fuerza misteriosa le retuviese allí.
+
+299
+00:26:19,323 --> 00:26:26,312
+Llegó, por fin, al recibidor y dio los últimos pasos con tal rapidez que parecía que estuviera pisando brasas ardientes.
+
+300
+00:26:26,612 --> 00:26:32,904
+Alargó el brazo derecho en dirección a la escalera, como si esperase encontrar allí milagrosamente la libertad.
+
+301
+00:26:33,504 --> 00:26:41,202
+Gregorio comprendió que no debía permitir que el gerente se marchara de aquel modo, pues si no su puesto en el almacén estaba seriamente amenazado.
+
+302
+00:26:41,502 --> 00:26:53,774
+No lo veían los padres tan claro como él, porque, con el transcurso de los años, habían llegado a pensar que la posición de Gregorio en aquella empresa era inamovible; además, con la inquietud del momento se habían olvidado de toda prudencia.
+
+303
+00:26:54,074 --> 00:26:59,147
+Pero no así Gregorio, que se daba cuenta de que era indispensable retener al gerente y tranquilizarle.
+
+304
+00:26:59,447 --> 00:27:02,605
+De ello dependía el porvenir de Gregorio y de los suyos.
+
+305
+00:27:02,905 --> 00:27:05,146
+¡Si al menos estuviera allí su hermana!
+
+306
+00:27:05,446 --> 00:27:09,683
+Era muy lista; había llorado cuando Gregorio yacía aún tranquilamente sobre su espalda.
+
+307
+00:27:09,983 --> 00:27:14,117
+Seguro que el gerente, hombre galante, se hubiera dejado convencer por la joven.
+
+308
+00:27:14,417 --> 00:27:18,619
+Ella habría cerrado la puerta del piso y le habría tranquilizado en el recibidor.
+
+309
+00:27:18,919 --> 00:27:22,437
+Pero no estaba su hermana, y Gregorio tenía que arreglárselas solo.
+
+310
+00:27:22,737 --> 00:27:41,116
+Sin reparar en que todavía no conocía sus nuevas facultades de movimiento, y que lo más probable era que no lograse entender, abandonó la hoja de la puerta en que se apoyaba y se deslizó por el hueco formado al abrirse la otra con intención de avanzar hacia el gerente, que seguía cómicamente agarrado a la barandilla del rellano.
+
+311
+00:27:41,416 --> 00:27:50,158
+Pero inmediatamente cayó al suelo, intentando con grandes esfuerzos, sostenerse sobre sus innumerables y diminutas patas, profiriendo un leve quejido.
+
+312
+00:27:50,458 --> 00:27:58,539
+Entonces se sintió, por primera vez en el día, invadido por un verdadero bienestar: las patitas, apoyadas en el suelo, le obedecían perfectamente.
+
+313
+00:27:58,839 --> 00:28:05,247
+Con alegría, vio que empezaban a llevarle adonde deseaba ir, dándole la sensación de que sus sufrimientos habían concluido.
+
+314
+00:28:05,547 --> 00:28:20,617
+Pero en el momento en que Gregorio empezaba a avanzar lentamente, balanceándose a ras de tierra, no lejos y enfrente de su madre, ésta, pese a su desvanecimiento previo, dio de pronto un brinco y se puso a gritar, extendiendo los brazos con las manos abiertas: «¡Socorro!
+
+315
+00:28:20,917 --> 00:28:22,438
+¡Por el amor de Dios!
+
+316
+00:28:22,738 --> 00:28:23,771
+¡Socorro!»
+
+317
+00:28:24,071 --> 00:28:40,697
+Inclinaba la cabeza como para ver mejor a Gregorio, pero de pronto, como para desmentir esta impresión, se desplomó hacia atrás cayendo sobre la mesa, y, ajena al hecho de que estaba aún puesta, quedó sentado en ella, sin darse cuenta de que a su lado el café salía de la cafetera volcada, derramándose sobre la alfombra.
+
+318
+00:28:41,197 --> 00:28:41,198
+Parte 3
+
+319
+00:28:41,397 --> 00:28:42,326
+—¡Madre!
+
+320
+00:28:42,626 --> 00:28:46,139
+¡Madre! —gimió Gregorio, mirándola desde abajo.
+
+321
+00:28:46,439 --> 00:28:54,763
+Por un momento se olvidó del gerente; y no pudo evita, ante el café vertido, abrir y cerrar repetidas veces las mandíbulas en el vacío.
+
+322
+00:28:55,063 --> 00:29:00,462
+Su madre, gritando de nuevo y huyendo de la mesa, se lanzó en brazos del padre, que corrió a su encuentro.
+
+323
+00:29:00,762 --> 00:29:10,631
+Pero Gregorio no podía dedicar ya su atención a sus padres; el gerente estaba en la escalera y, con la barbilla apoyada sobre la baranda, dirigía una última mirada a aquella escena.
+
+324
+00:29:10,931 --> 00:29:22,982
+Gregorio tomó impulso para darle alcance, pero él debió de comprender su intención, pues, de un salto, bajó varios escalones y desapareció, profiriendo unos alaridos que resonaron por toda la escalera.
+
+325
+00:29:23,282 --> 00:29:43,100
+Para colmo de males, la huida del jefe pareció trastornar por completo al padre, que hasta entonces se había mantenido relativamente sereno; pues, en lugar de correr tras el fugitivo, o por lo menos permitir que así lo hiciese Gregorio, empuño con la diestra el bastón del gerente —que éste no había recogido, como tampoco su sombrero y su gabán, olvidados en una silla—
+
+326
+00:29:43,400 --> 00:29:55,335
+y, armándose con la otra mano de un gran periódico que había sobre la mesa, se dispuso, dando fuertes patadas en el suelo, esgrimiendo papel y bastón, a hacer retroceder a Gregorio hasta el interior de su cuarto.
+
+327
+00:29:55,635 --> 00:30:03,356
+De nada le sirvieron a éste sus súplicas, que no fueron entendidas; y aunque inclinó sumiso la cabeza, sólo consiguió excitar aún más a su padre.
+
+328
+00:30:03,656 --> 00:30:10,773
+La madre, a pesar del mal tiempo, había abierto una ventana y, violentamente inclinada hacia fuera, se cubría el rostro con las manos.
+
+329
+00:30:11,073 --> 00:30:22,195
+Entre el aire de la calle y el de la escalera se estableció una fuerte corriente; las cortinas de la ventana se ahuecaron; sobre la mesa se agitaron los periódicos, y algunas hojas sueltas se agitaron por el suelo.
+
+330
+00:30:22,495 --> 00:30:27,313
+El padre, inflexible, resoplaba violentamente, intentando hacer retroceder a Gregorio.
+
+331
+00:30:27,613 --> 00:30:32,083
+Pero éste carecía aún de práctica en la marcha hacia atrás, y la cosa iba muy despacio.
+
+332
+00:30:32,383 --> 00:30:34,670
+¡Si al menos hubiera podido moverse!
+
+333
+00:30:34,970 --> 00:30:37,733
+En un santiamén se hubiese encontrado en su cuarto.
+
+334
+00:30:38,033 --> 00:30:44,337
+Pero temía, con su lentitud en girar, impacientar a su padre, cuyo bastón podía deslomarle o abrirle la cabeza.
+
+335
+00:30:44,637 --> 00:30:52,695
+Finalmente, sin embargo, no tuvo más remedio que volverse, pues advirtió contrariado que, caminado hacia atrás, no podía controlar la dirección.
+
+336
+00:30:52,995 --> 00:31:00,843
+Así que, sin dejar de mirar angustiosamente a su padre, empezó a girar lo más rápidamente que pudo, es decir, con extraordinaria lentitud.
+
+337
+00:31:01,143 --> 00:31:09,862
+El padre debió percatarse de su buena voluntad, pues dejó de hostigarle, dirigiendo incluso de lejos, con la punta del bastón, el movimiento giratorio.
+
+338
+00:31:10,162 --> 00:31:12,449
+¡Si al menos hubiese dejado de resopla!
+
+339
+00:31:12,749 --> 00:31:15,222
+Esto era lo que más alteraba a Gregorio.
+
+340
+00:31:15,522 --> 00:31:21,525
+Cuando ya iba a terminar el giro, aquel resoplido le hizo equivocarse, obligándole a retroceder poco a poco.
+
+341
+00:31:21,825 --> 00:31:24,089
+Por fin logró quedarse frente a la puerta.
+
+342
+00:31:24,389 --> 00:31:28,963
+Pero entonces recordó que su cuerpo era demasiado ancho para poder pasar sin más.
+
+343
+00:31:29,263 --> 00:31:35,474
+Al padre, en medio de su excitación, no se le ocurrió abrir la otra hoja para dejar espacio suficiente.
+
+344
+00:31:35,774 --> 00:31:40,302
+Estaba obsesionado con la idea de que Gregorio había de meterse cuanto antes en su habitación.
+
+345
+00:31:40,602 --> 00:31:47,034
+Tampoco hubiera permitido los lentos preparativos que Gregorio necesitaba para incorporarse y, de este modo, pasar por la puerta.
+
+346
+00:31:47,334 --> 00:31:51,247
+Como si no hubiese problema alguno azuzaba a Gregorio con furia creciente.
+
+347
+00:31:51,547 --> 00:31:55,552
+Gregorio oía tras de sí una voz que parecía imposible que fuese la de un padre.
+
+348
+00:31:55,852 --> 00:31:57,965
+Se incrustó en el marco de la puerta.
+
+349
+00:31:58,265 --> 00:32:02,770
+Se irguió de medio lado y quedó atravesado en el umbral, lacerándose el costado.
+
+350
+00:32:03,070 --> 00:32:06,030
+En la puerta aparecieron unas manchas repulsivas.
+
+351
+00:32:06,330 --> 00:32:10,429
+Gregorio quedó allí atascado, sin posibilidad de hacer el menor movimiento.
+
+352
+00:32:11,029 --> 00:32:18,471
+Las patitas de uno de los lados colgaban en el aire, mientras que las del otro quedaban dolorosamente oprimidas contra el suelo...
+
+353
+00:32:18,771 --> 00:32:25,632
+En esto, el padre le dio por detrás un empujón enérgico y salvador, que lo lanzó dentro del cuarto, sangrando copiosamente.
+
+354
+00:32:25,932 --> 00:32:29,647
+Luego, cerró la puerta con el bastón, y por fin volvió a la calma.
+
+355
+00:32:30,247 --> 00:32:34,578
+Hasta la noche no despertó Gregorio de un pesado sueño, semejante a un desmayo.
+
+356
+00:32:34,878 --> 00:32:46,407
+No habría tardado mucho en despabilarse por sí solo, pues ya había descansado bastante, pero le pareció que le despertaban unos pasos furtivos y el ruido de la puerta del recibidor, que alguien cerraba suavemente.
+
+357
+00:32:46,707 --> 00:32:56,111
+El reflejo del tranvía proyectaba franjas de luz en el techo de la habitación y la parte superior de los muebles; pero de abajo, donde estaba Gregorio, reinaba la oscuridad.
+
+358
+00:32:56,411 --> 00:33:04,375
+Lenta y todavía torpemente, tanteando con sus antenas, que en ese momento le mostraron su utilidad, se deslizó hacia la puerta para ver lo que había ocurrido.
+
+359
+00:33:04,675 --> 00:33:07,891
+En su costado izquierdo había una larga y repugnante llaga.
+
+360
+00:33:08,191 --> 00:33:18,814
+Renqueaba alternativamente sobre cada una de sus dos hileras de patas, una de las cuales herida en el accidente de la mañana — sorprendentemente, las demás habían quedado ilesas—, se arrastraba sin vida.
+
+361
+00:33:19,414 --> 00:33:24,163
+Al llegar a la puerta, comprendió que lo que le había atraído era el olor de algo comestible.
+
+362
+00:33:24,463 --> 00:33:29,385
+Encontró una cazoleta llena de leche con azúcar, en la que flotaban trocitos de pan.
+
+363
+00:33:29,685 --> 00:33:33,726
+Estuvo a punto de reír de gozo, pues tenía aún más hambre que por la mañana.
+
+364
+00:33:34,026 --> 00:33:53,519
+Hundió la cabeza en la leche casi hasta los ojos; pero enseguida la retiró contrariado, pues no sólo la herida de su costado izquierdo le hacía dificultosa la operación (para comer tenía que mover todo el cuerpo), sino que, además, la leche, que hasta entonces había sido su bebida predilecta —por eso, sin duda, la había puesto allí su hermana—, no le gustó nada.
+
+365
+00:33:53,819 --> 00:33:59,194
+Se apartó casi con repugnancia de la cazoleta y se arrastró de nuevo hacia el centro de la habitación.
+
+366
+00:33:59,494 --> 00:34:03,082
+Por la rendija de la puerta vio que la luz estaba encendida en el comedor.
+
+367
+00:34:03,382 --> 00:34:09,245
+Pero, en contra de lo habitual, no se oía al padre leer en voz alta a la madre y la hermana el diario de la tarde.
+
+368
+00:34:09,545 --> 00:34:11,565
+No se oía el menor ruido.
+
+369
+00:34:11,865 --> 00:34:16,172
+Quizá esta costumbre, de la que siempre le hablaba la hermana en sus cartas, hubiese desaparecido.
+
+370
+00:34:16,472 --> 00:34:20,768
+Todo estaba silencioso, pese a que, con toda seguridad, la casa no estaba vacía.
+
+371
+00:34:21,068 --> 00:34:25,138
+«¡Qué vida tan tranquila lleva mi familia!», pensó Gregorio.
+
+372
+00:34:25,438 --> 00:34:34,726
+Mientras su mirada se perdía en las sombras, se sintió orgulloso de haber podido proporcionar a sus padres y a su hermana tan sosegada existencia, en un hogar tan acogedor.
+
+373
+00:34:35,026 --> 00:34:40,576
+De pronto pensó con terror que aquella tranquilidad, aquel bienestar y aquella alegría iban a terminar...
+
+374
+00:34:40,876 --> 00:34:46,762
+Para no abandonarse en estos pensamientos, prefirió ponerse en movimiento y comenzó a arrastrarse por la habitación.
+
+375
+00:34:47,362 --> 00:34:53,608
+Durante la noche se entreabrió una vez una de las hojas de la puerta, y otra vez la otra: alguien quería entrar.
+
+376
+00:34:53,908 --> 00:35:02,732
+Gregorio, en vista de ello, se colocó contra la puerta que daba al comedor, dispuesto a atraer hacia el interior al indeciso visitante, o por lo menos a averiguar quién era.
+
+377
+00:35:03,032 --> 00:35:05,923
+Pero la puerta no volvió a abrirse, y esperó en vano.
+
+378
+00:35:06,223 --> 00:35:19,377
+Esa mañana, cuando la puerta estaba cerrada, todos habían intentado entrar, y ahora que él había abierto una puerta y que la otra había sido también abierta, sin duda, durante el día, ya no venía nadie, y las llaves habían sido puestas en la parte exterior de las cerraduras.
+
+379
+00:35:19,977 --> 00:35:23,541
+Estaba muy avanzada la noche cuando se apagó la luz del comedor.
+
+380
+00:35:23,841 --> 00:35:28,172
+Gregorio comprendió que sus padres habían permanecido en vela hasta entonces.
+
+381
+00:35:28,472 --> 00:35:30,713
+Oyó como se alejaban de puntillas.
+
+382
+00:35:31,013 --> 00:35:38,640
+Hasta la mañana no entraría seguramente nadie a ver a Gregorio: tenía tiempo de sobra para pensar, sin temor a ser importunado, en su futuro.
+
+383
+00:35:38,940 --> 00:35:43,793
+Pero aquella habitación fría y de techo alto, en donde había de permanecer echado de bruces.
+
+384
+00:35:44,093 --> 00:35:48,877
+Le dio miedo; no entendía por qué, pues era la suya, la habitación en que vivía desde hacía cinco años...
+
+385
+00:35:49,177 --> 00:36:04,943
+Bruscamente, y no sin algo de vergüenza, se metió debajo del sofá, en donde, a pesar de sentirse algo estrujado, por no poder levantar la cabeza, se encontró en seguida muy bien, lamentando únicamente no poder introducirse allí por completo a causa de su excesiva corpulencia.
+
+386
+00:36:05,543 --> 00:36:26,987
+Así permaneció toda la noche, sumido en un duermevela del que le despertaba con sobresalto el hambre, y sacudido por preocupaciones y esperanzas no muy concretas, pero cuya conclusión era siempre la necesidad de tener calma y paciencia y de hacer lo posible para que su familia se hiciese cargo de la situación y no sufriera más de lo necesario.
+
+387
+00:36:27,587 --> 00:36:33,415
+Muy temprano, cuando apenas empezaba a clarear, Gregorio tuvo ocasión de poner en práctica sus resoluciones.
+
+388
+00:36:33,715 --> 00:36:39,415
+Su hermana, ya casi arreglada, abrió la puerta que daba al recibidor y le buscó ansiosamente con la mirada.
+
+389
+00:36:39,715 --> 00:36:44,557
+Al principio no le vio; pero al descubrirle debajo del sofá —¡en algún sitio había de estar!
+
+390
+00:36:44,857 --> 00:36:50,193
+¡No iba a haber volado!— se asustó tanto que, compulsivamente, volvió a cerrar la puerta.
+
+391
+00:36:50,493 --> 00:36:58,620
+Pero inmediatamente se arrepintió de su reacción, pues volvió abrir y entró de puntillas, como si fuese la habitación de un enfermo grave o un extraño.
+
+392
+00:36:58,920 --> 00:37:03,227
+Gregorio, asomando apenas la cabeza fuera del sofá, la observaba.
+
+393
+00:37:03,527 --> 00:37:10,203
+¿Se daría cuenta de que no había probado la leche y, comprendiendo que no había sido por falta de hambre, le traería alimentos más adecuados?
+
+394
+00:37:10,503 --> 00:37:19,524
+Pero si no lo hacía, él preferiría morirse de hambre antes que pedírselo, pese a que sentía enormes deseos de salir de debajo del sofá y suplicarle que le trajese algo bueno de comer.
+
+395
+00:37:19,824 --> 00:37:26,929
+Pero su hermana, asombrada, advirtió inmediatamente que la cazoleta estaba intacta; únicamente se había vertido un poco de leche.
+
+396
+00:37:27,229 --> 00:37:29,388
+La recogió, y se la llevó.
+
+397
+00:37:29,688 --> 00:37:34,588
+Gregorio sentía una gran curiosidad por ver lo que la bondad de su hermana le reservaba.
+
+398
+00:37:34,888 --> 00:37:58,085
+A fin de ver cuál era su gusto, le trajo un surtido completo de alimentos y los extendió sobre un periódico viejo: legumbres de días atrás, medio podridas ya; huesos de la cena de la víspera, rodeados de blanca salsa cuajada; pasas y almendras; un trozo de queso que dos días antes Gregorio había descartado como incomible; un mendrugo de pan duro; otro untado con mantequilla, y otro con mantequilla y sal.
+
+399
+00:37:58,385 --> 00:38:03,644
+Volvió a traer la cazoleta, que por lo visto quedaba destinada a Gregorio, pero ahora llena de agua.
+
+400
+00:38:03,944 --> 00:38:13,476
+Y por delicadeza (pues sabía que Gregorio no comería estando ella presente) se retiró cuanto antes y echó la llave, sin duda para que Gregorio comprendiese que nadie le iba a importunar.
+
+401
+00:38:13,776 --> 00:38:18,373
+Al ir Gregorio a comer, sus antenas fueron sacudidas por una especie de vibración.
+
+402
+00:38:18,673 --> 00:38:30,945
+Pero por otra parte, sus heridas debían de haberse curado ya, pues no sintió ninguna molestia, cosa que le sorprendió bastante, pues recordó que hacia más de un mes se había cortado un dedo con un cuchillo y que el día anterior todavía le dolía.
+
+403
+00:38:31,245 --> 00:38:37,638
+«¿Tendré menos sensibilidad que antes?», pensó, mientras probaba golosamente el queso, que fue lo que más le atrajo.
+
+404
+00:38:37,938 --> 00:38:43,174
+Con gran avidez y llorando de alegría, devoró sucesivamente el queso, las legumbres y la salsa.
+
+405
+00:38:43,474 --> 00:38:51,682
+En cambio, los alimentos frescos le disgustaron: su olor mismo le resultaba desagradable, hasta el punto de que apartó de ellos las cosas que quería comer.
+
+406
+00:38:52,282 --> 00:39:02,557
+Hacía un buen rato que había terminado y permanecido estirado perezosamente en el mismo sitio, cuando la hermana, sin duda para darle tiempo a retirarse, empezó a girar lentamente la llave.
+
+407
+00:39:02,857 --> 00:39:08,604
+A pesar de estar medio dormido, Gregorio se sobresaltó y corrió a ocultarse de nuevo debajo del sofá.
+
+408
+00:39:08,904 --> 00:39:24,508
+Para permanecer allí, aunque sólo fue el breve tiempo que su hermana estuvo en el cuarto, tuvo que hacer esta vez gran esfuerzo de voluntad, pues, a consecuencia de la abundante comida, su cuerpo se había abultado lo suficiente como para que apenas pudiera respirar en aquel reducido espacio.
+
+409
+00:39:24,808 --> 00:39:37,532
+Un tanto sofocado, contempló con los ojos desorbitados cómo su hermana, ajena a lo que le sucedía barría no sólo los restos de la comida, sino también los alimentos que Gregorio no había tocado, como si ya no pudiesen aprovecharse.
+
+410
+00:39:37,832 --> 00:39:41,779
+Y vio también cómo lo tiraba todo a un cubo, que cerró con una tapa de madera.
+
+411
+00:39:42,079 --> 00:39:48,500
+Apenas se hubo marchado su hermana con el cubo, Gregorio salió de su escondrijo, se estiró y respiró profundamente.
+
+412
+00:39:49,100 --> 00:40:03,821
+De esta manera recibió Gregorio, día tras día, su comida: una vez por la mañana temprano, antes de que se levantaran sus padres y la criada, y otra después del almuerzo, mientras los padres dormían la siesta y la criada salía a algún recado al que la mandaba la hermana.
+
+413
+00:40:04,121 --> 00:40:14,988
+Sin duda sus padres tampoco querían que Gregorio se muriese de hambre; pero tal vez no hubieran podido soportar el espectáculo de sus comidas, y era mejor que sólo tuvieran noticias de ellas a través de la hermana.
+
+414
+00:40:15,288 --> 00:40:18,295
+Tal vez también quería ésta ahorrarles un sufrimiento extra.
+
+415
+00:40:18,895 --> 00:40:24,828
+Gregorio no pudo averiguar con qué disculpas habían despedido la primera mañana al médico y al cerrajero.
+
+416
+00:40:25,128 --> 00:40:30,526
+Como nadie le entendía, nadie pensaba, ni siquiera su hermana, que él pudiese entender a los demás.
+
+417
+00:40:30,826 --> 00:40:35,447
+Tenía, pues, que contentarse, cuando su hermana entraba en su cuarto, con oírla gemir y lamentarse.
+
+418
+00:40:35,747 --> 00:40:46,835
+Más adelante, cuando ella se hubo acostumbrado un poco a la nueva situación (desde luego no se podía esperar que se acostumbrase por completo), Gregorio empezó a notar en ella ciertos indicios de amabilidad.
+
+419
+00:40:47,135 --> 00:40:56,191
+«Hoy sí que le ha gustado», decía, cuando Gregorio había apurado la comida; mientras que en el caso contrario, cada vez más frecuente, solía decir apenada: «Vaya, hoy lo ha dejado todo.»
+
+420
+00:40:56,791 --> 00:41:08,296
+Aunque Gregorio no podía obtener directamente ninguna noticia, siempre estaba atento a lo que sucedía en las habitaciones contiguas, y en cuanto oía voces, corría hacia la puerta correspondiente y se pegaba a ella.
+
+421
+00:41:08,596 --> 00:41:12,764
+Al principio todas las conversaciones se referían a él, aunque no claramente.
+
+422
+00:41:13,064 --> 00:41:17,824
+Durante dos días, en todas las comidas se discutió lo que correspondía hacer en lo sucesivo.
+
+423
+00:41:18,124 --> 00:41:28,596
+También fuera de las comidas se hablaba de lo mismo; ninguno de los miembros de la familia quería quedarse solo en casa, y como tampoco querían dejarla abandonada, siempre había por lo menos dos personas.
+
+424
+00:41:28,896 --> 00:41:43,525
+Ya el primer día, la criada —de la que no sabían hasta que punto estaba enterada de lo ocurrido— le había rogado a la madre que la despidiese en seguida, y al marcharse, un cuarto de hora después, dando las gracias efusivamente y sin que nadie se lo pidiese, juró solemnemente que no contaría nada a nadie.
+
+425
+00:41:44,025 --> 00:41:44,026
+Parte 4
+
+426
+00:41:44,225 --> 00:41:50,506
+La hermana tuvo que ayudar a cocinar a la madre, cosa que, en realidad, no le daba mucho trabajo, pues casi no comían.
+
+427
+00:41:50,806 --> 00:42:01,383
+Gregorio los oía continuamente animarse en vano unos a otros a comer, siendo un «gracias, ya he comido bastante», u otra frase por el estilo, la respuesta invariable a estos requerimientos.
+
+428
+00:42:01,683 --> 00:42:03,494
+Tampoco bebían casi nada.
+
+429
+00:42:03,794 --> 00:42:08,844
+Con frecuencia preguntaba la hermana al padre si quería cerveza, ofreciéndose a ir a buscarla.
+
+430
+00:42:09,144 --> 00:42:13,289
+Callaba el padre, y entonces ella añadía que también podían mandar a la portera.
+
+431
+00:42:13,589 --> 00:42:18,395
+Pero el padre respondía finalmente con una negativa tajante, y no se hablaba más del asunto.
+
+432
+00:42:18,995 --> 00:42:26,170
+Ya el primer día el padre planteó a la madre y a la hermana la situación económica de la familia y sus perspectivas futuras.
+
+433
+00:42:26,470 --> 00:42:34,423
+De vez en cuando se levantaba de la mesa para buscar en su pequeña caja de caudales —salvada de la quiebra cinco años antes— algún documento o libro de notas.
+
+434
+00:42:34,723 --> 00:42:41,167
+Se oía el chasquido de la complicada cerradura al abrirse o volverse a cerrar, después de que el padre hubiese sacado lo que buscaba.
+
+435
+00:42:41,467 --> 00:42:46,865
+Estas explicaciones constituyeron la primera noticia agradable que escuchó Gregorio desde su encierro.
+
+436
+00:42:47,165 --> 00:42:51,926
+Siempre había creído que a su padre no le quedaba absolutamente nada del antiguo negocio.
+
+437
+00:42:52,226 --> 00:42:59,424
+El padre nunca le había dado a entender que fuera de otro modo, aunque lo cierto era que Gregorio tampoco le había preguntado nada al respecto.
+
+438
+00:42:59,724 --> 00:43:09,801
+Por aquel entonces, Gregorio sólo se había preocupado de hacer lo posible para que su familia olvidara cuanto antes el revés financiero que los había hundido en la más completa desesperación.
+
+439
+00:43:10,101 --> 00:43:29,165
+Por eso había comenzado a trabajar con tal ahínco, convirtiéndose en poco tiempo, de simple dependiente, en todo un viajante de comercio, con grandes posibilidades de ganar dinero, y cuyos éxitos profesionales se concretaban en sustanciosas comisiones entregadas a la familia ante el asombro y alegría de todos.
+
+440
+00:43:29,465 --> 00:43:31,357
+Habían sido días felices.
+
+441
+00:43:31,657 --> 00:43:39,924
+Pero no se habían repetido, al menos con igual esplendor, pese a que Gregorio había llegado a ganar lo suficiente como para llevar por sí solo el peso de toda la casa.
+
+442
+00:43:40,224 --> 00:43:53,145
+La costumbre, tanto en la familia, que recibía agradecida el dinero de Gregorio, como en éste, que lo entregaba con gusto, hizo que la sorpresa y alegría iniciales no volvieran a producirse con la misma intensidad.
+
+443
+00:43:53,445 --> 00:44:11,824
+Sólo la hermana permaneció siempre estrechamente unida a Gregorio, y como, contrariamente a éste, era muy aficionada a la música y tocaba el violín con gran entusiasmo, Gregorio confiaba en poder mandarla al año siguiente al conservatorio, pese a los gastos que ello conllevaría, y a los que ya encontraría modo de hacer frente.
+
+444
+00:44:12,124 --> 00:44:24,164
+Durante las breves estancias de Gregorio junto a los suyos, la palabra «conservatorio» se repetía con frecuencia en las charlas con la hermana, pero siempre como un hermoso sueño, en cuya realización no se podía ni soñar.
+
+445
+00:44:24,464 --> 00:44:33,229
+Los padres no veían con agrado estos ingenuos proyectos; pero para Gregorio era un asunto muy serio, y tenía decidido anunciarlo solemnemente la noche de Navidad.
+
+446
+00:44:33,829 --> 00:44:42,014
+Estos pensamientos, ahora tan superfluos, se agitaban en su mente mientras, pegado a la puerta, escuchaba lo que hablaban en la habitación contigua.
+
+447
+00:44:42,314 --> 00:44:47,771
+De cuando en cuando, la fatiga le impedía seguir escuchando, y dejaba caer cansado la cabeza sobre la puerta.
+
+448
+00:44:48,071 --> 00:44:56,151
+Pero en seguida volvía a levantarla, pues incluso el levísimo ruido debido a este movimiento suyo, era oído por su familia, que enmudecía en el acto.
+
+449
+00:44:56,751 --> 00:45:01,484
+—¿Qué estará haciendo ahora? —decía al poco el padre, si duda mirando hacia la puerta.
+
+450
+00:45:02,084 --> 00:45:06,020
+Y, pasados unos momentos, se reanudaba la conversación interrumpida.
+
+451
+00:45:06,620 --> 00:45:26,217
+Así pudo enterarse Gregorio, con gran satisfacción —el padre se extendía en sus explicaciones, pues hacia tiempo que no se había ocupado de aquellos asuntos, y además la madre tardaba en entenderlos— que, a pesar de la desgracia les había quedado algún dinero; no mucho, desde luego pero poco a poco había ido aumentando desde entonces, gracias a los intereses intactos.
+
+452
+00:45:26,517 --> 00:45:36,061
+Además, el dinero que entregaba Gregorio todos los meses, quedándose para él únicamente una ínfima cantidad, no se gastaba por completo, y había ido formando un pequeño capital.
+
+453
+00:45:36,361 --> 00:45:42,502
+Tras la puerta, Gregorio aprobaba con la cabeza, satisfecho de que existieran estas inesperadas reservas.
+
+454
+00:45:42,802 --> 00:45:52,427
+Cierto que con ese dinero sobrante podía haber pagado poco a poco la deuda que su padre tenía con el dueño, y haberse visto libre de ella mucho antes; pero tal como estaban las cosas, era mejor así.
+
+455
+00:45:53,027 --> 00:46:01,119
+Ahora bien, ese dinero era del todo insuficiente para permitir a la familia vivir de él; todo lo más bastaría para uno o dos años, pero no para más tiempo.
+
+456
+00:46:01,419 --> 00:46:06,551
+Por tanto, era un capital que no se debía tocar, pues convenía conservarlo para caso de necesidad.
+
+457
+00:46:06,851 --> 00:46:09,335
+El dinero para ir viviendo había que ganarlo.
+
+458
+00:46:09,635 --> 00:46:25,227
+Pero el padre, aunque estaba bien de salud, era ya viejo y llevaba cinco años sin trabajar; por tanto no se podía contar con él: en los últimos cinco años, los primeros de descanso en su vida laboriosa, aunque fracasada, había engordado mucho y se había vuelto lento y pesado.
+
+459
+00:46:25,527 --> 00:46:35,907
+¿Y cómo podría trabajar la madre, que padecía de asma, que se fatigaba con sólo andar un poco por casa y continuamente tenía que tumbarse en el sofá, con la ventana abierta de par en par, porque le daban ahogos?
+
+460
+00:46:36,207 --> 00:46:50,464
+¿Tendría, entonces, que trabajar la hermana, una niña de diecisiete años, y cuya envidiable existencia había consistido, hasta el momento, en ocuparse de sí misma, dormir cuanto quería, ayudar en las tareas de la casa, participar en alguna sencilla diversión y, sobre todo, tocar el violín?
+
+461
+00:46:51,064 --> 00:47:02,105
+Cada vez que la conversación derivaba hacia la necesidad de ganar dinero, Gregorio se apartaba de la puerta y, trastornado por la pena y la vergüenza, se metía bajo el fresco sofá de cuero.
+
+462
+00:47:02,405 --> 00:47:06,782
+A menudo pasaba allí toda la noche en vela, arañando el cuero hora tras hora.
+
+463
+00:47:07,082 --> 00:47:21,409
+A veces llevaba a cabo el extraordinario esfuerzo de empujar el sillón hasta la ventana y, agarrándose al alféizar, permanecía de pie en el asiento y apoyado en la ventana, sumido en sus recuerdos, pues antes solía asomarse a menudo a aquella ventana.
+
+464
+00:47:22,009 --> 00:47:24,644
+Poco a poco empezó a ver con menos claridad.
+
+465
+00:47:24,944 --> 00:47:40,989
+Ya no distinguía el hospital de enfrente, cuya vista tanto le desagradaba; y de no haber sabido que vivía en una calle en plena ciudad, aunque tranquila, hubiera podido creer que su ventana daba a un desierto, en el cual se confundían el cielo y la tierra, igualmente grises.
+
+466
+00:47:41,589 --> 00:47:46,384
+Sólo dos veces vio la hermana, siempre atenta, que el sillón se encontraba junto a la ventana.
+
+467
+00:47:46,684 --> 00:47:50,179
+Y ya, al arreglar la habitación, aproximaba ella misma el sillón.
+
+468
+00:47:50,479 --> 00:47:54,008
+Más aún: dejaba abiertos los primeros dobles cristales.
+
+469
+00:47:54,608 --> 00:48:05,486
+Si al menos hubiera podido Gregorio hablar con su hermana; de haberle podido dar las gracias por cuanto hacía por él, le hubieran resultado más leves las molestias que ocasionaba, y que de este modo tanto le hacían sufrir.
+
+470
+00:48:05,786 --> 00:48:15,074
+Sin duda, su hermana hacía lo posible para atenuar lo doloroso de la situación, y, a medida que transcurría el tiempo, iba consiguiéndolo mejor, como es natural.
+
+471
+00:48:15,374 --> 00:48:19,624
+Pero también Gregorio, a medida que pasaban los días, tenía más clara la situación.
+
+472
+00:48:20,224 --> 00:48:23,904
+Ahora, las visitas de su hermana eran para él algo terrible.
+
+473
+00:48:24,204 --> 00:48:41,909
+En cuanto entraba en la habitación, y sin cerrar siquiera previamente las puertas, como antes, para ocultar a todos la vista del cuarto, iba corriendo hacia la ventana y la abría bruscamente, como si estuviese a punto de asfixiarse; y hasta cuando el frío era intenso, permanecía allí un rato respirando ansiosamente.
+
+474
+00:48:42,209 --> 00:48:57,070
+Este ajetreo asustaba a Gregorio dos veces al día; aunque convencido de que ella le hubiera evitado esas molestias, de haber podido permanecer en la habitación con las ventanas cerradas, Gregorio se quedaba temblando debajo del sofá todo el tiempo que duraba la visita.
+
+475
+00:48:57,670 --> 00:49:09,106
+Un día —ya había transcurrido un mes desde la metamorfosis, así que no tenía por qué sorprenderse del aspecto de Gregorio— su hermana entró algo más temprano que de costumbre y se lo encontró mirando inmóvil por la ventana.
+
+476
+00:49:09,406 --> 00:49:15,083
+No le hubiera extrañado a Gregorio que su hermana no entrase, pues tal como estaba le impedía abrir la ventana.
+
+477
+00:49:15,383 --> 00:49:24,358
+Pero no sólo no entró, sino que retrocedió y cerró la puerta rápidamente: quien la hubiera visto reaccionar de esa forma hubiera creído que Gregorio se disponía a atacarla.
+
+478
+00:49:24,658 --> 00:49:31,682
+Gregorio se metió inmediatamente debajo del sofá; pero hasta el mediodía no volvió su hermana, más intranquila que de costumbre.
+
+479
+00:49:31,982 --> 00:49:44,985
+Este incidente le hizo comprender que su vista seguía resultándole insoportable ala hermana, que sólo gracias a un esfuerzo de voluntad evitaba echar a correr al divisar la pequeña parte del cuerpo que sobresalía por debajo del sofá.
+
+480
+00:49:45,285 --> 00:49:58,172
+Con objeto de ahorrarle por completo su visión, llevó un día sobre su espalda —trabajó para el cual precisó de cuatro horas— una sábana hasta el sofá, y la puso de modo que le tapara por completo y que su hermana no pudiese verle por mucho que se agachase.
+
+481
+00:49:58,772 --> 00:50:07,514
+De no haberle parecido oportuna tal medida, ella misma hubiera quitado la sábana, pues fácil era comprender que, para Gregorio, el aislarse no era nada agradable.
+
+482
+00:50:07,814 --> 00:50:20,910
+Pero su hermana dejó la sábana tal como estaba, y Gregorio, al levantar sigilosamente con la cabeza la punta de ésta, para ver como era acogida la nueva disposición, creyó adivinar en la joven una mirada de gratitud.
+
+483
+00:50:21,510 --> 00:50:26,259
+Durante las dos primeras semanas, sus padres no se decidieron a entrar a verle.
+
+484
+00:50:26,559 --> 00:50:33,954
+A menudo los oyó alabar la actitud de la hermana, cuando hasta entonces solían, por el contrario, considerarla poco menos que una inútil.
+
+485
+00:50:34,254 --> 00:50:46,236
+Los padres solían esperar ante la habitación de Gregorio mientras la hermana la arreglaba, y en cuanto salía se hacían contar como estaba el cuarto, qué había comido Gregorio, cuál había sido su actitud y si daba señales de mejoría.
+
+486
+00:50:46,836 --> 00:50:56,495
+La madre había querido visitar a Gregorio enseguida, pero el padre y la hermana la habían hecho desistir con argumentos que Gregorio escuchó con la mayor atención y aprobó por entero.
+
+487
+00:50:56,795 --> 00:51:02,728
+Más adelante tuvieron que impedírselo por la fuerza, y cuando exclamaba: «¡Dejadme entrar a ver a Gregorio!
+
+488
+00:51:03,028 --> 00:51:04,445
+¡Pobre hijo mío!
+
+489
+00:51:04,745 --> 00:51:25,104
+¿No comprendéis que necesito verle?», Gregorio pensaba que tal vez fuera mejor que su madre entrase, no todos lo días, pero sí, por ejemplo, una vez a la semana: ella era mucho más comprensiva que la hermana, quien, pese a su indudable valor, al fin y al cabo no era más que una niña, que quizá sólo por juvenil inconsciencia había podido asumir tan penosa tarea.
+
+490
+00:51:25,704 --> 00:51:29,094
+No tardó en cumplirse el deseo de Gregorio de ver a su madre.
+
+491
+00:51:29,394 --> 00:51:37,834
+Durante el día, por consideración a sus padres, no se asomaba a la ventana, y en los dos metros cuadrados de suelo libre de su habitación casi no podía moverse.
+
+492
+00:51:38,134 --> 00:51:41,594
+Descansar tranquilo le era ya difícil durante la noche.
+
+493
+00:51:41,894 --> 00:51:48,605
+La comida pronto dejó de causarle placer, y para distraerse empezó a trepar zigzagueando por las paredes y el techo.
+
+494
+00:51:48,905 --> 00:51:57,009
+En el techo era donde más a gusto se encontraba: aquello era mucho mejor que estar echado en el suelo; respiraba mejor, y se estremecía con una suave vibración.
+
+495
+00:51:57,309 --> 00:52:03,415
+Un día Gregorio, casi feliz y despreocupado, se desprendió del techo, con gran sorpresa suya, y se estrelló contra el suelo.
+
+496
+00:52:03,715 --> 00:52:08,371
+Pero su cuerpo se había vuelto más resistente y, pese a la fuerza del golpe, no se lastimó.
+
+497
+00:52:08,971 --> 00:52:24,180
+Su hermana advirtió inmediatamente el nuevo entretenimiento de Gregorio —tal vez dejase al trepar un leve rastro de baba—, y quiso hacer todo lo posible para facilitarle su actividad, quitando los muebles que le estorbaban, sobre todo el baúl y el escritorio.
+
+498
+00:52:24,480 --> 00:52:41,524
+No podía hacerlo sola y tampoco se atrevía a pedir ayuda al padre; con la criada no podía contar, pues la buena mujer, de unos sesenta años, aunque se había mostrado muy animosa desde la despedida de su antecesora, había rogado que le dejaran tener siempre cerrada la puerta de la cocina, y no abrirla sino cuando la llamasen.
+
+499
+00:52:41,824 --> 00:52:46,340
+Por tanto, la única posibilidad era pedir ayuda a la madre en ausencia del padre.
+
+500
+00:52:46,940 --> 00:52:50,434
+La madre acudió eufórica, pero se quedó muda al llegar a la puerta.
+
+501
+00:52:50,734 --> 00:52:55,286
+La hermana comprobó que todo estuviera en orden, y sólo entonces hizo pasar a la madre.
+
+502
+00:52:55,586 --> 00:53:02,656
+Gregorio había bajado la sábana más que de costumbre, de modo que formara abundantes pliegues y pareciera que estaba allí por causalidad.
+
+503
+00:53:02,956 --> 00:53:09,109
+En esta ocasión no atisbó por debajo; renunció a ver a su madre, feliz de que por fin hubiese entrado a su habitación.
+
+504
+00:53:09,709 --> 00:53:13,715
+—Pasa, no se le ve —dijo la hermana, que seguramente llevaba a la madre de la mano.
+
+505
+00:53:14,315 --> 00:53:27,771
+Gregorio oyó a las dos frágiles mujeres mover el viejo y pesado baúl; la hermana, animosa como siempre, hacía la mayor parte del esfuerzo, sin hacer caso de las advertencias de la madre, que tenía miedo de que se fatigara excesivamente.
+
+506
+00:53:28,371 --> 00:53:47,527
+Al cabo de un cuarto de hora, la madre dijo que era mejor dejar el baúl donde estaba, en primer lugar porque era muy pesado y no acabarían antes del regreso del padre; además, estando en medio de la habitación el baúl le cortaría el paso a Gregorio; por último, tal vez a Gregorio no le agradara que se retirasen los muebles, sino todo lo contrario.
+
+507
+00:53:47,827 --> 00:53:50,474
+La vista de las paredes desnudas la deprimía.
+
+508
+00:53:50,774 --> 00:53:55,523
+¿Por qué no había de sentir Gregorio lo mismo, acostumbrado desde hacía tiempo a los muebles de su cuarto?
+
+509
+00:53:55,823 --> 00:53:58,737
+¿No se sentiría como abandonado en la habitación vacía?
+
+510
+00:53:59,337 --> 00:54:18,041
+—Al quitar los muebles —continuó en voz muy baja, casi en un susurro, como si quisiese evitar a Gregorio, que no sabía exactamente dónde se encontraba, hasta el sonido de su voz, pues estaba convencida de que no entendía las palabras—, ¿no parecería que renunciábamos a toda esperanza de mejoría, y que lo abandonábamos sin más a su suerte?
+
+511
+00:54:18,341 --> 00:54:27,837
+Yo creo que lo mejor sería dejar el cuarto igual que antes, para que Gregorio, cuando vuelva a ser uno de nosotros, lo encuentre todo como estaba y pueda olvidar más fácilmente este paréntesis.
+
+512
+00:54:28,437 --> 00:54:42,799
+Al oír estas palabras de la madre, Gregorio comprendió que la falta de toda relación humana directa, unida a la monotonía de su nueva vida, debía de haber trastornado su mente en aquellos dos meses, pues de otro modo no podía explicarse su deseo de que vaciaran la habitación.
+
+513
+00:54:43,399 --> 00:54:58,747
+¿Acaso quería realmente que se convirtiese aquella confortable habitación, con sus muebles familiares, en un desierto en el cual hubiera podido, es verdad, trepar en todas las direcciones sin obstáculos, pero donde en poco tiempo hubiera olvidado por completo su pasada condición humana?
+
+514
+00:54:59,347 --> 00:55:05,176
+De hecho, ya estaba a punto de olvidarla, y únicamente la voz de su madre, que no oía hacía tiempo, le había hecho reaccionar.
+
+515
+00:55:05,476 --> 00:55:19,837
+No, no había que quitar nada; todo tenía que quedar como antes; no podía prescindir de la benéfica influencia que los muebles ejercían sobre él, aunque coartaran su libertad de movimientos, lo cual, en todo caso, antes que un perjuicio, debía considerarlo una ventaja.
+
+516
+00:55:20,437 --> 00:55:43,169
+Desgraciadamente, su hermana no era de esta opinión, y como se había acostumbrado —no sin motivo— a considerarse la experta de la familia en lo que a Gregorio se refería, rebatió los argumentos de su madre y declaró que no sólo debían sacar de la habitación el baúl y el escritorio, como al principio habían pensado, sino también todos los demás muebles, con excepción del indispensable sofá.
+
+517
+00:55:43,669 --> 00:55:43,670
+Parte 5
+
+518
+00:55:43,869 --> 00:55:58,614
+Su actitud no era fruto de la mera testarudez juvenil ni de la en sí misma, tan repentinamente adquirida en los últimos tiempos: había observado que Gregorio, además de necesitar mucho espacio para arrastrarse y trepar, no utilizaba los muebles en lo más mínimo.
+
+519
+00:55:58,914 --> 00:56:10,257
+Tal vez, con el entusiasmo propio de su edad y deseosa de mostrarse útil, también deseaba inconscientemente que la situación de Gregorio se volviera aún más drástica, a fin de poder hacer por él más de lo que hacía.
+
+520
+00:56:10,557 --> 00:56:18,289
+Pues en un cuarto en el cual Gregorio se hallase completamente solo entre las paredes desnudas, seguramente no se atrevería a entrar nadie excepto Grete.
+
+521
+00:56:18,889 --> 00:56:28,188
+No logró, pues, la madre hacerla cambiar de idea, y como en aquel cuarto sentía una gran desazón, tardó en callarse y en ayudar a la hermana, con todas sus fuerzas, a sacar el baúl.
+
+522
+00:56:28,488 --> 00:56:33,864
+Gregorio podía prescindir de él, si no había más remedio; pero el escritorio tenía que quedarse allí.
+
+523
+00:56:34,164 --> 00:56:48,119
+Apenas hubieran abandonado el cuarto las dos mujeres, jadeando y arrastrando el baúl trabajosamente, saco Gregorio la cabeza de debajo del sofá para estudiar la forma de intervenir con la mayor delicadeza y el máximo de precauciones.
+
+524
+00:56:48,419 --> 00:56:56,743
+Por desgracia su madre fue la primera en volver, mientras Grete, en la habitación de al lado, seguía forcejeando con el baúl, aunque sin lograr cambiarlo de sitio.
+
+525
+00:56:57,043 --> 00:57:12,787
+La madre no estaba acostumbrada a la vista de Gregorio y la impresión podía ser muy fuerte, por lo que éste, asustado, retrocedió rápidamente hasta el otro extremo del sofá; pero no pudo evitar que la sábana que le ocultaba se moviese ligeramente, lo cual bastó para llamar la atención de la madre.
+
+526
+00:57:13,087 --> 00:57:17,731
+Ésta se detuvo bruscamente, quedó un instante indecisa y volvió junto a Grete.
+
+527
+00:57:18,331 --> 00:57:30,974
+Aunque Gregorio se decía que no iba a ocurrir nada del otro mundo, y que sólo unos muebles serían cambiados de sitio, aquel ajetreo de las mujeres y el ruido de los muebles al ser arrastrados le causaron una gran desazón.
+
+528
+00:57:31,274 --> 00:57:39,470
+Encogiendo cuanto pudo la cabeza y las piernas, aplastando el vientre contra el suelo, se confesó a sí mismo que no podría soportarlo mucho tiempo.
+
+529
+00:57:40,070 --> 00:57:57,195
+Estaban vaciando su cuarto, quitándole cuanto amaba: se habían llevado el baúl en el que guardaba la sierra y las demás herramientas, y ahora estaban moviendo el escritorio, sólidamente asentado en el suelo, en el cual, cuando estudiaba la carrera de comercio e incluso cuando iba a la escuela, había hecho sus ejercicios.
+
+530
+00:57:57,495 --> 00:58:11,416
+No tenía un minuto que perder para neutralizar las buenas intenciones de su madre y su hermana, cuya existencia, por lo demás, casi había olvidado, pues, rendidas de cansancio, trabajaban en silencio y sólo se oía el rumor de sus pasos cansinos.
+
+531
+00:58:12,016 --> 00:58:25,564
+Mientras las dos mujeres, en la habitación contigua, se recostaban un momento en el escritorio para tomar aliento, Gregorio salió de repente de su escondrijo, cambiando de trayectoria hasta cuatro veces: no sabía por dónde empezar.
+
+532
+00:58:25,864 --> 00:58:30,497
+En esto, le llamó la atención, en la pared ya desnuda, el retrato de la mujer envuelta en pieles.
+
+533
+00:58:30,797 --> 00:58:36,172
+Trepó precipitadamente hasta allí y se agarró al cristal, cuyo frío contacto calmó el ardor de su vientre.
+
+534
+00:58:36,472 --> 00:58:40,559
+Al menos esta estampa, que su cuerpo cubría ahora por completo, no se la quitarían.
+
+535
+00:58:40,859 --> 00:58:45,561
+Volvió la cabeza hacia la puerta del comedor, para ver a las mujeres cuando entrasen.
+
+536
+00:58:46,161 --> 00:58:53,812
+Éstas casi no se concedieron descanso, pues enseguida estuvieron allí de nuevo; Grete rodeaba a la madre con el brazo, casi sosteniéndola.
+
+537
+00:58:54,412 --> 00:58:58,204
+—¿Qué nos llevamos ahora? —preguntó Grete mirando a su alrededor.
+
+538
+00:58:58,804 --> 00:59:01,962
+En esto, su mirada se cruzó con la de Gregorio, pegado a la pared.
+
+539
+00:59:02,262 --> 00:59:10,992
+Grete logró dominarse únicamente a causa de la presencia de la madre; se inclinó hacia ésta, para impedir que viera a Gregorio, y, aturdida y temblorosa, dijo:
+
+540
+00:59:11,592 --> 00:59:13,729
+—Ven, vamos un momento al comedor.
+
+541
+00:59:14,329 --> 00:59:20,830
+Para Gregorio, las intenciones de Grete estaban claras: quería poner a salvo a la madre, y después echarle de la pared.
+
+542
+00:59:21,130 --> 00:59:23,116
+¡Que lo intentase si se atrevía!
+
+543
+00:59:23,416 --> 00:59:26,829
+Él continuaba agarrado a su estampa, y no cedería.
+
+544
+00:59:27,129 --> 00:59:29,288
+Prefería saltarle a Grete a la cara.
+
+545
+00:59:29,888 --> 00:59:33,488
+Pero las palabras de Grete sólo habían logrado inquietar a la madre.
+
+546
+00:59:33,788 --> 00:59:42,402
+Ésta se echó a un lado, vio aquella enorme mancha oscura sobre la empapelada pared y, antes de poder darse siquiera cuenta de que aquello era Gregorio, gritó con voz aguda:
+
+547
+00:59:43,002 --> 00:59:44,268
+—¡Dios mío!
+
+548
+00:59:44,568 --> 00:59:45,821
+¡Dios mío!
+
+549
+00:59:46,421 --> 00:59:53,039
+Se desplomó sobre el sofá, con los brazos extendidos, como si sus fuerzas la abandonasen, quedando allí sin movimiento.
+
+550
+00:59:53,639 --> 00:59:54,858
+Y se desmayó.
+
+551
+00:59:55,458 --> 00:59:59,661
+—Gregorio —exclamó la hermana con el puño en alto y la mirada de reprobación.
+
+552
+01:00:00,261 --> 01:00:04,023
+Era la primera vez que le hablaba directamente después de la metamorfosis.
+
+553
+01:00:04,323 --> 01:00:09,199
+Grete fue a la habitación contigua, en busca de algo que dar a la madre para reanimarla.
+
+554
+01:00:09,799 --> 01:00:17,334
+Gregorio hubiera querido ayudarla —para salvar el cuadro había tiempo—, pero estaba pegado al cristal, y tuvo que desprenderse de él de un brusco tirón.
+
+555
+01:00:17,634 --> 01:00:23,381
+Luego corrió a la habitación contigua, como si aún pudiese, igual que antes, dar algún consejo a su hermana.
+
+556
+01:00:23,681 --> 01:00:26,850
+Pero tuvo que contentarse con permanecer quieto detrás de ella.
+
+557
+01:00:27,450 --> 01:00:38,886
+Grete estaba rebuscando entre diversos frascos; al volverse, se asustó, dejó caer al suelo la botellita, que se rompió, y un fragmento hirió a Gregorio en la cara, salpicándosela de un líquido corrosivo.
+
+558
+01:00:39,186 --> 01:00:45,711
+Grete, sin detenerse, cogió tantos frascos como pudo y entró en el cuarto de Gregorio, cerrando tras de sí la puerta con el pie.
+
+559
+01:00:46,011 --> 01:00:52,060
+Gregorio se encontró, pues, completamente separado de la madre, la cual, por culpa suya, se hallaba tal vez en peligro de muerte.
+
+560
+01:00:52,360 --> 01:00:59,360
+No podía entrar sin echar de allí a su hermana, cuya presencia junto a la madre era necesaria; por tanto, no tenía más remedio que esperar.
+
+561
+01:00:59,960 --> 01:01:10,224
+Alterado por el remordimiento y la inquietud, comenzó a trepar por las paredes, los muebles y el techo hasta que se sintió mareado y se dejó caer con desesperación encima de la mesa.
+
+562
+01:01:10,824 --> 01:01:12,089
+Pasó un rato.
+
+563
+01:01:12,389 --> 01:01:16,963
+Gregorio yacía extenuado; en la casa reinaba el silencio, lo cual era tal vez buena señal.
+
+564
+01:01:17,263 --> 01:01:18,274
+Llamaron.
+
+565
+01:01:18,574 --> 01:01:22,695
+La criada estaba, como siempre, en la cocina, y Grete tuvo que salir a abrir.
+
+566
+01:01:22,995 --> 01:01:24,261
+Era el padre.
+
+567
+01:01:24,861 --> 01:01:25,905
+—¿Qué ha pasado?
+
+568
+01:01:26,505 --> 01:01:28,839
+Éstas fueron sus primeras palabras.
+
+569
+01:01:29,139 --> 01:01:31,809
+La expresión de Grete se lo había revelado todo.
+
+570
+01:01:32,109 --> 01:01:35,836
+Grete ocultó su cara en el pecho del padre, y dijo ahogadamente:
+
+571
+01:01:36,436 --> 01:01:39,060
+—Madre se ha desmayado, pero ya está mejor.
+
+572
+01:01:39,360 --> 01:01:41,171
+Gregorio se ha escapado.
+
+573
+01:01:41,771 --> 01:01:43,466
+—Lo sabía —dijo el padre—.
+
+574
+01:01:43,766 --> 01:01:47,191
+Os lo advertí; pero vosotras, las mujeres, nunca hacéis caso.
+
+575
+01:01:47,791 --> 01:01:54,606
+Gregorio comprendió que el padre había malinterpretado el comentario de Grete y seguramente creía que el había hecho algo malo.
+
+576
+01:01:54,906 --> 01:01:59,690
+Por tanto, debía apaciguar a su padre, pues no tenía tiempo ni forma de aclararle lo ocurrido.
+
+577
+01:01:59,990 --> 01:02:15,663
+Se lanzó hacia la puerta de su habitación, aplastándose contra ella, para que su padre, en cuanto entrase, comprendiese que tenía intención de regresar inmediatamente a su cuarto, y no hacía falta empujarlo hacia dentro, sino que bastaba con abrirle la puerta para que entrase en el acto.
+
+578
+01:02:16,263 --> 01:02:19,792
+Pero el padre no estaba en condiciones de captar estas sutilezas.
+
+579
+01:02:20,392 --> 01:02:24,324
+—¡Ah! —exclamó con un tono a la vez furioso y amenazador.
+
+580
+01:02:24,624 --> 01:02:28,536
+Gregorio apartó la cabeza de la puerta y la dirigió hacia su padre.
+
+581
+01:02:28,836 --> 01:02:41,700
+En los últimos tiempos ocupado por completo en perfeccionar su técnica de trepar por las paredes, había dejado de preocuparse como antes de lo que sucedía en la casa; por tanto, debía haber imaginado que iba a encontrar las cosas muy cambiadas.
+
+582
+01:02:42,300 --> 01:02:44,808
+Sin embargo, ¿era aquél realmente su padre?
+
+583
+01:02:45,108 --> 01:02:50,716
+¿Era el mismo hombre que, antes, cuando Gregorio iba a salir en viaje de negocios, permanecía fatigado en la cama?
+
+584
+01:02:51,016 --> 01:03:00,861
+¿Era el mismo hombre que, al regresar a la casa, se encontraba en batín, hundido en su butaca, y que, sin fuerzas para levantarse, se limitaba a levantar los brazos en señal de alegría?
+
+585
+01:03:01,161 --> 01:03:20,399
+¿Era el mismo hombre que, en los raros paseos en común, algunos domingos u otros días festivos, entre Gregorio y la madre, cuyo paso lento se volvía aún más pausado, avanzaba envuelto en su viejo gabán, apoyándose cuidadosamente en el bastón, y que solía pararse cada vez que quería decir algo, obligando a los demás a detenerse a su alrededor?
+
+586
+01:03:20,999 --> 01:03:29,137
+Ahora, sin embargo, aparecía firme y erguido, con un severo uniforme azul con botones dorados, como el que suelen llevar los ordenanzas de los Bancos.
+
+587
+01:03:29,437 --> 01:03:42,858
+Del rígido cuello alto sobresalía la papada; bajo las pobladas cejas, los ojos negros destellaban con una mirada vivaz y alerta, y el cabello blanco, hasta entonces siempre en desorden, estaba reluciente y peinado con una raya impecable.
+
+588
+01:03:43,458 --> 01:03:59,050
+Tiró sobre el sofá la gorra, que llevaba una insignia dorada — probablemente la de algún Banco— y, dando un rodeo, fue hacia Gregorio con expresión hostil, con las manos en los bolsillos del pantalón y los largos faldones de su uniforme de levita recogidos hacia atrás.
+
+589
+01:03:59,350 --> 01:04:08,162
+El padre no sabía lo que iba a hacer; al caminar levantaba los pies a una altura desusada, y Gregorio quedó asombrado del enorme tamaño de sus suelas.
+
+590
+01:04:08,462 --> 01:04:15,684
+Sin embargo, no se revolvió, pues ya sabía, desde el primer día de su vida, que cabía esperar de su padre el máximo rigor con respecto a él.
+
+591
+01:04:15,984 --> 01:04:22,276
+Echó a correr delante de su padre, deteniéndose cuando éste lo hacía y corriendo de nuevo en cuanto le veía hacer un movimiento.
+
+592
+01:04:22,876 --> 01:04:30,760
+Dieron veces la vuelta a la habitación, sin que pasara nada y sin que esto, debido a las dilatadas pausas, tuviese siquiera el aspecto de una persecución.
+
+593
+01:04:31,060 --> 01:04:38,653
+Gregorio optó por permanecer en el suelo: temía que su padre interpretase su huida por las paredes o por el techo como un gesto malévolo.
+
+594
+01:04:39,253 --> 01:04:48,424
+Gregorio no tardó en comprender que aquella situación no podía prolongarse, pues mientras su padre daba un paso él tenía que llevar a cabo un sinfín de movimientos, y ya empezaba a jadear.
+
+595
+01:04:48,724 --> 01:04:53,334
+Aunque lo cierto era que tampoco en su estado anterior podía confiar mucho en sus pulmones.
+
+596
+01:04:53,934 --> 01:04:58,833
+Se estremeció, intentando hacer acopio de energías para emprender nuevamente la huida.
+
+597
+01:04:59,133 --> 01:05:13,297
+Apenas si podía tener los ojos abiertos; estaba tan aturdido que no pensaba más que en seguir corriendo, olvidando la posibilidad de trepar por las paredes; aunque lo cierto era que estaban atestadas de muebles tallados de peligrosos ángulos y picos.
+
+598
+01:05:13,597 --> 01:05:19,437
+De pronto, algo diestramente lanzado cayó a su lado y rodó ante él; era una manzana, a la que inmediatamente siguió otra.
+
+599
+01:05:19,737 --> 01:05:25,600
+Gregorio, atemorizado, no se movió; era inútil que siguiera corriendo, puesto que su padre le estaba bombardeando.
+
+600
+01:05:25,900 --> 01:05:33,818
+Se había llenado los bolsillos con las manzanas del frutero que estaba sobre el aparador, y se las lanzaba una tras otra, aunque sin acertarle por el momento.
+
+601
+01:05:34,418 --> 01:05:40,026
+Las rojas manzanas rodaban por el suelo como electrizadas, tropezando unas con otras.
+
+602
+01:05:40,326 --> 01:05:45,121
+Una de ellas, lanzada con mayor precisión, rozó la espalda de Gregorio, pero no le hizo daño.
+
+603
+01:05:45,421 --> 01:05:47,940
+En cambio, la siguiente le dio de lleno.
+
+604
+01:05:48,240 --> 01:05:59,653
+Gregorio intentó correr, como si pudiese liberarse del insoportable dolor cambiando de sitio; pero era como si le hubieran clavado donde estaba, y quedó allí indefenso, sin noción de cuanto sucedía a su alrededor.
+
+605
+01:06:00,253 --> 01:06:21,719
+Con el último resto de conciencia vio abrirse bruscamente la puerta de su habitación y a su madre corriendo en camisa —pues Grete la había desnudado para hacerla volver en sí— delante de la hermana, que gritaba; luego vio a la madre lanzándose hacia el padre, perdiendo en el camino una tras otra de sus desabrochadas, para por fin llegar a trompicones junto a su marido y abrazarse a él...
+
+606
+01:06:22,319 --> 01:06:29,715
+Y Gregorio, con la vista ya nublada, oyó por último cómo su madre, echando los brazos al cuello del padre, le suplicaba que no matase a su hijo.
+
+607
+01:06:30,315 --> 01:06:39,870
+Aquella grave herida, que tardó más de un mes en curar —nadie se atrevió a quitarle la manzana, que quedó, pues, incrustada en su carne como testimonio ostensible de lo ocurrido—
+
+608
+01:06:40,170 --> 01:06:57,388
+, pareció recordar, incluso al padre, que Gregorio, pese a su aspecto repulsivo actual, era un miembro de la familia, a quien no se debía tratar como a un enemigo, sino, por el contrario, con la máxima consideración, y que era un elemental deber de familia sobreponerse a la repugnancia y resignarse.
+
+609
+01:06:57,988 --> 01:07:17,040
+Aun cuando a causa de su herida se había mermado, acaso para siempre, su capacidad de movimiento; aun cuando precisaba ahora, como un viejo tullido, varios e interminables minutos para cruzar su habitación y no podía ni soñar en volver a trepar por las paredes, Gregorio tuvo, en aquel empeoramiento de su estado, una compensación que le pareció suficiente:
+
+610
+01:07:17,340 --> 01:07:34,151
+por la tarde, la puerta del comedor, en la que tenía puestos fijos los ojos desde hacía una o dos horas antes, se abría, y él, echado en su cuarto a oscuras, invisible para los demás, podía observar a su familia en torno a la mesa iluminada y oír sus conversaciones con la aprobación general.
+
+611
+01:07:34,451 --> 01:07:47,942
+Claro que dichas conversaciones no eran, ni mucho menos, las animadas charlas de otros tiempos, que Gregorio añoraba —durante sus viajes— en los cuartuchos de las fondas, al dejarse caer exhausto sobre las húmedas sábanas de una cama extraña.
+
+612
+01:07:48,242 --> 01:07:51,980
+Ahora, las veladas eran casi siempre monótonas y tristes.
+
+613
+01:07:52,280 --> 01:07:57,632
+Poco después de cenar, el padre se dormía en su sillón, y la madre y la hermana se hacían mutuas señas de silencio.
+
+614
+01:07:57,932 --> 01:08:10,297
+La madre, inclinada muy cerca de la luz, cosía lencería para una tienda, y la hermana, que se había colocado de dependienta, estudiaba por las noches estenografía y francés, con miras a conseguir un puesto mejor que el actual.
+
+615
+01:08:10,597 --> 01:08:17,354
+De vez en cuando, el padre despertaba y, como si no se diese cuenta de haber dormido, la decía a la madre: «¡No haces más que coser!»
+
+616
+01:08:17,654 --> 01:08:24,283
+Y volvía a dormirse en seguida, mientras la madre y la hermana, rendidas de cansancio, cambiaban una sonrisa.
+
+617
+01:08:24,883 --> 01:08:29,980
+El padre se negaba obstinadamente a quitarse, ni siquiera en casa, su uniforme de ordenanza.
+
+618
+01:08:30,280 --> 01:08:41,402
+Y mientras el batín, ya inútil, colgaba de la percha, dormitaba totalmente uniformado, como si quisiera estar siempre preparado y esperase oír incluso en la casa la orden de algunos de sus jefes.
+
+619
+01:08:41,702 --> 01:08:48,715
+De este modo el uniforme, que ya al principio no era nuevo, se fue ajando rápidamente, a pesar de los cuidados de la madre y la hermana.
+
+620
+01:08:49,015 --> 01:09:00,636
+Gregorio a menudo se pasaba horas enteras contemplando aquel traje lustroso, lleno de manchas, pero con los botones dorados siempre relucientes, dentro del cual su padre dormía incómodo pero tranquilo.
+
+621
+01:09:01,236 --> 01:09:11,244
+A las diez, la madre intentaba despertar al padre para convencerle de que se acostara y durmiera como es debido, cosa que él tanto necesitaba, puesto que entraba a trabajar a las seis.
+
+622
+01:09:11,544 --> 01:09:24,466
+Pero el padre, con la obstinación que le caracterizaba desde que era ordenanza, insistía en permanecer más tiempo en la mesa, pese a que se dormía invariablemente y al gran trabajo que costaba hacerle cambiar el sillón por la cama.
+
+623
+01:09:24,766 --> 01:09:29,979
+Sordo a los argumentos de la madre y la hermana, seguía allí con los ojos cerrados dando cabezadas.
+
+624
+01:09:30,279 --> 01:09:36,548
+La madre le tiraba de la manga, diciéndole al oído palabras cariñosas; la hermana interrumpía su tarea para ayudarla.
+
+625
+01:09:36,848 --> 01:09:44,662
+Pero no servía de nada, pues el padre se hundía aún más en su sillón y no abría los ojos hasta que las dos mujeres le asían por debajo de los brazos.
+
+626
+01:09:44,962 --> 01:09:48,398
+Entonces las miraba a una tras otra, y solía exclamar:
+
+627
+01:09:48,998 --> 01:09:50,183
+—¡Vaya vida!
+
+628
+01:09:50,483 --> 01:09:53,339
+¿Ni siquiera los últimos años voy a poder estar tranquilo?
+
+629
+01:09:53,939 --> 01:10:10,274
+Y penosamente, como si llevara una pesada carga, se ponía de pie, apoyándose en la madre y la hermana, se dejaba acompañar hasta la puerta, les indicaba con un gesto que ya no las necesitaba, y seguía solo su camino, mientras las dos mujeres dejaban sus tareas e iban tras él para continuar ayudándole.
+
+630
+01:10:10,874 --> 01:10:16,748
+¿Quién, en aquella familia agotada por el trabajo, hubiera podido dedicar a Gregorio más tiempo que el estrictamente necesario?
+
+631
+01:10:17,048 --> 01:10:20,230
+El nivel de la vida doméstica se redujo cada vez más.
+
+632
+01:10:20,530 --> 01:10:36,911
+Se despidió a la criada y se contrató, para que ayudara en los trabajos más duros, a una asistenta corpulenta y huesuda, de cabellos blancos, que venía un rato por la mañana y otro por la tarde, y la madre tuvo que añadir a su nada desdeñable labor de costura las demás tareas de la casa.
+
+633
+01:10:37,211 --> 01:10:44,758
+Incluso tuvieron que vender varias joyas de la familia, que en otros tiempos habían llevado orgullosas la madre y la hermana en fiestas y reuniones.
+
+634
+01:10:45,058 --> 01:10:52,186
+Gregorio se enteró de ello por los comentarios acerca del resultado de la venta en una de las conversaciones nocturnas de la familia.
+
+635
+01:10:52,486 --> 01:11:02,773
+Pero el mayor motivo de lamentación consistía siempre en la imposibilidad de dejar aquel piso, demasiado grande en las actuales circunstancias, ya que no había forma de trasladar a Gregorio.
+
+636
+01:11:03,073 --> 01:11:12,419
+Sin embargo, éste se daba cuenta de que no era él el verdadero impedimento para la mudanza, ya que se le podría transportar fácilmente en un cajón con agujeros para respirar.
+
+637
+01:11:12,719 --> 01:11:25,652
+La verdadera razón por la que no se mudaban, era porque ello les hubiera obligado a asumir plenamente el hacho de que habían sido alcanzados por una desgracia inaudita, sin precedentes en el círculo de sus parientes y conocidos.
+
+638
+01:11:26,152 --> 01:11:26,153
+Parte 6
+
+639
+01:11:26,352 --> 01:11:36,650
+El infortunio se cebaba en ellos: el padre tenía que ir a buscar el desayuno del humilde empleado de Banco, la madre cosía ropas de extraños, sujeta a los caprichos de los clientes.
+
+640
+01:11:36,950 --> 01:11:39,818
+La familia estaba llegando al límite de sus fuerzas.
+
+641
+01:11:40,118 --> 01:11:52,680
+Y Gregorio sentía renovarse el dolor de la herida de su espalda cuando la madre y la hermana, después de acostar al padre, volvían al comedor y dejaban sus respectivas tareas para sentarse muy juntas, casi mejilla con mejilla.
+
+642
+01:11:52,980 --> 01:11:56,358
+La madre señalaba hacia la habitación d Gregorio y decía:
+
+643
+01:11:56,958 --> 01:11:58,851
+—Grete, cierra esa puerta.
+
+644
+01:11:59,451 --> 01:12:09,493
+Y Gregorio quedaba de nuevo sumido en la oscuridad, mientras en la habitación contigua las dos mujeres lloraban en silencio o se quedaban mirando fijamente a la mesa, con los ojos secos.
+
+645
+01:12:10,093 --> 01:12:13,158
+Gregorio casi nunca dormía, ni de noche ni de día.
+
+646
+01:12:13,458 --> 01:12:19,995
+A veces pensaba que iba abrirse la puerta de su cuarto, y que él iba a encargarse de nuevo, como antes, de los asuntos de la familia.
+
+647
+01:12:20,295 --> 01:12:33,193
+Volvió acordarse, tras largo tiempo, del director y el gerente del almacén, el dependiente y el aprendiz, aquel ordenanza tan robusto, dos o tres amigos que tenía en otros comercios, una camarera de una fonda provinciana...
+
+648
+01:12:33,493 --> 01:12:41,783
+También le asaltó el recuerdo dulce y pasajero de una cajera de una sombrerería, a quien había cortejado formalmente, aunque sin empeño suficiente...
+
+649
+01:12:42,383 --> 01:12:49,581
+Todas estas personas se mezclaban en su mente con otras extrañas hace tiempo olvidadas; pero ninguna podía ayudarle, ni a él ni a los suyos.
+
+650
+01:12:49,881 --> 01:12:54,386
+Eran inasequibles, y se sentía aliviado cuando lograba apartar su recuerdo.
+
+651
+01:12:54,686 --> 01:13:02,174
+Luego, dejaba también de preocuparse por su familia, y sólo sentía hacia ella la irritación producida por la poca atención que le prestaban.
+
+652
+01:13:02,474 --> 01:13:11,286
+No había nada que le apeteciera realmente, sin embargo, hacía planes para llegar hasta la despensa y apoderarse, aunque sin hambre, de lo que le pertenecía por derecho propio.
+
+653
+01:13:11,586 --> 01:13:29,872
+La hermana no se preocupaba ya de buscar alimentos a su gusto; antes de irse a trabajar, por la mañana y por la tarde, empujaba con el pie cualquier cosa dentro del cuarto, y luego, al regresar, sin mirar si Gregorio sólo había probado la comida —lo cual era lo más frecuente— o si ni siquiera al había tocado, recogía los restos con la escoba.
+
+654
+01:13:30,172 --> 01:13:34,967
+El arreglo de la habitación, que siempre tenía lugar de noche, era igualmente apresurado.
+
+655
+01:13:35,267 --> 01:13:40,828
+Las paredes estaban cubiertas de suciedad, y el polvo y los desperdicios se amontonaban en los rincones.
+
+656
+01:13:41,428 --> 01:13:47,639
+En los primeros tiempos, al entrar la hermana, Gregorio se situaba precisamente en el rincón en que había más suciedad.
+
+657
+01:13:47,939 --> 01:13:56,856
+Pero ahora podía haber permanecido allí semanas enteras sin que ella se hubiese aplicado más, pues veía la porquería tan bien como él, pero al parecer estaba decidida a dejarla.
+
+658
+01:13:57,156 --> 01:14:06,722
+Con una susceptibilidad en ella completamente nueva, pero que se había extendido a toda la familia, no admitía que ninguna otra persona se ocupase del arreglo de la habitación.
+
+659
+01:14:07,022 --> 01:14:17,355
+Un día, la madre quiso limpiar a fondo el cuarto de Gregorio, tarea para la que tuvo que emplear varios cubos de agua, mientras Gregorio yacía amargado e inmóvil debajo del sofá, molesto por la humedad.
+
+660
+01:14:17,655 --> 01:14:33,364
+Pero en cuanto noto la hermana, al regresar por la tarde, el cambio operado en la habitación, se sintió terriblemente ofendida, irrumpió en el comedor y, sin escuchar las explicaciones de la madre, rompió a llorar con tal violencia y desconsuelo que los padres se asustaron.
+
+661
+01:14:33,664 --> 01:14:45,297
+El padre, a la derecha de la madre, le reprochó el no haber cedido por entero a la hermana el cuidado de la habitación de Gregorio; la hermana, a la izquierda, dijo que ya no le sería posible encargarse de aquella limpieza.
+
+662
+01:14:45,597 --> 01:14:59,459
+La madre quería llevarse el dormitorio al padre, que no acababa de calmarse: la hermana, sacudida por los sollozos, daba puñetazos en la mesa, y Gregorio silbaba de rabia, porque nadie se había acordado de cerrar la puerta para ahorrarle aquel espectáculo.
+
+663
+01:15:00,059 --> 01:15:10,055
+Pro si la hermana, extenuada por el trabajo, estaba cansada de cuidar a Gregorio, no tenía por qué reemplazarla la madre, ni Gregorio tenía por qué sentirse abandonado: para eso estaba la asistenta.
+
+664
+01:15:10,355 --> 01:15:20,886
+Aquella viuda entrada en años, a quien su huesuda constitución debía de haber permitido resistir las mayores amarguras a lo largo de su vida, no sentía hacia Gregorio ninguna repulsión.
+
+665
+01:15:21,186 --> 01:15:35,164
+Sin que ello pudiera achacarse a la curiosidad, abrió un día la puerta del cuarto de Gregorio, que en su sorpresa, y aunque nadie le perseguía, comenzó a correr de un lado para otro; sin embargo, la mujer permaneció inmutable, con las manos cruzadas sobre el vientre.
+
+666
+01:15:35,764 --> 01:15:40,768
+Desde entonces, cada mañana y cada tarde entreabría furtivamente la puerta para contemplar a Gregorio.
+
+667
+01:15:41,068 --> 01:15:47,535
+Al principio, incluso le llamaba, con palabras que sin duda creía cariñosas, como: «¡Ven aquí, bicharraco!».
+
+668
+01:15:48,135 --> 01:15:54,125
+Gregorio no respondía a estas llamadas: permanecía inmóvil, como si ni siquiera se hubiese abierto la puerta.
+
+669
+01:15:54,425 --> 01:16:00,950
+¡Cuánto mejor hubiera sido que se ordenase a la sirvienta limpiar diariamente su cuarto, en vez de dedicarse a importunarle inútilmente!
+
+670
+01:16:01,550 --> 01:16:17,851
+Una mañana temprano —mientras una lluvia que parecía anunciar la inminente primavera azotaba furiosamente los cristales— la asistenta le incordió como de costumbre, y Gregorio se irritó de tal manera que se volvió contra ella, lenta y débilmente, pero en disposición de atacar.
+
+671
+01:16:18,151 --> 01:16:32,141
+Sin embargo, en vez de asustarse, la mujer alzó en alto una silla que estaba junto a la puerta, y esperó con la boca abierta de par en par, mostrando a las claras su propósito de no cerrarla hasta no haber desgarrado sobre la espalda de Gregorio la silla que blandía.
+
+672
+01:16:32,741 --> 01:16:36,521
+—No vienes, ¿eh? —dijo al ver que Gregorio retrocedía.
+
+673
+01:16:36,821 --> 01:16:40,165
+Y tranquilamente volvió a colocar la silla en el rincón.
+
+674
+01:16:40,765 --> 01:16:42,518
+Gregorio casi no comía.
+
+675
+01:16:42,818 --> 01:16:50,202
+Al pasar junto a los alimentos que le ponían, tomaba algún bocado, lo guardaba en la boca durante horas, y casi siempre acababa escupiéndolo.
+
+676
+01:16:50,502 --> 01:16:58,745
+Al principio, pensó que su desgana era efecto de la melancolía en que le sumía el estado de su habitación; pero se acostumbró muy pronto al aspecto de ésta.
+
+677
+01:16:59,045 --> 01:17:08,530
+Habían adoptado la costumbre de meter allí las cosas que estorbaban en otra parte, que por cierto eran muchas, pues uno de los cuartos de la casa había sido alquilado a tres huéspedes.
+
+678
+01:17:08,830 --> 01:17:21,613
+Eran tres señores muy formales —los tres llevaban barba, según comprobó Gregorio una vez por la rendija de la puerta— y cuidaban de que reinase el orden más escrupuloso no sólo en su habitación, sino en toda la casa, y muy especialmente en la cocina.
+
+679
+01:17:21,913 --> 01:17:25,616
+No soportaban los trastos inútiles, y mucho menos la suciedad.
+
+680
+01:17:26,216 --> 01:17:35,690
+Además, habían traído consigo la mayor parte de su mobiliario, lo cual hacía innecesario algunos muebles imposibles de vender, pero que la familia tampoco quería tirar.
+
+681
+01:17:35,990 --> 01:17:42,097
+Y todas esas cosas habían ido a parar al cuarto de Gregorio, junto con el recogedor de la ceniza y el cubo de la basura.
+
+682
+01:17:42,397 --> 01:17:53,775
+Lo que de momento no había de ser utilizado, la asistenta lo tiraba rápidamente al cuarto de Gregorio, quien, por fortuna, la mayoría de las veces, sólo veía el objeto en cuestión y la mano que lo sujetaba.
+
+683
+01:17:54,075 --> 01:18:14,079
+Quizá tuviese intención la asistenta de volver en busca de aquellas cosas cuando tuviese tiempo, o pensara tirarlas todas de una vez; pero el hecho es que permanecían allí donde habían sido dejadas, a menos que Gregorio se revolviese contra algún trasto y lo desplazara, impulsado a ello porque el objeto en cuestión no le dejaba ya sitio libre para arrastrarse o por pura rabia,
+
+684
+01:18:14,379 --> 01:18:20,869
+aunque después de tales traslados quedaba horriblemente triste y fatigado, sin ganas de moverse durante horas enteras.
+
+685
+01:18:21,469 --> 01:18:42,750
+A veces los huéspedes cenaban en casa, en el comedor, con lo cual la puerta que daba a la habitación de Gregorio permanecía cerrada también algunas noches; pero a Gregorio esto le importaba ya muy poco, pues incluso algunas noches en que la puerta estaba abierta, no había aprovechado la ocasión, sino que se había retirado, sin que la familia lo advirtiese, al rincón más oscuro de su cuarto.
+
+686
+01:18:43,350 --> 01:18:50,641
+Un día la sirvienta dejó algo entornada la puerta que daba al comedor, y así siguió cuando los huéspedes entraron por la noche y encendieron la luz.
+
+687
+01:18:50,941 --> 01:18:58,418
+Se sentaron a la mesa, en los sitios antaño ocupados por el padre, la madre y Gregorio, desdoblaron las servilletas y empuñaron los cubiertos.
+
+688
+01:18:58,718 --> 01:19:04,441
+Acto seguido llagó la madre con una fuente de carne, seguida de la hermana, que llevaba otra fuente llena de patatas.
+
+689
+01:19:05,041 --> 01:19:23,675
+Los huéspedes se inclinaron sobre las fuentes de humeante comida, como si quisiesen probarla antes de servirse, y, en efecto, el que se hallaba sentado en medio y parecía llevar la voz cantante, cortó un pedazo de carne en la fuente misma, sin duda para comprobar que estaba suficientemente tierna y que no era necesario devolverla a la cocina.
+
+690
+01:19:23,975 --> 01:19:31,696
+Mostró su aprobación, y la madre y la hermana, que habían observado expectantes la operación, respiraron aliviadas y sonrieron.
+
+691
+01:19:32,296 --> 01:19:34,235
+La familia comía en la cocina.
+
+692
+01:19:34,535 --> 01:19:41,919
+El padre, antes de dirigirse hacia ésta, entró en el comedor, hizo una reverencia y, con la gorra en la mano, se acercó a la mesa.
+
+693
+01:19:42,219 --> 01:19:44,134
+Os huéspedes musitaron algo.
+
+694
+01:19:44,434 --> 01:19:47,000
+Después, ya solos, comieron casi en silencio.
+
+695
+01:19:47,600 --> 01:20:00,267
+A Gregorio le resultaba extraño oír, entre los diversos ruidos de la comida, el de los dientes al masticar, como si quisiesen demostrarle que para comer se necesitan dientes, y que la más hermosa mandíbula de nada sirve sin ellos.
+
+696
+01:20:00,567 --> 01:20:02,773
+«Qué hambre tengo —pensó Gregorio, preocupado—.
+
+697
+01:20:03,073 --> 01:20:05,360
+Pero no son éstas las cosas que me apetecen...
+
+698
+01:20:05,660 --> 01:20:07,645
+¡Cómo comen estos huéspedes!
+
+699
+01:20:07,945 --> 01:20:10,221
+¡Y yo, mientras, muriéndome de hambre!»
+
+700
+01:20:10,821 --> 01:20:16,080
+Aquella noche —Gregorio no recordaba haber oído el violín en todo aquel tiempo— oyó tocar en la cocina.
+
+701
+01:20:16,380 --> 01:20:18,702
+Ya habían acabado los huéspedes de cenar.
+
+702
+01:20:19,002 --> 01:20:27,559
+El que estaba en medio había sacado un periódico y dado una hoja a cada uno de los otros dos, y los tres leían y fumaban recostados en sus asientos.
+
+703
+01:20:27,859 --> 01:20:37,054
+Al oír el violín, se levantaron y, de puntillas, fueron hasta la puerta del recibidor, junto a la cual permanecieron inmóviles, apretados uno contra otro.
+
+704
+01:20:37,354 --> 01:20:40,674
+Debieron de oírles desde la cocina, pues el padre preguntó:
+
+705
+01:20:41,274 --> 01:20:43,422
+—¿A los señores les molesta la música?
+
+706
+01:20:43,722 --> 01:20:45,916
+De ser así, puede cesar al momento.
+
+707
+01:20:46,516 --> 01:20:49,117
+—Todo lo contrario —aseguró el señor de más autoridad—.
+
+708
+01:20:49,417 --> 01:20:51,495
+¿No querría la señorita tocar aquí?
+
+709
+01:20:51,795 --> 01:20:54,024
+Sería mucho más cómodo y agradable.
+
+710
+01:20:54,624 --> 01:20:59,925
+—¡Claro no faltaba más! —contestó el padre, como si fuese él mismo el violinista.
+
+711
+01:21:00,525 --> 01:21:03,207
+Los huéspedes volvieron al comedor y esperaron.
+
+712
+01:21:03,507 --> 01:21:09,684
+Muy pronto llegó el padre con el atril, luego la madre con las partituras y, por fin, la hermana con el violín.
+
+713
+01:21:09,984 --> 01:21:12,526
+Grete lo dispuso todo para comenzar a tocar.
+
+714
+01:21:12,826 --> 01:21:22,277
+Mientras, los padres, que nunca habían tenido habitaciones alquiladas y extremaban la cortesía para con los huéspedes, no se atrevían a sentarse en sus propios sillones.
+
+715
+01:21:22,577 --> 01:21:36,927
+El padre quedó apoyado en la puerta, con la mano derecha metida entre los botones de la librea cerrada; uno de los huéspedes le ofreció un sillón a la madre, y ésta se sentó en un rincón apartado, pues no movió el asiento de donde aquel señor lo había colocado casualmente.
+
+716
+01:21:37,527 --> 01:21:43,819
+La hermana comenzó a tocar, y el padre y la madre, cada uno desde su sitio, seguían todos los movimientos de sus manos.
+
+717
+01:21:44,119 --> 01:21:49,832
+Gregorio, atraído por la música, se atrevió a avanzar un poco y se encontró con la cabeza en el comedor.
+
+718
+01:21:50,132 --> 01:21:58,920
+Casi no le sorprendía la escasa consideración que tenía para con los demás en los últimos tiempos; sin embargo, esa consideración había sido antes su mayor orgullo.
+
+719
+01:21:59,220 --> 01:22:15,474
+Por otra parte, ahora más que nunca tenía motivo para ocultarse, pues, debido al estado de su habitación, cualquier movimiento que hacía levantaba nubes de polvo a su alrededor, y él mismo estaba cubierto de polvo y llevaba pegados, en el dorso y en los costados, hilachos, pelos y restos de comida.
+
+720
+01:22:15,774 --> 01:22:22,090
+Su indiferencia hacia todos era mucho mayor que cuando podía, echado sobre la espalda, restregarse contra la alfombra.
+
+721
+01:22:22,390 --> 01:22:28,950
+A pesar del estado en que se hallaba, no se avergonzaba lo más mínimo de arrastrarse por el inmaculado suelo del comedor.
+
+722
+01:22:29,550 --> 01:22:32,464
+Aunque lo cierto era que nadie se fijaba en él.
+
+723
+01:22:32,764 --> 01:22:56,727
+La familia estaba completamente absorta por el violín, y los huéspedes, que al principio se habían colocado, con las manos en los bolsillos del pantalón, cerca del atril para poder ir leyendo las notas y molestaban seguramente a la hermana, no tardaron en retirarse hacia la ventana, en donde permanecían cuchicheando con la cabeza inclinada, observados por el padre, a quien esta actitud contrariaba visiblemente,
+
+724
+01:22:57,027 --> 01:23:05,421
+pues parecía indicar a las claras que sus esperanzas de escuchar buena música habían sido defraudadas y empezaban a cansarse, y que sólo por cortesía seguían allí.
+
+725
+01:23:05,721 --> 01:23:11,909
+Especialmente el modo en que echaban por la boca o la nariz el humo de sus cigarros, delataban gran nerviosidad.
+
+726
+01:23:12,509 --> 01:23:14,785
+Sin embargo, ¡que bien tocaba Grete!
+
+727
+01:23:15,085 --> 01:23:18,881
+Con el rostro ladeado seguía el pentagrama atenta y tristemente.
+
+728
+01:23:19,181 --> 01:23:26,391
+Gregorio se arrastró otro poco hacia adelante y mantuvo la cabeza pegada al suelo, ansioso de encontrar con su mirada la de su hermana.
+
+729
+01:23:26,991 --> 01:23:30,021
+¿Sería una fiera, que la música le emocionaba de aquel modo?
+
+730
+01:23:30,621 --> 01:23:37,076
+Era como si ante él se abriese un camino que había de conducirle hasta un alimento desconocido, ardientemente anhelado.
+
+731
+01:23:37,376 --> 01:23:46,525
+Estaba decidido a llegar hasta su hermana, a tirarle de la falda y hacerle comprender que había de ir a su cuarto con el violín, porque nadie apreciaba su música como él.
+
+732
+01:23:46,825 --> 01:23:49,495
+No la dejaría marcharse mientras él viviese.
+
+733
+01:23:49,795 --> 01:23:52,999
+Por primera vez iba a servirle de algo su espantosa forma.
+
+734
+01:23:53,599 --> 01:23:59,335
+Quería poder estar a un tiempo en todas las puertas, dispuesto a saltar sobre los que pretendiesen atacarle.
+
+735
+01:23:59,635 --> 01:24:21,206
+Pero era preciso que su hermana permaneciese junto a él, no a la fuerza, sino voluntariamente; era preciso que se sentase junto a él en el sofá, que se inclinase hacia él, y entonces le contaría al oído que había tenido el firme propósito de enviarla al conservatorio y que, de no haber sobrevenido la desgracia, durante las pasadas Navidades —pues las Navidades ya habían pasado, ¿no?—
+
+736
+01:24:21,506 --> 01:24:25,163
+se lo hubiera dicho a los padres, sin aceptar ninguna objeción.
+
+737
+01:24:25,463 --> 01:24:35,401
+Y al oír esta confidencia, la hermana, conmovida, rompería a llorar, y Gregorio se alzaría hasta sus hombros y la besaría en el cuello, que, desde que iba a la tienda, llevaba desnudo.
+
+738
+01:24:36,001 --> 01:24:39,949
+—Señor Samsa —dijo de pronto al padre el señor que parecía la voz cantante.
+
+739
+01:24:40,249 --> 01:24:44,695
+Y sin más palabras señaló con el índice a Gregorio, que iba avanzando lentamente.
+
+740
+01:24:44,995 --> 01:24:51,288
+El violín enmudeció al instante, y el señor sonrió a sus amigos, meneando la cabeza, y volvió a mirar a Gregorio.
+
+741
+01:24:51,788 --> 01:24:51,789
+Parte 7
+
+742
+01:24:51,988 --> 01:25:03,772
+Al padre le pareció más urgente echar de allí a Gregorio, tranquilizar a los huéspedes, los cuales no se mostraron ni muchos menos intranquilos, y parecían divertirse más con la aparición de Gregorio que con el violín.
+
+743
+01:25:04,072 --> 01:25:12,118
+Se precipitó hacia ellos y, extendiendo los brazos, intentó empujarlos hacia su habitación a la vez que les ocultaba con su cuerpo la vista de Gregorio.
+
+744
+01:25:12,418 --> 01:25:22,983
+Ellos, entonces, no disimularon su contrariedad, aunque no era posible saber si se debía a la actitud del padre o al hecho de descubrir que habían convivido sin saberlo con un ser de aquella índole.
+
+745
+01:25:23,583 --> 01:25:31,431
+Pidieron explicaciones al padre, alzaron los brazos al cielo, se mesaron las barbas nerviosamente y no retrocedieron sino muy despacio hacia su habitación.
+
+746
+01:25:32,031 --> 01:25:37,418
+Mientras, la hermana había logrado sobreponerse a la impresión causada por tan brusca interrupción.
+
+747
+01:25:37,718 --> 01:25:46,797
+Permaneció un instante con los brazos caídos, sujetando con indolencia el arco y el violín, y la mirada fija en la partitura, como si todavía estuviera tocando.
+
+748
+01:25:47,097 --> 01:26:00,147
+Y de pronto estalló: soltó el instrumento en el regazo de su madre, que seguía sentada en su sillón, respirando con gran dificultad, y corrió al cuarto contiguo, al que los huéspedes, empujados por el padre, se iban acercando ya más rápidamente.
+
+749
+01:26:00,447 --> 01:26:09,944
+Con gran destreza manipuló mantas y almohadas, y antes de que los huéspedes entrasen en su habitación, ya había terminado de arreglarles las camas y se había escabullido.
+
+750
+01:26:10,544 --> 01:26:17,429
+El padre estaba tan fuera de sí que olvidaba hasta el más elemental respeto debido a los huéspedes, y los seguía empujando frenéticamente.
+
+751
+01:26:17,729 --> 01:26:24,277
+Ya en el umbral, el que parecía llevar la voz cantante dio una patada en el suelo, y le detuvo diciendo enérgicamente:
+
+752
+01:26:24,877 --> 01:26:38,460
+—Participo a ustedes —alzó la mano al decir esto y buscó con la mirada también a la madre y a la hermana— que, en vista de las repugnantes circunstancias que en esta casa concurren —y al llegar aquí escupió con fuerza en el suelo—, en este mismo momento me despido.
+
+753
+01:26:38,760 --> 01:26:48,698
+Por supuesto no voy a pagar lo más mínimo por los días que aquí he vivido; al contrario, me pensaré si he de pedirles una indemnización, la cual, desde luego, sería muy fácil de justificar.
+
+754
+01:26:49,298 --> 01:26:52,352
+Calló y miró a su alrededor, como esperando algo.
+
+755
+01:26:52,652 --> 01:26:55,879
+Y, efectivamente, sus dos amigos se solidarizaron en el acto diciendo:
+
+756
+01:26:56,479 --> 01:26:58,592
+—También nosotros nos despedimos.
+
+757
+01:26:59,192 --> 01:27:03,569
+Tras lo cual, el primero en hablar agarró el picaporte y cerró la puerta de un golpe.
+
+758
+01:27:04,169 --> 01:27:09,742
+El padre, con paso vacilante, tanteando con las manos, fue hasta su sillón y se dejó caer en él.
+
+759
+01:27:10,042 --> 01:27:18,332
+Parecía disponerse a echar su sueñecillo de todas las noches, pero la profunda inclinación de su cabeza, caída como sin vida, demostraba que no dormía.
+
+760
+01:27:18,932 --> 01:27:26,281
+Durante todo este tiempo, Gregorio había permanecido callado, inmóvil en el mismo sitio en que lo habían sorprendido los huéspedes.
+
+761
+01:27:26,581 --> 01:27:34,151
+La decepción por el fracaso de su plan, y tal vez también la debilidad producida por el hambre, le hacían imposible el menor movimiento.
+
+762
+01:27:34,451 --> 01:27:40,174
+No sin razón, temía que se desencadenara de un momento a otro una reacción general contra él, y esperaba.
+
+763
+01:27:40,474 --> 01:27:46,755
+No siquiera se sobresaltó con el ruido del violín, que cayó del regazo de la madre a causa del temblor de sus manos.
+
+764
+01:27:47,355 --> 01:27:53,822
+—Queridos padres —dijo la hermana, dando, a modo de introducción, un fuerte puñetazo sobre la mesa—, esto no puede seguir así.
+
+765
+01:27:54,122 --> 01:27:56,502
+Si vosotros no lo queréis ver, yo sí.
+
+766
+01:27:56,802 --> 01:28:03,129
+Ante este monstruo, no quiero ni siquiera pronunciar el nombre de mi hermano; y, por tanto, sólo diré que hemos de librarnos de él.
+
+767
+01:28:03,429 --> 01:28:09,989
+Hemos hecho todo lo humanamente posible para cuidarlo y soportarlo, y no creo que nadie pueda hacernos el menor reproche.
+
+768
+01:28:10,589 --> 01:28:12,737
+—Tienes toda la razón —dijo el padre.
+
+769
+01:28:13,337 --> 01:28:21,081
+La madre, que aún no podía respirar bien, comenzó a toser ahogadamente, con la mano en el pecho y los ojos extraviados como una loca.
+
+770
+01:28:21,681 --> 01:28:24,839
+La hermana corrió hacia ella y le sostuvo la cabeza.
+
+771
+01:28:25,439 --> 01:28:29,595
+Al padre, las palabras de la hermana parecían haberle movido a reflexión.
+
+772
+01:28:29,895 --> 01:28:39,125
+Se había incorporado en el sillón, jugaba con su gorra de ordenanza por entre los platos de la cena de los huéspedes y de vez en cuando dirigía una mirada a Gregorio, impertérrito.
+
+773
+01:28:39,725 --> 01:28:44,717
+—Hay que deshacerse de él —repitió, por último, la hermana al padre, pues la madre, con su tos, no podía oír nada—.
+
+774
+01:28:45,017 --> 01:28:47,200
+Esto acabará matándonos a los dos.
+
+775
+01:28:47,500 --> 01:28:53,003
+Cuando hay que trabajar como nosotros trabajamos, no se puede soportar, encima, una tortura como ésta.
+
+776
+01:28:53,303 --> 01:28:54,952
+Yo tampoco puedo más.
+
+777
+01:28:55,552 --> 01:29:02,053
+Y se puso a llorar de tal forma que sus lágrimas cayeron sobre el rostro de la madre, se las limpió mecánicamente con la mano.
+
+778
+01:29:02,653 --> 01:29:06,136
+—Hija mía —dijo el padre con compasión y sorprendente lucidez—.
+
+779
+01:29:06,436 --> 01:29:07,702
+¿Qué podemos hacer?
+
+780
+01:29:08,302 --> 01:29:17,474
+La hermana se encogió de hombros, expresando así la perplejidad que se había apoderado de ella mientras lloraba, en contraste con su anterior determinación.
+
+781
+01:29:18,074 --> 01:29:21,998
+—Si al menos nos comprendiese —dijo el padre en tono medio interrogativo.
+
+782
+01:29:22,598 --> 01:29:29,494
+Pero la hermana, sin cesar de llorar, agitó enérgicamente la mano, indicando con ello que no había ni que pensar en tal posibilidad.
+
+783
+01:29:30,094 --> 01:29:39,963
+—Si al menos nos comprendiese —insistió el padre, cerrando los ojos, como para dar a entender que él también estaba convencido de que era imposible—, tal vez pudiéramos llegar a un acuerdo con él.
+
+784
+01:29:40,263 --> 01:29:42,027
+Pero en estas condiciones...
+
+785
+01:29:42,627 --> 01:29:44,555
+—Tiene que irse —dijo la hermana—.
+
+786
+01:29:44,855 --> 01:29:46,712
+No hay más remedio, padre.
+
+787
+01:29:47,012 --> 01:29:50,124
+Basta que procures desechar la idea de que se trata de Gregorio.
+
+788
+01:29:50,424 --> 01:29:54,986
+El haberlo creído durante tanto tiempo es, en realidad, la causa de nuestra desgracia.
+
+789
+01:29:55,286 --> 01:29:56,807
+¿Cómo puede ser Gregorio?
+
+790
+01:29:57,107 --> 01:30:02,599
+Si lo fuera, hace ya tiempo que hubiera comprendido que unos seres humanos no pueden vivir con semejante bicho.
+
+791
+01:30:02,899 --> 01:30:05,453
+Y se habría ido por su propia iniciativa.
+
+792
+01:30:05,753 --> 01:30:11,964
+Habríamos perdido al hermano, pero podríamos seguir viviendo,, y su recuerdo perduraría para siempre entre nosotros.
+
+793
+01:30:12,264 --> 01:30:19,254
+Mientras que así, este animal nos acosa, echa a los huéspedes y es evidente que quiere apoderarse de toda la casa y dejarnos en la calle.
+
+794
+01:30:19,554 --> 01:30:22,874
+¡Mira, padre — gritó de pronto—, ya empieza otra vez!
+
+795
+01:30:23,474 --> 01:30:41,493
+Y con un terror que a Gregorio le pareció incomprensible, la hermana se apartó el sillón, como si prefiriese abandonar a la madre que permanecer cerca de Gregorio, y corrió a refugiarse detrás del padre; éste, excitado a su vez por la actitud de su hija, se puso en pie, extendiendo los brazos ante Grete con gesto protector.
+
+796
+01:30:42,093 --> 01:30:45,564
+Gregorio no quería asustar a nadie, y mucho menos a su hermana.
+
+797
+01:30:45,864 --> 01:30:59,785
+Lo único que había hecho era empezar a dar la vuelta para volver a su habitación, y esto era lo que había impresionado a los demás, pues, a causa de su deplorable estado, para realizar aquel difícil movimiento tenía que ayudarse con la cabeza, apoyándola en el suelo.
+
+798
+01:31:00,085 --> 01:31:02,128
+Se detuvo y miró a su alrededor.
+
+799
+01:31:02,428 --> 01:31:07,931
+Al parecer, su familia había captado su buena intención; sólo había sido un susto momentáneo.
+
+800
+01:31:08,531 --> 01:31:11,399
+Ahora todos le miraban tristes y pensativos.
+
+801
+01:31:11,699 --> 01:31:17,922
+La madre estaba en su sillón, con las piernas muy juntas extendidas ante sí y los ojos entrecerrados de cansancio.
+
+802
+01:31:18,222 --> 01:31:22,599
+La hermana estaba sentada junto al padre y rodeaba con su brazo el cuello de éste.
+
+803
+01:31:23,199 --> 01:31:27,808
+«Tal vez ya pueda moverme», pensó Gregorio, iniciando de nuevo sus penosos esfuerzos.
+
+804
+01:31:28,108 --> 01:31:32,659
+No podía contener sus resoplidos, y de vez en cuando tenía que parase a descansar.
+
+805
+01:31:32,959 --> 01:31:36,419
+Pero nadie le metía prisa; le dejaban actuar tranquilamente.
+
+806
+01:31:36,719 --> 01:31:40,236
+Cuando hubo dado la vuelta, inició el regreso en línea recta.
+
+807
+01:31:40,536 --> 01:31:49,882
+Le asombró la gran distancia que le separaba de su habitación; no lograba comprender cómo, dada su debilidad, había podido, momentos antes, recorrer ese mismo trecho sin notarlo.
+
+808
+01:31:50,182 --> 01:31:57,799
+Con la única preocupación de arrastrarse lo más rápidamente posible, apenas se percató de que nadie le azuzaba con palabras o gritos.
+
+809
+01:31:58,399 --> 01:32:05,330
+Al llegar al umbral, volvió a cabeza, aunque sólo a medias, pues sentía cierta rigidez en el cuello, y vio que nada había cambiado.
+
+810
+01:32:05,630 --> 01:32:07,836
+Únicamente su hermana se había puesto en pie.
+
+811
+01:32:08,436 --> 01:32:12,104
+Su última mirada había sido para su madre, que se había quedado dormida.
+
+812
+01:32:12,704 --> 01:32:17,465
+Apenas dentro de su habitación, oyó cerrarse rápidamente la puerta y echar la llave.
+
+813
+01:32:17,765 --> 01:32:21,665
+El brusco ruido le asustó de tal modo que se le doblaron las patas.
+
+814
+01:32:21,965 --> 01:32:24,845
+La hermana era quien tan prontamente había actuado.
+
+815
+01:32:25,145 --> 01:32:28,790
+Había permanecido en pie esperando el momento de correr a encerrarlo.
+
+816
+01:32:29,090 --> 01:32:31,552
+Gregorio no la había oído acercarse.
+
+817
+01:32:32,152 --> 01:32:36,338
+—¡Por fin! —exclamó ella haciendo girar la llave en la cerradura.
+
+818
+01:32:36,938 --> 01:32:41,450
+«¿Y ahora?», se preguntó Gregorio mirando a su alrededor en la oscuridad.
+
+819
+01:32:42,050 --> 01:32:44,871
+Pronto comprendió que no podía moverse absoluto.
+
+820
+01:32:45,171 --> 01:32:54,134
+Esto no le asombró: al contrario, no le parecía natural haber podido avanzar, como había hecho hasta entonces, con aquellas patitas tan endebles.
+
+821
+01:32:54,434 --> 01:32:57,058
+Por lo demás, se sentía relativamente a gusto.
+
+822
+01:32:57,358 --> 01:33:03,535
+Si bien le dolía todo el cuerpo, le parecía que el dolor se iba atenuando poco a poco, y pensaba que, por último, cesaría.
+
+823
+01:33:03,835 --> 01:33:08,618
+Apenas si notaba ya la manzana podrida que tenía en la espalda y la infección blanqueada por el polvo.
+
+824
+01:33:08,918 --> 01:33:11,414
+Pensaba con emoción y cariño en los suyos.
+
+825
+01:33:11,714 --> 01:33:16,114
+Estaba, si cabe, aun más convencido que su hermana de que tenía que desaparecer.
+
+826
+01:33:16,714 --> 01:33:23,506
+Permaneció en un estado de apacible meditación e insensibilidad hasta que el reloj de la iglesia dio las tres de la madrugada.
+
+827
+01:33:23,806 --> 01:33:27,672
+Todavía pudo vislumbrar el alba que despuntaba tras los cristales.
+
+828
+01:33:27,972 --> 01:33:33,882
+Luego, a pesar suyo, dejó caer la cabeza y de su hocico surgió débilmente su último suspiro.
+
+829
+01:33:34,482 --> 01:33:49,807
+A la mañana siguiente, cuando entró la asistenta —daba tales portazos que en cuanto llega era imposible seguir durmiendo, a pesar de lo mucho que se le había rogado que no hiciera tanto ruido— para hacer su breve visita de costumbre a Gregorio, no halló en él, al principio, nada de particular.
+
+830
+01:33:50,107 --> 01:33:57,560
+Supuso que permanecía así, inmóvil, con toda intención, para hacerse el indiferente, pues le consideraba plenamente dotado de raciocinio.
+
+831
+01:33:57,860 --> 01:34:02,504
+Casualmente llevaba en la mano el deshollinador, y le hizo cosquillas desde la puerta.
+
+832
+01:34:03,104 --> 01:34:16,003
+Al ver que seguía sin moverse, se irritó y empezó a hostigarle, y sólo después de que le hubo empujado sin encontrar ninguna resistencia se dio cuenta de lo sucedido, abrió desmesuradamente los ojos y dejó escapar un silbido de sorpresa.
+
+833
+01:34:16,303 --> 01:34:21,504
+Acto seguido, abrió bruscamente la puerta del dormitorio de los padres y gritó en la oscuridad:
+
+834
+01:34:22,104 --> 01:34:23,741
+—¡Ha estirado la pata!
+
+835
+01:34:24,341 --> 01:34:27,383
+El señor y la señora Samsa se incorporaron en la cama.
+
+836
+01:34:27,683 --> 01:34:33,105
+Les costó bastante sobreponerse al susto, y tardaron en comprender lo que les anunciaba la asistenta.
+
+837
+01:34:33,405 --> 01:34:39,825
+Pero en cuanto se hubieron hecho cargo de la situación, bajaron de la cama, cada uno por su lado y con la mayor rapidez posible.
+
+838
+01:34:40,125 --> 01:34:46,755
+El señor Samsa se echó la colcha por los hombros; la señora Samsa sólo llevaba el camisón, y así entraron en la habitación de Gregorio.
+
+839
+01:34:47,355 --> 01:34:53,345
+Mientras, se había abierto también la puerta del comedor, donde dormía la hermana desde la llegada de los huéspedes.
+
+840
+01:34:53,645 --> 01:35:00,983
+Grete estaba completamente vestida, como si no hubiese dormida en toda la noche, cosa que parecía confirmar la palidez de su rostro.
+
+841
+01:35:01,583 --> 01:35:11,946
+—¿Muerto? —preguntó la señora Samsa, mirando interrogativamente a la asistenta, no obstante poder comprobarlo por sí misma, e incluso verlo sin necesidad de comprobación alguna.
+
+842
+01:35:12,546 --> 01:35:20,383
+—Así es —contestó la asistenta, empujando un buen trecho con el escobón el cadáver de Gregorio, como para comprobar la veracidad de sus palabras.
+
+843
+01:35:20,983 --> 01:35:24,605
+La señora Samsa hizo un movimiento como para detenerla, pero no la detuvo.
+
+844
+01:35:25,205 --> 01:35:27,759
+—Bueno —dijo el señor Samsa—, demos gracias a Dios.
+
+845
+01:35:28,359 --> 01:35:31,204
+Se santiguó, y las tres mujeres le imitaron.
+
+846
+01:35:31,804 --> 01:35:34,381
+Grete no apartaba la vista del cadáver:
+
+847
+01:35:34,981 --> 01:35:36,491
+—Qué delgado está —dijo—.
+
+848
+01:35:36,791 --> 01:35:39,020
+Hacía tiempo que no probaba bocado.
+
+849
+01:35:39,320 --> 01:35:41,456
+Siempre dejaba la comida intacta.
+
+850
+01:35:42,056 --> 01:35:46,328
+El cuerpo de Gregorio aparecía, efectivamente, completamente plano y seco.
+
+851
+01:35:46,628 --> 01:35:50,878
+De esto sólo se daban cuenta ahora, porque ya no lo sostenían sus patitas.
+
+852
+01:35:51,178 --> 01:35:53,186
+Nadie apartaba la vista de él.
+
+853
+01:35:53,786 --> 01:35:58,256
+—Grete, ven un momento con nosotros —dijo la Señora Samsa, sonriendo melancólicamente.
+
+854
+01:35:58,856 --> 01:36:03,546
+Y Grete, sin dejar de mirar hacia el cadáver, siguió a sus padres al dormitorio.
+
+855
+01:36:04,146 --> 01:36:07,571
+La asistenta cerró la puerta y abrió la ventana de par en par.
+
+856
+01:36:07,871 --> 01:36:11,285
+Era todavía muy temprano, pero el aire no era del todo frío.
+
+857
+01:36:11,585 --> 01:36:13,442
+Estaban a finales de marzo.
+
+858
+01:36:14,042 --> 01:36:18,094
+Los tres huéspedes salieron de su habitación y buscaron con la vista su desayuno.
+
+859
+01:36:18,394 --> 01:36:19,927
+Los habían olvidado.
+
+860
+01:36:20,527 --> 01:36:26,072
+—¿Y el desayuno? —le preguntó a la asistenta, de mal humor, el que parecía llevar la voz cantante.
+
+861
+01:36:26,672 --> 01:36:35,019
+Pero la asistenta, poniéndose el índice ante los labios, les invitó silenciosamente, con grandes aspavientos, a entrar en la habitación de Gregorio.
+
+862
+01:36:35,619 --> 01:36:45,999
+Entraron, pues, y allí estuvieron, en el cuarto inundado de claridad, en torno al cadáver de Gregorio, con expresión desdeñosa y las manos hundidas en los bolsillos de sus raídos chaqués.
+
+863
+01:36:46,599 --> 01:36:53,971
+Entonces se abrió la puerta del dormitorio y apareció el señor Samsa, vestido con su librea, llevando del brazo a su mujer y del otro a su hija.
+
+864
+01:36:54,271 --> 01:37:00,320
+Los tres tenían aspecto de haber llorado un poco, y Grete ocultaba de vez en cuando el rostro contra el brazo del padre.
+
+865
+01:37:00,920 --> 01:37:06,539
+—Salgan inmediatamente de mi casa —dijo el señor Samsa, señalando la puerta, pero sin soltar a las mujeres.
+
+866
+01:37:07,139 --> 01:37:14,228
+—¿Qué pretende usted decir con esto? —le preguntó el que llevaba la voz cantante, algo desconcertado y sonriendo con timidez.
+
+867
+01:37:14,828 --> 01:37:22,642
+Los otros dos tenían las manos cruzadas a la espalda, y se las frotaban como si esperasen gozosos una disputa cuyo resultado les sería favorable.
+
+868
+01:37:23,242 --> 01:37:30,219
+—Pretendo decir exactamente lo que he dicho —contestó el señor Samsa, avanzando con las dos mujeres en una sola línea hacia el huésped.
+
+869
+01:37:30,819 --> 01:37:37,762
+Éste permaneció un momento callado y tranquilo, con la mirada fija en el suelo, como si estuviera ordenando sus pensamientos.
+
+870
+01:37:38,362 --> 01:37:46,570
+—En este caso, nos vamos —dijo, por fin, mirando al señor Samsa como si una fuerza repentina le impulsase a pedirle autorización incluso para esto.
+
+871
+01:37:47,170 --> 01:37:53,289
+El señor Samsa se limitó a abrir mucho los ojos y mover varias veces, breve y afirmativamente, la cabeza.
+
+872
+01:37:53,889 --> 01:37:57,337
+Acto seguido, el huésped se encaminó con grandes pasos al recibidor.
+
+873
+01:37:57,637 --> 01:38:08,144
+Sus dos compañeros habían dejado de frotarse las manos, y salieron pisándole los talones, como si temiesen que el señor Samsa llegase antes al recibidor y se interpusiese entre ellos y su guía.
+
+874
+01:38:08,744 --> 01:38:17,858
+Una vez en el recibidor, los tres cogieron sus sombreros del perchero, sacaron sus bastones del paragüero, se inclinaron en silencio y abandonaron la casa.
+
+875
+01:38:18,458 --> 01:38:36,732
+Con desconfianza injustificada, el señor Samsa y las dos mujeres salieron al rellano y, asomados sobre la barandilla, miraron cómo aquellos tres señores, lentamente pero sin pausas, descendían la larga escalera, desapareciendo al llegar a la vuelta que daba ésta en cada piso, y reapareciendo unos segundos después.
+
+876
+01:38:37,332 --> 01:38:53,772
+A medida que iban bajando, disminuía el interés que hacia ellos sentía la familia Samsa, y al cruzarse con ellos el repartidor de la carnicería, que sostenía su cesto sobre la cabeza, el señor Samsa y las mujeres abandonaron la barandilla y, aliviados, entraron de nuevo en la casa.
+
+877
+01:38:54,372 --> 01:39:01,883
+Decidieron dedicar aquel día al descanso y a pasear: no sólo tenían bien merecida una tregua en su trabajo, sino que les era indispensable.
+
+878
+01:39:02,183 --> 01:39:10,740
+Se sentaron, pues, a la mesa y escribieron sendas cartas disculpándose: el señor Samsa, a su superior; la señora Samsa, al dueño de la tienda, y Grete, a su jefe.
+
+879
+01:39:11,340 --> 01:39:17,098
+Mientras escribían, entró la asistenta a decir que se iba, pues ya había terminado su trabajo de la mañana.
+
+880
+01:39:17,398 --> 01:39:23,285
+Los tres siguieron escribiendo sin prestarle atención y se limitaron a hacer un signo afirmativo con la cabeza.
+
+881
+01:39:23,585 --> 01:39:26,905
+Pero al ver que no se marchaba alzaron los ojos con irritación.
+
+882
+01:39:27,505 --> 01:39:30,310
+—¿Qué pasa? —preguntó el señor Samsa.
+
+883
+01:39:30,910 --> 01:39:41,441
+La asistenta permanecía sonriente en el umbral, como si tuviese que comunicar una feliz noticia, pero indicando con su actitud que sólo lo haría después de haber sido convenientemente interrogada.
+
+884
+01:39:41,741 --> 01:39:49,809
+La tiesa pluma de su sombrero, que molestaba al señor Samsa desde que aquella mujer había entrado a su servicio, se bamboleaba en todas direcciones.
+
+885
+01:39:50,409 --> 01:39:56,361
+—Bueno, ¿qué desea? —preguntó la señora Samsa, que era la persona a quien más respetaba la asistenta.
+
+886
+01:39:56,961 --> 01:40:03,103
+—Pues —contestó ésta, y la risa no la dejaba seguir—, pues que no tienen que preocuparse de cómo quitar de en medio eso de ahí al lado.
+
+887
+01:40:03,403 --> 01:40:05,109
+Ya será todo arreglado.
+
+888
+01:40:05,709 --> 01:40:18,979
+La señora Samsa y Grete se inclinaron otra vez sobre sus cartas, como para seguir escribiendo, y el señor Samsa, notando que la asistenta se disponía a contarlo todo minuciosamente, la detuvo, extendiendo con energía la mano hacia ella.
+
+889
+01:40:19,579 --> 01:40:24,595
+La asistenta, al ver que no le dejaban contar lo que traía preparado, se fue bruscamente.
+
+890
+01:40:25,195 --> 01:40:28,650
+—¡Buenos días! —dijo visiblemente ofendida.
+
+891
+01:40:29,250 --> 01:40:33,859
+Dio medio vuelta con gran irritación y abandonó la casa dando un portazo terrible.
+
+892
+01:40:34,459 --> 01:40:37,281
+—Esta misma tarde la despido —dijo el señor Samsa.
+
+893
+01:40:37,881 --> 01:40:46,100
+Pero no recibió respuesta, ni de su mujer ni de su hija, pues la asistenta parecía haber vuelto a turbar aquella tranquilidad que acababan apenas de recobrar.
+
+894
+01:40:46,700 --> 01:40:52,854
+La madre y la hija se levantaron y se dirigieron hacia la ventana, ante la cual permanecieron abrazadas.
+
+895
+01:40:53,154 --> 01:40:58,808
+El señor Samsa hizo girar su sillón en aquella dirección, y estuvo observándolas un momento tranquilamente.
+
+896
+01:40:59,108 --> 01:41:00,257
+Luego dijo:
+
+897
+01:41:00,857 --> 01:41:02,158
+—Vamos, vamos.
+
+898
+01:41:02,458 --> 01:41:04,919
+Olvidad de una vez las cosas pasadas.
+
+899
+01:41:05,219 --> 01:41:07,634
+Tened también un poco de consideración conmigo.
+
+900
+01:41:08,234 --> 01:41:14,306
+Las dos mujeres le obedecieron al instante, corrieron hacia él, le abrazaron y terminaron de escribir.
+
+901
+01:41:14,906 --> 01:41:22,731
+Luego, salieron los tres juntos, cosa que no habían hecho desde hacía meses, y tomaron el tranvía para ir a respirar el aire puro de las afueras.
+
+902
+01:41:23,031 --> 01:41:28,058
+El tranvía, en el cual eran los únicos viajeros, estaba inundado por la cálida luz del sol.
+
+903
+01:41:28,358 --> 01:41:44,983
+Cómodamente recostados en sus asientos, fueron cambiando impresiones acerca del provenir, y concluyeron que, bien mirado, no era nada negro, pues sus respectivos empleos —sobre los cuales todavía no habían hablado claramente— eran muy buenos y, sobre todo, prometían mejorar en un futuro próximo.
+
+904
+01:41:45,583 --> 01:41:48,788
+Lo mejor que de momento podían hacer era cambiarse de casa.
+
+905
+01:41:49,088 --> 01:41:56,100
+Les convenía una casa más pequeña y más barata y, sobre todo, mejor situada y más cómoda que la actual, que había sido elegida por Gregorio.
+
+906
+01:41:56,700 --> 01:42:09,959
+Mientras charlaban, el señor y la señora Samsa se dieron cuenta casi a la vez de que su hija, pese a que con tantas preocupaciones había perdido el color en los últimos tiempos, se había desarrollado y convertido en una linda joven llena de vida.
+
+907
+01:42:10,259 --> 01:42:16,935
+Sin palabras, entendiéndose con la mirada, se dijeron uno a otro que ya iba siendo hora de encontrarle un buen marido.
+
+908
+01:42:17,535 --> 01:42:28,018
+Y cuando, al llegar al final del trayecto, la hija se levantó la primera e irguió sus formas juveniles, pareció corroborar los nuevos proyectos y las sanas intenciones de los padres.

@@ -1,0 +1,38 @@
+{
+  "m4b": {
+    "file": "exports/export-m4b.m4b",
+    "filename": "La metamorfosis - Franz Kafka.m4b",
+    "content_type": "audio/mp4",
+    "bytes": 50358219
+  },
+  "mp3": {
+    "file": "exports/export-mp3.zip",
+    "filename": "La metamorfosis - Franz Kafka.MP3.zip",
+    "content_type": "application/zip",
+    "bytes": 74174106
+  },
+  "opus": {
+    "file": "exports/export-opus.opus",
+    "filename": "La metamorfosis - Franz Kafka.opus",
+    "content_type": "audio/ogg",
+    "bytes": 36954934
+  },
+  "srt": {
+    "file": "exports/export-srt.srt",
+    "filename": "La metamorfosis - Franz Kafka.srt",
+    "content_type": "application/x-subrip; charset=utf-8",
+    "bytes": 141775
+  },
+  "vtt": {
+    "file": "exports/export-vtt.vtt",
+    "filename": "La metamorfosis - Franz Kafka.vtt",
+    "content_type": "text/vtt; charset=utf-8",
+    "bytes": 138356
+  },
+  "json": {
+    "file": "exports/export.json",
+    "filename": "La metamorfosis - Franz Kafka.sync.json",
+    "content_type": "application/json; charset=utf-8",
+    "bytes": 554665
+  }
+}
