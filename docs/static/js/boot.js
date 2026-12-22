@@ -33,6 +33,13 @@ function showView(view, opts = {}) {
     const v = el.dataset.view;
     el.classList.toggle('active', v === view || (view === 'book' && v === 'library'));
   });
+  $$('.mobile-nav-item[data-view]').forEach((el) => {
+    const v = el.dataset.view;
+    el.classList.toggle('active', v === view);
+  });
+  $$('.mobile-nav-item[data-mobile-book]').forEach((el) => {
+    el.classList.toggle('active', view === 'book');
+  });
   updateTopbarTitle();
 
   if (view === 'library') {
@@ -165,9 +172,16 @@ function onGlobalClick(e) {
   }
 
   // Navegación principal
-  const navBtn = t.closest('.nav-item[data-view]');
+  const navBtn = t.closest('.nav-item[data-view], .mobile-nav-item[data-view]');
   if (navBtn) {
     showView(navBtn.dataset.view);
+    return;
+  }
+  const mobileBook = t.closest('[data-mobile-book]');
+  if (mobileBook) {
+    e.preventDefault();
+    const b = (S.content && S.content.id && S.content) || (S.books && S.books[0]) || null;
+    if (b && b.id) openBook(b.id); else showView('library');
     return;
   }
   const viewLink = t.closest('[data-view-link]');
