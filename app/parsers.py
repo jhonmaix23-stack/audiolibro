@@ -197,6 +197,14 @@ def _looks_like_chapter_heading(text: str) -> bool:
 
 
 def parse_pdf(path: Path, filename: str) -> dict:
+    """Intenta primero pdftotext (capítulos numerados limpios) y cae a PyMuPDF si no aplica."""
+    pdftotext_result = _parse_pdf_pdftotext(path, filename)
+    if pdftotext_result is not None:
+        return pdftotext_result
+    return _parse_pdf_pymupdf(path, filename)
+
+
+def _parse_pdf_pymupdf(path: Path, filename: str) -> dict:
     try:
         import pymupdf
     except Exception as exc:  # pragma: no cover
@@ -452,6 +460,362 @@ def parse_pdf(path: Path, filename: str) -> dict:
         "cover": cover,
         "source_type": "pdf",
         "chapters": chapters,
+    }
+
+
+# ─────────────────────────── PDF con pdftotext (fallback para capítulos numerados limpios) ───────────────────────────
+
+_PDF_ALL_CAPS = re.compile(r"^[A-ZÁÉÍÓÚÜÑ0-9\s,.'’\-–—:;¡!?]{2,82}$")
+_PDF_PART = re.compile(r"^(LIBRO|PARTE)\s+\S.+$", re.I)
+_PDF_SPECIAL = re.compile(r"^(PROLOGO|PRÓLOGO|EPILOGO|EPÍLOGO|PREFACIO|INTRODUCCIÓN|INTRODUCCION|NOTA|APÉNDICE|APENDICE)\b")
+_PDF_PAGE_NUM = re.compile(r"^\d{1,4}$")
+_PDF_CHAPTER_NUM = re.compile(r"^\d{1,3}$")
+
+_PDF_ACCENTS = [
+    ("prologo", "prólogo"), ("reunion", "reunión"), ("compañia", "compañía"),
+    ("conspiracion", "conspiración"), ("tumulos", "túmulos"), ("a traves", "a través"),
+    ("cienagas", "ciénagas"), ("está cerrada", "está cerrada"), ("aromaticas", "aromáticas"),
+    ("smeagol", "sméagol"),
+]
+_PDF_PARTICLES = {"de", "del", "la", "las", "el", "los", "y", "e", "o", "u", "a", "en", "con", "por", "para", "al", "un", "una", "unos", "unas"}
+
+
+def _pdf_cap_word(w: str) -> str:
+    for i, ch in enumerate(w):
+        if ch.isalpha():
+            return w[:i] + ch.upper() + w[i + 1:]
+    return w
+
+
+def _pdf_pretty_heading(text: str) -> str:
+    s = re.sub(r"\s+", " ", (text or "").strip())
+    if s.isupper():
+        s = s.lower()
+    for a, b in _PDF_ACCENTS:
+        s = re.sub(rf"(?<!\w){re.escape(a)}(?!\w)", b, s)
+    parts = []
+    for w in s.split(" "):
+        if not w:
+            parts.append(w)
+            continue
+        sub = re.split(r"([-–—])", w)
+        out = []
+        for p in sub:
+            if p in "-–—" or not p:
+                out.append(p)
+            elif p not in _PDF_PARTICLES:
+                out.append(_pdf_cap_word(p))
+            else:
+                out.append(p)
+        parts.append("".join(out))
+    res = " ".join(parts)
+    return _pdf_cap_word(res)
+
+
+def _pdf_detect_allcaps(s: str) -> bool:
+    s = s.strip()
+    if not (3 <= len(s) <= 82):
+        return False
+    if not _PDF_ALL_CAPS.match(s):
+        return False
+    if sum(ch.isalpha() for ch in s) < 3:
+        return False
+    if s.endswith((",", ";", ":")):
+        return False
+    return True
+
+
+def _pdf_is_all_upper(s: str) -> bool:
+    letters = [ch for ch in s if ch.isalpha()]
+    return bool(letters) and sum(1 for ch in letters if ch.isupper()) / len(letters) > 0.85
+
+
+def _pdf_clean_pages(text: str) -> list[list[str]]:
+    raw_pages = text.split("\f")
+    pages: list[list[str]] = []
+    for pg in raw_pages:
+        pages.append([l.rstrip() for l in pg.splitlines()])
+    # cabeceras repetidas al inicio
+    first_counts: Counter = Counter()
+    for lines in pages:
+        nonempty = [l.strip() for l in lines if l.strip()]
+        if nonempty:
+            first_counts[nonempty[0]] += 1
+    n_nonempty = sum(1 for lines in pages if any(l.strip() for l in lines))
+    headers = {h for h, c in first_counts.items()
+               if c >= max(3, int(n_nonempty * 0.3)) and len(h) <= 90}
+    cleaned: list[list[str]] = []
+    for lines in pages:
+        if headers:
+            for i, l in enumerate(lines[:4]):
+                if l.strip() in headers:
+                    lines[i] = ""
+                    break
+        nonempty_idx = [i for i, l in enumerate(lines) if l.strip()]
+        if nonempty_idx:
+            last_i = nonempty_idx[-1]
+            if _PDF_PAGE_NUM.fullmatch(lines[last_i].strip()) and len(nonempty_idx) > 2:
+                lines[last_i] = ""
+        cleaned.append(lines)
+    return cleaned
+
+
+def _parse_pdf_pdftotext(path: Path, filename: str) -> dict | None:
+    """Extrae capítulos con pdftotext -layout cuando hay ≥2 capítulos numerados
+    (número + título en mayúsculas). Devuelve None si no aplica."""
+    try:
+        import shutil
+        import subprocess
+        exe = shutil.which("pdftotext")
+        if not exe:
+            return None
+        res = subprocess.run(
+            [exe, "-layout", "-enc", "UTF-8", str(path), "-"],
+            capture_output=True, timeout=120,
+        )
+        if res.returncode != 0 or not res.stdout.strip():
+            return None
+        text = res.stdout.decode("utf-8", "replace")
+    except Exception:
+        return None
+
+    pages = _pdf_clean_pages(text)
+
+    # tokens con página/línea/indentación
+    tokens: list[dict] = []
+    for pno, lines in enumerate(pages):
+        for li, l in enumerate(lines):
+            if not l.strip():
+                continue
+            stripped = re.sub(r"\s+", " ", l.strip())
+            indent = len(l) - len(l.lstrip(" "))
+            tokens.append({"p": pno, "l": li, "indent": indent, "text": stripped, "raw": l})
+
+    n = len(tokens)
+    if n == 0:
+        return None
+
+    # detectar capítulos numerados: número seguido de título todo mayúsculas
+    num_heading_idxs: list[int] = []
+    i = 0
+    while i < n - 1:
+        t = tokens[i]["text"]
+        if _PDF_CHAPTER_NUM.fullmatch(t) and _pdf_detect_allcaps(tokens[i + 1]["text"]):
+            num_heading_idxs.append(i)
+            i += 2
+            continue
+        i += 1
+
+    if len(num_heading_idxs) < 2:
+        return None
+
+    # ── metadatos: título y autor de las primeras páginas
+    title = author = ""
+    # Buscar etiquetas explícitas "Título:" / "Author:" en las 3 primeras páginas
+    for pno in range(min(3, len(pages))):
+        nonempty = [l.strip() for l in pages[pno] if l.strip()]
+        for ln in nonempty:
+            if not title:
+                m = re.match(r"^\s*(?:t[ií]tulo|title)\s*[:\-–]\s*(.+)$", ln, re.I)
+                if m:
+                    title = m.group(1).strip()
+            if not author:
+                m = re.match(r"^\s*(?:autor(?:a|es)?|author)\s*[:\-–]\s*(.+)$", ln, re.I)
+                if m:
+                    author = m.group(1).strip()
+    # Si no hay etiquetas explícitas, usar la primera línea grande no-allcaps de la página 1
+    # El PDF a veces divide el título en varias líneas (ej: "El Señor de los anillos:\nLa Comunidad del anillo")
+    if not title:
+        for pno in range(min(2, len(pages))):
+            nonempty = [l.strip() for l in pages[pno] if l.strip()]
+            # Reunir el título posible: si la línea actual corta y la siguiente parece completarla
+            for i, ln in enumerate(nonempty):
+                if (len(ln) >= 5 and len(ln) <= 120
+                        and not _PDF_ALL_CAPS.match(ln)
+                        and not ln.startswith(("Tolkien", "J.R.R."))
+                        and not ln.startswith(("1", "2", "3", "4", "5", "6", "7", "8", "9"))):
+                    # Verificar si hay una línea siguiente que complete el título
+                    if i + 1 < len(nonempty):
+                        next_ln = nonempty[i + 1]
+                        # Combinar si la siguiente línea no es número de página, no es all-caps y tiene sentido
+                        if (len(next_ln) >= 3 and not _PDF_ALL_CAPS.match(next_ln)
+                                and not next_ln.startswith(("Tolkien", "J.R.R."))
+                                and not next_ln.lstrip().isdigit()
+                                and len(ln) + len(next_ln) <= 150):
+                            combined = (ln + " " + next_ln).strip()
+                            # Validar que el combinado tenga sentido (al menos 2 palabras con minúsculas)
+                            words = combined.split()
+                            if len(words) >= 2 and any(w.islower() for w in words):
+                                title = combined
+                                break
+                    # Si no hay línea siguiente o no combina, usar la línea actual sola
+                    if not title:
+                        title = ln
+                        break
+            if title:
+                break
+    # Fallback: título desde nombre de archivo
+    if not title:
+        title = title_from_filename(filename)
+    # Limpiar etiquetas sobrantes
+    title = re.sub(r"^\s*(?:t[ií]tulo|title)\s*[:\-–]\s*", "", title, flags=re.I).strip()
+    author = re.sub(r"^\s*(?:autor(?:a|es)?|author)\s*[:\-–]\s*", "", author, flags=re.I).strip()
+    if not author:
+        author = ""
+    # Ajustar mayúsculas
+    if title.isupper():
+        title = sentence_case_es(title)
+    if author and author.isupper():
+        author = name_case(author)
+
+    # ── construir capítulos
+    chapters: list[dict] = []
+    part: str | None = None
+    cur: dict | None = None
+    started = False
+    first_num_idx = num_heading_idxs[0]
+
+    i = 0
+    while i < n:
+        tok = tokens[i]
+        t = tok["text"]
+
+        # inicio de capítulo numerado
+        if i in num_heading_idxs and i + 1 < n:
+            num = int(t)
+            j = i + 1
+            title_lines = []
+            while j < n and tokens[j]["p"] - tok["p"] <= 2:
+                tt = tokens[j]["text"]
+                if _pdf_detect_allcaps(tt) and not _PDF_CHAPTER_NUM.fullmatch(tt) and "  " not in tt:
+                    if _PDF_PART.match(tt):
+                        break
+                    title_lines.append(tt)
+                    j += 1
+                    if len(title_lines) >= 3 or tokens[j - 1]["p"] != tok["p"]:
+                        break
+                else:
+                    break
+            if title_lines:
+                title_text = _pdf_pretty_heading(" ".join(title_lines))
+                full_title = f"{part} · {num}. {title_text}" if part else f"{num}. {title_text}"
+                cur = {"title": full_title, "lines": [], "num": num, "part": part}
+                chapters.append(cur)
+                started = True
+                i = j
+                continue
+
+        # parte
+        if _PDF_PART.match(t) and _pdf_is_all_upper(t):
+            part = _pdf_pretty_heading(t)
+            i += 1
+            continue
+
+        # prólogo / epílogo / especiales
+        if _PDF_SPECIAL.fullmatch(t) and tok["indent"] >= 8:
+            special_title = _pdf_pretty_heading(t)
+            j = i + 1
+            k = j
+            if k < n and _PDF_CHAPTER_NUM.fullmatch(tokens[k]["text"]):
+                k += 1
+            if (k < n and tokens[k]["indent"] >= 20 and len(tokens[k]["text"]) <= 60
+                    and not tokens[k]["text"].endswith((".", "!", "?", ":", ";"))
+                    and not _pdf_detect_allcaps(tokens[k]["text"])
+                    and tokens[k]["text"][:1].isupper()):
+                special_title += ": " + tokens[k]["text"].lower()
+                special_title = _pdf_cap_word(special_title)
+                j = k + 1
+            cur = {"title": special_title, "lines": [], "num": None, "part": None}
+            chapters.append(cur)
+            started = True
+            i = j
+            continue
+
+        # nota de página sin número antes del primer capítulo numerado
+        if started and i < first_num_idx and tok["indent"] >= 12 and _pdf_detect_allcaps(t):
+            j = i
+            hl: list[str] = []
+            while (j < n and _pdf_detect_allcaps(tokens[j]["text"])
+                   and tokens[j]["p"] == tok["p"] and not _PDF_PART.match(tokens[j]["text"])):
+                hl.append(tokens[j]["text"])
+                j += 1
+            if j < n and len(tokens[j]["text"]) > 50 and len(hl) <= 2:
+                cur = {"title": _pdf_pretty_heading(" ".join(hl)), "lines": [], "num": None, "part": None}
+                chapters.append(cur)
+                i = j
+                continue
+
+        if cur is not None:
+            cur["lines"].append(tok)
+        i += 1
+
+    # ── construir párrafos por capítulo
+    for ch in chapters:
+        lines = ch.pop("lines")
+        paras: list[str] = []
+        cur_par = ""
+        prev: dict | None = None
+        right_edge_cache: dict[int, int] = {}
+        for tok in lines:
+            raw = tok["raw"].rstrip()
+            text = tok["text"]
+            # descartar números de página sueltos
+            if _PDF_PAGE_NUM.fullmatch(text) and tok["indent"] >= 20:
+                continue
+            new_par = False
+            if cur_par and prev is not None:
+                if tok["indent"] >= 2:
+                    new_par = True
+                if not new_par and prev["short"] and re.search(r"[.!?…»”\"']$", cur_par.rstrip()):
+                    if text[:1].isupper() or text[:1] in "«\"“—–-¡¿":
+                        new_par = True
+                if not new_par and prev["p"] == tok["p"] and tok["l"] - prev["l"] > 1:
+                    new_par = True
+            if new_par:
+                paras.append(cur_par)
+                cur_par = ""
+            if cur_par:
+                if cur_par.endswith("-") and len(cur_par) > 1 and cur_par[-2].isalnum() and text[:1].islower():
+                    cur_par = cur_par[:-1] + text
+                elif cur_par.endswith("—") or cur_par.endswith("–"):
+                    cur_par = cur_par + text
+                else:
+                    cur_par = cur_par + " " + text
+            else:
+                cur_par = text
+            pno = tok["p"]
+            if pno not in right_edge_cache:
+                right_edge_cache[pno] = max((len(x["text"]) for x in tokens if x["p"] == pno), default=0)
+            prev = {"p": tok["p"], "l": tok["l"],
+                    "short": len(text) < right_edge_cache[pno] - 12}
+        if cur_par:
+            paras.append(cur_par)
+        ch["paragraphs"] = [p.strip() for p in paras if p.strip()]
+
+    if not chapters:
+        return None
+
+    total_chars = sum(len(p) for c in chapters for p in c["paragraphs"])
+    if total_chars < 2000:
+        return None
+
+    # título/autor por defecto si no se detectaron
+    if not title:
+        title = title_from_filename(filename)
+    if title.isupper():
+        title = sentence_case_es(title)
+    if author and author.isupper():
+        author = name_case(author)
+
+    chapters_out = _finalize_chapters(chapters, auto_split=False)
+    return {
+        "title": title or title_from_filename(filename),
+        "author": author or "",
+        "language": "es",
+        "description": "",
+        "cover": None,
+        "source_type": "pdf",
+        "chapters": chapters_out,
     }
 
 

@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#0b0d12">
+  <meta name="theme-color" content="#f6f1e7">
   <meta name="description" content="Audiolibro: tu biblioteca de audiolibros con voz neuronal local, sincronización palabra por palabra y exportación M4B/MP3. Gratis y privada.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
@@ -21,18 +21,18 @@
     if (location.protocol === 'file:') {
       document.addEventListener('DOMContentLoaded', function () {
         document.body.innerHTML =
-          '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#0b0d12;color:#eef1f7;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif">' +
-            '<div style="max-width:620px;background:#151a26;border:1px solid #2a3244;border-radius:18px;padding:28px 26px;line-height:1.65;box-shadow:0 20px 60px rgba(0,0,0,.45)">' +
-              '<div style="font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#f2b24c;margin-bottom:8px">Audiolibro · aviso</div>' +
-              '<h1 style="font-size:24px;margin:0 0 10px">Esta página necesita su servidor local</h1>' +
-              '<p style="margin:0 0 14px;color:#aab3c5">Has abierto <code style="background:#0b0d12;padding:2px 6px;border-radius:6px">index.html</code> directamente. Eso solo muestra el esqueleto: la biblioteca, la importación de PDF/EPUB, las voces neuronales (Piper/Kokoro), el audio y las exportaciones se ejecutan en el servidor local, no dentro del HTML.</p>' +
-              '<p style="margin:0 0 8px;color:#eef1f7;font-weight:700">Cómo abrirla bien:</p>' +
-              '<ol style="margin:0 0 16px;padding-left:22px;color:#aab3c5">' +
-                '<li>En este equipo, abre una terminal en la carpeta del proyecto y ejecuta <code style="background:#0b0d12;padding:2px 6px;border-radius:6px;color:#ffd48a">./iniciar.sh</code></li>' +
-                '<li>Entra en <a href="http://localhost:8787" style="color:#f2b24c;font-weight:700">http://localhost:8787</a></li>' +
+          '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#f6f1e7;color:#13221c;font-family:DM Sans,system-ui,-apple-system,Segoe UI,Roboto,sans-serif">' +
+            '<div style="max-width:620px;background:#171c29;border:1px solid #c9a56f;border-radius:24px;padding:32px 28px;line-height:1.65;box-shadow:0 32px 60px rgba(19,34,28,.2)"">' +
+              '<div style="font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#c9a56f;margin-bottom:8px">Audiolibro · aviso</div>' +
+              '<h1 style="font-size:28px;font-family:Playfair Display,serif;margin:0 0 12px">Esta página necesita su servidor local</h1>' +
+              '<p style="margin:0 0 16px;color:#6b7280">Has abierto <code style="background:#f5f0e0;padding:2px 6px;border-radius:6px">index.html</code> directamente. Eso solo muestra el esqueleto: la biblioteca, la importación de PDF/EPUB, las voces neuronales (Piper/Kokoro), el audio y las exportaciones se ejecutan en el servidor local, no dentro del HTML.</p>' +
+              '<p style="margin:0 0 12px;font-weight:700;color:#13221c">Cómo abrirla bien:</p>' +
+              '<ol style="margin:0 0 18px;padding-left:24px;color:#6b7280">' +
+                '<li>En este equipo, abre una terminal en la carpeta del proyecto y ejecuta <code style="background:#171c29;padding:2px 6px;border-radius:6px;color:#c9a56f">./iniciar.sh</code></li>' +
+                '<li>Entra en <a href="http://localhost:8787" style="color:#c9a56f;font-weight:700">http://localhost:8787</a></li>' +
                 '<li>Desde el móvil o la tablet, usa <b>http://IP-del-equipo:8787</b> en la misma Wi-Fi.</li>' +
               '</ol>' +
-              '<p style="margin:0;color:#8f99ad;font-size:13px">No es una página estática: el motor de voces, la base de datos y ffmpeg se ejecutan en tu equipo. El archivo HTML por sí solo no puede narrar ni guardar libros.</p>' +
+              '<p style="margin:0;font-size:13px;color:#9ca3af">No es una página estática: el motor de voces, la base de datos y ffmpeg se ejecutan en tu equipo. El archivo HTML por sí solo no puede narrar ni guardar libros.</p>' +
             '</div>' +
           '</div>';
       });
