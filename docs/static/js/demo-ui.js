@@ -154,13 +154,16 @@
     const brandTag = $('.brand-tag');
     if (brandTag) brandTag.textContent = 'Demo pública · Voz neuronal';
 
+    // Mantenemos "Subir libro" visible (el usuario lo pidió). En demo abre una pantalla
+    // explicativa; la explicación de "Qué es esta demo" vive en Ajustes.
     const importBtn = $('#btnImport');
     if (importBtn) {
-      importBtn.outerHTML = `<button id="demoAboutBtn" class="btn btn-soft btn-block" type="button" data-demo-about>${svg('sparkles', 18)} Qué es esta demo</button>`;
+      importBtn.innerHTML = `${svg('upload', 18)} Subir libro`;
+      importBtn.title = 'Subir un libro (disponible en la versión local)';
     }
 
     const sideHint = $('.side-hint');
-    if (sideHint) sideHint.textContent = 'Demo pública y estática: se abre en cualquier móvil sin instalar nada. La app completa se ejecuta en tu equipo.';
+    if (sideHint) sideHint.textContent = 'Demo pública: puedes escuchar la muestra. Para subir y narrar tus libros, usa la versión local.';
 
     const main = $('#main');
     if (main && !$('#demoBanner')) main.insertAdjacentHTML('afterbegin', bannerHtml());
@@ -335,6 +338,18 @@
       if (title) title.textContent = 'Personaliza tu experiencia';
       const sub = hero.querySelector('.page-sub');
       if (sub) sub.textContent = 'El tema de lectura, la tipografía, el tamaño y las preferencias del reproductor se guardan en este navegador. Las opciones de voz y pronunciación pertenecen a la versión local.';
+    }
+
+    // "Qué es esta demo" vive en Ajustes (pedido por el usuario)
+    if (!root.querySelector('[data-demo-about-settings]')) {
+      const panel = document.createElement('div');
+      panel.className = 'panel';
+      panel.innerHTML = `<div class="panel-title">${svg('info', 17)} Qué es esta demo</div>
+        <div class="panel-sub">Esta es una demo pública y estática de Audiolibro. Puedes escuchar la muestra completa, usar karaoke, marcadores y descargar exportaciones. Para subir y narrar tus propios libros usa la versión local.</div>
+        <div style="margin-top:10px"><button class="btn btn-soft" type="button" data-demo-about data-demo-about-settings>${svg('sparkles', 16)} Ver explicación completa</button></div>`;
+      const heroEl = root.querySelector('.lib-hero');
+      if (heroEl && heroEl.nextSibling) heroEl.parentNode.insertBefore(panel, heroEl.nextSibling);
+      else root.appendChild(panel);
     }
 
     const panels = Array.from(root.querySelectorAll('.panel'));
@@ -559,6 +574,44 @@
     }
   });
 
+  function openDemoUploadModal() {
+    const repo = repoUrl();
+    const m = openModal(`<div class="modal wide" role="dialog" aria-modal="true" aria-label="Subir libro">
+      <div class="modal-head">
+        <div class="modal-title">${svg('upload', 18)} Subir libro</div>
+        <button class="icon-btn" data-x type="button" aria-label="Cerrar">${svg('x', 20)}</button>
+      </div>
+      <div class="modal-body">
+        <div class="alert">Esta demo pública es estática (GitHub Pages) y no puede generar voces neuronales ni procesar libros. Para subir y narrar tus propios libros necesitas la versión local.</div>
+        <p class="demo-lead" style="margin-bottom:14px">En la versión local puedes importar <b>PDF, EPUB, TXT, MD, DOCX o HTML</b>, elegir voz neuronal (Piper/Kokoro), generar el audio y exportarlo. Todo se queda en tu equipo.</p>
+        <div class="demo-cols">
+          <div class="demo-feature-col">
+            <div class="demo-col-title">${svg('upload', 15)} Cómo subir tus libros (local)</div>
+            <ul>
+              <li>Descarga el proyecto desde GitHub.</li>
+              <li>Ejecuta <b>./iniciar.sh</b> en tu equipo.</li>
+              <li>Abre <b>http://localhost:8787</b> y pulsa <b>Subir libro</b>.</li>
+              <li>Elige voz, genera el audio y escucha con karaoke.</li>
+            </ul>
+          </div>
+          <div class="demo-feature-col">
+            <div class="demo-col-title">${svg('info', 15)} Qué puedes hacer aquí</div>
+            <ul>
+              <li>Escuchar la muestra completa de <b>La metamorfosis</b>.</li>
+              <li>Probar el reproductor, karaoke y marcadores.</li>
+              <li>Descargar las exportaciones (M4B, MP3, OPUS, SRT, VTT, JSON).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="modal-foot">
+        ${repo ? `<a class="btn btn-primary" href="${esc(repo)}" target="_blank" rel="noopener noreferrer">${svg('file', 16)} Ver proyecto en GitHub</a>` : ''}
+        <button class="btn" data-x type="button">Cerrar</button>
+      </div>
+    </div>`);
+    return m;
+  }
+
   /* ─────────────────────────── Interceptar acciones no disponibles ─────────────────────────── */
   document.addEventListener('click', (e) => {
     const t = e.target;
@@ -574,6 +627,14 @@
       e.preventDefault();
       e.stopPropagation();
       startListening();
+      return;
+    }
+    // "Subir libro" en demo: pantalla dedicada (no el modal genérico "qué es esta demo")
+    if (t.closest('[data-import], [data-import-path]')) {
+      e.preventDefault();
+      e.stopPropagation();
+      try { closeMenu(); } catch (_) {}
+      openDemoUploadModal();
       return;
     }
 
