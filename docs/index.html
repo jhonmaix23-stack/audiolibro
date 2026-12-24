@@ -1,19 +1,21 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-theme="claro">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#FDFBF7">
-  <meta name="description" content="Demo pública de Audiolibro: escucha «La metamorfosis» de Franz Kafka con voz neuronal, texto sincronizado palabra por palabra, marcadores y exportaciones. Sin instalar nada.">
+  <title>ReadFlow · Audiolibros y lectura</title>
+  <meta name="description" content="ReadFlow: escucha La metamorfosis con voz neuronal y texto sincronizado, y sube tus PDF, EPUB, TXT, MD o HTML para leerlos con la voz de tu dispositivo. Gratis, privado y sin instalar nada.">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="apple-mobile-web-app-title" content="Audiolibro">
-  <meta name="audiolibro-demo" content="1">
-  <meta name="audiolibro-repo" content="https://github.com/jhonmaix23-stack/audiolibro">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="ReadFlow">
+  <meta name="format-detection" content="telephone=no">
+    <meta name="readflow-repo" content="https://github.com/jhonmaix23-stack/audiolibro">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="La metamorfosis · Demo de Audiolibro">
-  <meta property="og:description" content="Escucha «La metamorfosis» con voz neuronal, karaoke palabra por palabra y exportaciones. Sin instalar nada.">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="ReadFlow · Audiolibros y lectura">
+  <meta property="og:description" content="Escucha La metamorfosis con voz neuronal, karaoke palabra a palabra y descargas. Sube tus PDF, EPUB, TXT, MD o HTML y léelos con la voz de tu dispositivo.">
   <meta property="og:url" content="https://jhonmaix23-stack.github.io/audiolibro/">
   <meta property="og:image" content="https://jhonmaix23-stack.github.io/audiolibro/data/cover.jpg">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,195 +23,190 @@
   <link rel="apple-touch-icon" href="./static/icons/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="./static/icons/favicon-32.png">
   <link rel="icon" type="image/png" sizes="192x192" href="./static/icons/icon-192.png">
-  <link rel="stylesheet" href="./static/styles.css">
-  <link rel="stylesheet" href="./static/demo.css">
-  <title>Audiolibro · Tu biblioteca narrada</title>
+  <link rel="preload" href="./static/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./static/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./static/css/site.css">
   <script>
-    /* La demo es estática y carga sus datos por HTTP; con file:// el navegador lo bloquea. */
+    /* Aplica el tema guardado antes de pintar para evitar destellos. */
+    (function () {
+      try {
+        var t = JSON.parse(localStorage.getItem('al_web_theme_v1') || '"claro"');
+        var ok = ['claro', 'sepia', 'oscuro', 'medianoche', 'bosque'];
+        if (ok.indexOf(t) < 0) t = 'claro';
+        document.documentElement.setAttribute('data-theme', t);
+        var colors = { claro: '#FDFBF7', sepia: '#F6EDDD', oscuro: '#12161F', medianoche: '#0B1120', bosque: '#0E1A14' };
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', colors[t]);
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <script>
+    /* El sitio es estático y carga sus datos por HTTP; con file:// el navegador lo bloquea. */
     if (location.protocol === 'file:') {
       document.addEventListener('DOMContentLoaded', function () {
+        var repo = document.querySelector('meta[name="readflow-repo"]');
+        var repoUrl = repo ? repo.getAttribute('content') : '';
+        var link = repoUrl
+          ? '<p style="margin:16px 0 0;font-size:13px">Código del proyecto: <a href="' + repoUrl + '" style="color:#e2be86;font-weight:700;word-break:break-all">' + repoUrl + '</a></p>'
+          : '';
         document.body.innerHTML =
-          '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#0b0d12;color:#eef1f7;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif">' +
-            '<div style="max-width:620px;background:#151a26;border:1px solid #2a3244;border-radius:18px;padding:28px 26px;line-height:1.65;box-shadow:0 20px 60px rgba(0,0,0,.45)">' +
-              '<div style="font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#f2b24c;margin-bottom:8px">Audiolibro · demo pública</div>' +
-              '<h1 style="font-size:24px;margin:0 0 10px">Abre la demo desde su dirección web</h1>' +
-              '<p style="margin:0 0 12px;color:#aab3c5">Has abierto <code style="background:#0b0d12;padding:2px 6px;border-radius:6px">index.html</code> directamente desde el disco. La demo es una página estática, pero el navegador bloquea la carga de sus datos cuando se abre con <code style="background:#0b0d12;padding:2px 6px;border-radius:6px">file://</code>.</p>' +
-              '<p style="margin:0 0 8px;color:#eef1f7;font-weight:700">Cómo verla:</p>' +
-              '<ol style="margin:0 0 14px;padding-left:22px;color:#aab3c5">' +
-                '<li>Abre la dirección publicada en GitHub Pages (o pide el enlace).</li>' +
-                '<li>Si tienes el proyecto en tu equipo, sirve esta carpeta con <code style="background:#0b0d12;padding:2px 6px;border-radius:6px;color:#ffd48a">python3 -m http.server</code> y entra en <code style="background:#0b0d12;padding:2px 6px;border-radius:6px">http://localhost:8000/</code>.</li>' +
+          '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#13221c;color:#f3efe6;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif">' +
+            '<div style="max-width:600px;background:#1b2c25;border:1px solid #33473f;border-radius:20px;padding:28px 26px;line-height:1.65;box-shadow:0 24px 60px rgba(0,0,0,.45)">' +
+              '<div style="font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#d9b67c;margin-bottom:10px">ReadFlow · Audiolibros y lectura</div>' +
+              '<h1 style="font-family:Georgia,serif;font-size:26px;margin:0 0 12px;color:#fbf7ef">Abre ReadFlow desde su dirección web</h1>' +
+              '<p style="margin:0 0 12px;color:#c2cdc7">Has abierto <code style="background:#13221c;padding:2px 6px;border-radius:6px">index.html</code> directamente desde el disco. ReadFlow es un sitio estático, pero el navegador bloquea la carga de sus datos cuando se abre con <code style="background:#13221c;padding:2px 6px;border-radius:6px">file://</code>.</p>' +
+              '<p style="margin:0 0 6px;color:#fbf7ef;font-weight:700">Cómo verlo:</p>' +
+              '<ol style="margin:0 0 14px;padding-left:22px;color:#c2cdc7">' +
+                '<li>Abre la dirección publicada en GitHub Pages.</li>' +
+                '<li>Si tienes el proyecto en tu equipo, sirve esta carpeta con <code style="background:#13221c;padding:2px 6px;border-radius:6px;color:#ffd48a">python3 -m http.server</code> y entra en <code style="background:#13221c;padding:2px 6px;border-radius:6px">http://localhost:8000/</code>.</li>' +
               '</ol>' +
-              '<p style="margin:0;color:#8f99ad;font-size:13px">La demo permite leer la muestra y subir tus propios PDF, EPUB o TXT; la narración con voz neuronal y la edición pertenecen a la versión local completa.</p>' +
-              '<p style="margin:14px 0 0;font-size:13px">Código y versión local completa: <a href="https://github.com/jhonmaix23-stack/audiolibro" style="color:#f2b24c;font-weight:700">https://github.com/jhonmaix23-stack/audiolibro</a></p>' +
+              '<p style="margin:0;color:#a7b6af;font-size:13px">La muestra «La metamorfosis» viene narrada con voz neuronal; tus propios PDF, EPUB, TXT, MD o HTML se leen con la voz de tu dispositivo.</p>' +
+              link +
             '</div>' +
           '</div>';
       });
     }
   </script>
-</head>
-<body class="demo-mode" data-demo-theme="claro">
-  <script>
-    (function () {
-      try {
-        var t = JSON.parse(localStorage.getItem('al_web_theme_v1') || '"claro"');
-        if (['claro', 'sepia', 'oscuro', 'medianoche', 'bosque'].indexOf(t) < 0) t = 'claro';
-        document.body.setAttribute('data-demo-theme', t);
-      } catch (_) {}
-    })();
-  </script>
-  <div id="offlineBanner" class="offline-banner hidden" role="status">
-    <span class="offline-dot"></span> Sin conexión con el servidor. La interfaz sigue disponible; vuelve a intentarlo cuando recuperes la conexión.
-  </div>
+  <noscript>
+    <div style="padding:32px;font-family:system-ui,sans-serif;text-align:center">
+      <h1>ReadFlow</h1>
+      <p>Activa JavaScript para escuchar La metamorfosis y leer tus libros.</p>
+    </div>
+  </noscript>
 
-  <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true"></div>
-
-  <div class="app-shell">
-    <aside id="sidebar" class="sidebar" aria-label="Navegación principal">
-      <div class="brand">
-        <div class="brand-logo" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M8 7h8M8 11h6"/></svg>
+  <div id="app" class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Navegación principal">
+      <div class="side-brand">
+        <div class="brand-tile" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H19v-5"/><path d="M8.5 7.5h6"/><path d="M8.5 11h4"/></svg>
         </div>
         <div class="brand-text">
-          <div class="brand-name">Audiolibro</div>
-          <div class="brand-tag">Voz neuronal · 100% local</div>
+          <div class="brand-name">ReadFlow</div>
+          <div class="brand-tag">Audiolibros y lectura</div>
         </div>
+        <button class="icon-btn side-close" type="button" data-close-drawer aria-label="Cerrar menú">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
       </div>
 
-      <button id="btnImport" class="btn btn-primary btn-block" type="button">
-        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 21h14a2 2 0 0 0 2-2v-3"/><path d="M3 16v3a2 2 0 0 0 2 2"/></svg>
-        Importar libro
+      <button class="btn btn-gold side-upload" type="button" data-action="upload">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg>
+        <span>Subir libro</span>
       </button>
 
       <nav class="side-nav" aria-label="Secciones">
-        <button class="nav-item active" data-view="library" type="button">
+        <button class="side-link" type="button" data-nav="home">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+          <span>Inicio</span>
+        </button>
+        <button class="side-link" type="button" data-nav="library">
           <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
           <span>Biblioteca</span>
-          <span id="navBookCount" class="nav-badge"></span>
+          <span class="side-count" id="sideCount"></span>
         </button>
-        <button class="nav-item" data-view="voices" type="button">
-          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
-          <span>Voces</span>
+        <button class="side-link" type="button" data-nav="stats">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16v-5"/><path d="M12 16V8"/><path d="M17 16v-8"/></svg>
+          <span>Estadísticas</span>
         </button>
-        <button class="nav-item" data-view="storage" type="button">
-          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="2" y1="12" y2="12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/><line x1="6" x2="6.01" y1="16" y2="16"/><line x1="10" x2="10.01" y1="16" y2="16"/></svg>
-          <span>Almacenamiento</span>
+        <button class="side-link" type="button" data-nav="marks">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span>Marcadores</span>
+          <span class="side-count" id="sideMarksCount"></span>
         </button>
-        <button class="nav-item" data-view="settings" type="button">
-          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
+        <button class="side-link" type="button" data-nav="settings">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10"/><path d="M18 6h2"/><circle cx="16" cy="6" r="2"/><path d="M4 12h4"/><path d="M12 12h8"/><circle cx="10" cy="12" r="2"/><path d="M4 18h12"/><path d="M20 18h0"/><circle cx="18" cy="18" r="2"/></svg>
           <span>Ajustes</span>
         </button>
       </nav>
 
-      <div class="side-section-title">Mi biblioteca</div>
-      <div id="libList" class="lib-list"></div>
-
-      <div class="sidebar-footer">
-        <div id="storageMini" class="storage-mini"></div>
-        <div class="side-hint">Funciona en tu red local. Añade la app a tu pantalla de inicio en Android, iOS o laptop.</div>
+      <div class="side-foot">
+        <div class="side-card" id="sideNow"></div>
+        <p class="side-note">Sin cuentas ni servidores. Tus libros se quedan en este navegador.</p>
       </div>
     </aside>
 
-    <div class="main-wrap">
-      <header id="topbar" class="topbar">
-        <button id="btnMenu" class="icon-btn mobile-only" type="button" aria-label="Abrir menú">
-          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
-        </button>
-        <div id="topbarTitle" class="topbar-title">Biblioteca</div>
-        <div class="topbar-actions">
-          <button id="btnInstall" class="btn btn-ghost btn-sm hidden" type="button">Instalar app</button>
-          <span id="topbarStatus" class="status-pill ok"><span class="dot"></span><span id="topbarStatusText">Local</span></span>
+    <div class="main" id="main">
+      <header class="topbar">
+        <div class="topbar-inner">
+          <button class="icon-btn topbar-menu" type="button" data-action="menu" aria-label="Abrir menú">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <h1 class="topbar-title" id="topbarTitle">Inicio</h1>
+          <div class="topbar-actions">
+            <span class="offline-pill hidden" id="offlinePill" role="status">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M5 12.9a10 10 0 0 1 5.2-2.7"/><path d="M12 5a14 14 0 0 1 9.4 3.6"/><path d="M2.6 8.6A14 14 0 0 1 7 6.3"/><circle cx="12" cy="20" r=".6" fill="currentColor"/></svg>
+              Sin conexión
+            </span>
+            <button class="icon-btn topbar-install" type="button" data-install aria-label="Instalar aplicación" title="Instalar aplicación">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+            </button>
+          </div>
         </div>
       </header>
 
-      <main id="main" class="main">
-        <section id="view-library" class="view" aria-label="Biblioteca"></section>
-        <section id="view-book" class="view hidden" aria-label="Libro"></section>
-        <section id="view-voices" class="view hidden" aria-label="Voces"></section>
-        <section id="view-storage" class="view hidden" aria-label="Almacenamiento"></section>
-        <section id="view-settings" class="view hidden" aria-label="Ajustes"></section>
+      <main class="view" id="view" tabindex="-1">
+        <div class="boot-loading">
+          <div class="spinner"></div>
+          <p>Cargando tu biblioteca…</p>
+        </div>
       </main>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Navegación">
+      <button class="bnav-item" type="button" data-mnav="home">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+        <span>Inicio</span>
+      </button>
+      <button class="bnav-item" type="button" data-mnav="book">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7"/><path d="M9 11h5"/></svg>
+        <span>Libro</span>
+      </button>
+      <button class="bnav-item bnav-upload" type="button" data-mnav="upload">
+        <span class="bnav-upload-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+        </span>
+        <span>Subir</span>
+      </button>
+      <button class="bnav-item" type="button" data-mnav="settings">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10"/><path d="M18 6h2"/><circle cx="16" cy="6" r="2"/><path d="M4 12h4"/><path d="M12 12h8"/><circle cx="10" cy="12" r="2"/><path d="M4 18h12"/><circle cx="18" cy="18" r="2"/></svg>
+        <span>Ajustes</span>
+      </button>
+    </nav>
+    <div class="drawer-backdrop" id="drawerBackdrop" data-close-drawer></div>
+  </div>
+
+  <!-- Lector a pantalla completa (se construye en static/js/reader.js) -->
+  <div id="readerRoot"></div>
+  <div id="modalRoot"></div>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+
+  <input type="file" id="fileInput" class="sr-only" multiple tabindex="-1" aria-hidden="true"
+         accept=".pdf,.epub,.txt,.md,.markdown,.html,.htm,.xhtml,application/pdf,application/epub+zip,text/plain,text/html">
+
+  <div id="importOverlay" class="import-overlay hidden" role="alertdialog" aria-modal="true" aria-label="Importando libro">
+    <div class="import-card">
+      <div class="spinner"></div>
+      <div class="import-body">
+        <div class="import-title" id="importTitle">Preparando el libro…</div>
+        <div class="import-status" id="importStatus">Esto puede tardar unos segundos.</div>
+        <div class="import-bar"><i id="importBar"></i></div>
+      </div>
     </div>
   </div>
 
-  <!-- Navegación móvil (app-like) -->
-  <nav id="mobileNav" class="mobile-nav" aria-label="Navegación">
-    <button class="mobile-nav-item active" data-view="library" type="button" aria-label="Inicio">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
-      <span>Inicio</span>
-    </button>
-    <button class="mobile-nav-item" data-mobile-book type="button" aria-label="Libro">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-      <span>Libro</span>
-    </button>
-    <button class="mobile-nav-item mobile-nav-import" data-import type="button" aria-label="Subir libro">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 21h14a2 2 0 0 0 2-2v-3"/><path d="M3 16v3a2 2 0 0 0 2 2"/></svg>
-      <span>Subir</span>
-    </button>
-    <button class="mobile-nav-item" data-view="settings" type="button" aria-label="Ajustes">
-      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>
-      <span>Ajustes</span>
-    </button>
-  </nav>
-
-  <!-- Barra de reproducción -->
-  <footer id="playerbar" class="playerbar hidden" aria-label="Reproductor">
-    <div class="pb-progress-mobile"><div id="pbProgFillM" class="pb-prog-fill"></div></div>
-    <div class="pb-left" id="pbLeft" role="button" tabindex="0" aria-label="Abrir reproductor completo">
-      <div id="pbCover" class="cover cover-sm"></div>
-      <div class="pb-meta">
-        <div id="pbTitle" class="pb-title">—</div>
-        <div id="pbChapter" class="pb-sub">—</div>
-      </div>
+  <div id="dropOverlay" class="drop-overlay hidden" aria-hidden="true">
+    <div class="drop-card">
+      <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg>
+      <b>Suelta para añadir a tu biblioteca</b>
+      <span>PDF · EPUB · TXT · MD · HTML</span>
     </div>
-    <div class="pb-center">
-      <div class="pb-controls">
-        <button id="pbPrevCh" class="icon-btn pb-desk" type="button" title="Capítulo anterior" aria-label="Capítulo anterior"></button>
-        <button id="pbBack" class="icon-btn pb-desk" type="button" title="Retroceder 10 segundos" aria-label="Retroceder 10 segundos"></button>
-        <button id="pbPlay" class="play-btn" type="button" title="Reproducir / pausar" aria-label="Reproducir"></button>
-        <button id="pbFwd" class="icon-btn pb-desk" type="button" title="Avanzar 10 segundos" aria-label="Avanzar 10 segundos"></button>
-        <button id="pbNextCh" class="icon-btn pb-desk" type="button" title="Capítulo siguiente" aria-label="Capítulo siguiente"></button>
-      </div>
-      <div class="pb-progress-row">
-        <span id="pbCur" class="pb-time">0:00</span>
-        <div class="range-wrap pb-range">
-          <div id="pbProgFill" class="pb-prog-fill"></div>
-          <input id="pbSeek" type="range" min="0" max="1000" value="0" step="1" aria-label="Progreso del capítulo">
-        </div>
-        <span id="pbDur" class="pb-time">0:00</span>
-      </div>
-    </div>
-    <div class="pb-right">
-      <button id="pbSpeed" class="pill-btn" type="button" title="Velocidad de reproducción">1×</button>
-      <button id="pbSleep" class="icon-btn pb-desk" type="button" title="Temporizador de sueño" aria-label="Temporizador de sueño"></button>
-      <button id="pbBookmark" class="icon-btn pb-desk" type="button" title="Añadir marcador" aria-label="Añadir marcador"></button>
-      <div class="vol-wrap pb-desk">
-        <button id="pbMute" class="icon-btn" type="button" title="Silenciar" aria-label="Silenciar"></button>
-        <input id="pbVol" type="range" min="0" max="1" step="0.01" value="1" aria-label="Volumen">
-      </div>
-      <button id="pbNextM" class="icon-btn pb-mobile" type="button" title="Capítulo siguiente" aria-label="Capítulo siguiente"></button>
-      <button id="pbExpand" class="icon-btn pb-desk" type="button" title="Reproductor completo" aria-label="Reproductor completo"></button>
-    </div>
-  </footer>
+  </div>
 
-  <!-- Hoja del reproductor completo -->
-  <div id="playerSheet" class="sheet hidden" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Reproductor completo"></div>
-
-  <!-- Modales -->
-  <div id="modalRoot"></div>
-
-  <!-- Notificaciones -->
-  <div id="toasts" class="toasts" aria-live="polite"></div>
-
-  <audio id="audioEl" preload="auto"></audio>
-  <script src="./static/js/demo-adapter.js" defer></script>
-  <script src="./static/js/util.js" defer></script>
-  <script src="./static/js/player.js" defer></script>
-  <script src="./static/js/library.js" defer></script>
-  <script src="./static/js/book.js" defer></script>
-  <script src="./static/js/modals.js" defer></script>
-  <script src="./static/js/misc.js" defer></script>
-  <script src="./static/js/boot.js" defer></script>
-  <script src="./static/js/demo-ui.js" defer></script>
-  <script src="./static/js/demo-reader.js" defer></script>
+  <script src="./static/js/core.js"></script>
+  <script src="./static/js/library.js"></script>
+  <script src="./static/js/reader.js"></script>
+  <script src="./static/js/app.js"></script>
 </body>
 </html>

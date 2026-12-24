@@ -1,62 +1,63 @@
-# Audiolibro · tu biblioteca narrada
+# Audiolibro · ReadFlow
 
 Aplicación **100 % gratis, local y de uso personal** para convertir tus propios libros (PDF, EPUB, TXT, MD, DOCX, HTML) en audiolibros con **voces neuronales que se ejecutan en tu propio equipo**, sincronización **frase y palabra por palabra**, karaoke, marcadores y exportación a **M4B, MP3 (ZIP), OPUS, SRT, VTT y JSON**.
 
 - Sin cuentas, sin nube, sin suscripciones y sin límites.
-- Interfaz en español, adaptable a **laptop, Android e iOS** (se instala como PWA o como acceso directo en la pantalla de inicio).
+- Interfaz en español, adaptable a **móvil, tablet y escritorio** (se instala como PWA o como acceso directo en la pantalla de inicio).
 - Reconocimiento automático del **título, autor, portada, idioma y capítulos** al importar.
 - Todas las exportaciones llevan el **título y el autor** en el nombre del archivo y en sus metadatos.
 
-**Demo pública (sin instalar nada):** https://jhonmaix23-stack.github.io/audiolibro/
+**Sitio público (GitHub Pages):** https://jhonmaix23-stack.github.io/audiolibro/
 
 ---
 
-## 1. Demo pública (GitHub Pages)
+## 1. Sitio público (GitHub Pages)
 
-La carpeta `docs/` contiene una **demo estática** lista para publicar con GitHub Pages. Incluye *La metamorfosis* de Franz Kafka ya narrada (7 capítulos, ~1 h 42 min) con la voz Dave:
+La carpeta `docs/` contiene el sitio estático **ReadFlow**, listo para publicar con GitHub Pages. Incluye *La metamorfosis* de Franz Kafka ya narrada (7 capítulos, ~1 h 42 min):
 
-- **Biblioteca real en el navegador**: pulsa **Subir libro** (o arrastra archivos) y añade tus propios **PDF, EPUB, TXT, MD o HTML** (hasta 220 MB por archivo). El texto extraído y el PDF original se guardan solo en tu navegador (IndexedDB), sin enviar nada a ningún servidor.
-- **Lector PDF con páginas reales** (estilo ReadFlow, con PDF.js): dibuja cada página en un lienzo, permite cambiar de página, hacer zoom, ajustar el brillo y avanzar de página automáticamente al terminar de leerla con la voz del dispositivo. Incluye marcadores por página, barra de progreso y modo concentración.
-- **Lector de texto para EPUB, TXT, MD y HTML**: lectura con SpeechSynthesis frase a frase, resaltado de la frase actual, velocidad, voz, tamaño de letra, salto de párrafo, marcadores y progreso persistente. La portada del PDF se genera automáticamente y el título/autor se detectan cuando el archivo los incluye (descartando autores basura de conversores).
-- **Apariencia y temas**: estética papel cálida con fuentes autoalojadas (Playfair Display, DM Sans y JetBrains Mono), 5 temas (**Claro**, **Sepia**, **Oscuro**, **Medianoche** y **Bosque**) elegibles en Ajustes o en el panel Aa del lector, y sincronizados con el libro de muestra.
-- Reproducción real por capítulos del libro de muestra, karaoke frase a frase y palabra a palabra, cambio de capítulo, velocidad, temporizador de sueño y marcadores con nota (se guardan en el navegador).
+- **Biblioteca real en el navegador**: pulsa **Subir libro** (o arrastra archivos) y añade tus propios **PDF, EPUB, TXT, MD o HTML**. El texto extraído y el PDF original se guardan solo en tu navegador (IndexedDB), sin enviar nada a ningún servidor.
+- **Lector PDF con páginas reales** (PDF.js): dibuja cada página en un lienzo, permite cambiar de página, hacer zoom, ajustar el brillo y avanzar de página automáticamente al terminar de leerla con la voz del dispositivo. Incluye marcadores por página, barra de progreso y modo concentración.
+- **Lector de texto para EPUB, TXT, MD y HTML**: lectura con la voz del dispositivo frase a frase, resaltado de la frase actual, velocidad, voz, tamaño de letra, salto de párrafo, marcadores y progreso persistente. La portada del PDF se genera automáticamente y el título/autor se detectan cuando el archivo los incluye.
+- **Apariencia y temas**: estética papel cálida con fuentes autoalojadas (Playfair Display, DM Sans, Lora y JetBrains Mono), 5 temas (**Claro**, **Sepia**, **Oscuro**, **Medianoche** y **Bosque**) elegibles en Ajustes o en el panel Aa del lector.
+- Reproducción real por capítulos del audiolibro incluido, karaoke frase a frase y palabra a palabra, cambio de capítulo, velocidad, temporizador de sueño y marcadores con nota (se guardan en el navegador).
 - Seis exportaciones ya generadas (M4B, MP3 ZIP, OPUS, SRT, VTT y JSON) que se descargan directamente desde el alojamiento estático.
 - PWA instalable: la interfaz y los datos ligeros quedan cacheados para abrirla sin conexión; el audio y las exportaciones se sirven desde la red.
-- Textos y avisos adaptados («Demo pública» y «Qué es esta demo» en Ajustes).
 
-**Qué no se puede hacer en la demo:** narrar con voces neuronales (Piper/Kokoro), exportar tus propios libros, editar capítulos o metadatos del libro de muestra, añadir reglas de pronunciación ni borrar o limpiar la caché. Todo eso está disponible en la versión local. Los libros subidos en la demo se leen con las voces que tenga instaladas tu navegador o sistema; si no aparece ninguna voz en español, instálala desde los ajustes de accesibilidad del dispositivo.
+**Qué no hace la versión web:** narrar con voces neuronales (Piper/Kokoro), exportar tus propios libros, editar capítulos o metadatos del libro incluido, añadir reglas de pronunciación ni borrar o limpiar la caché. Todo eso está disponible en la versión local. Los libros subidos en la web se leen con las voces que tenga instaladas tu navegador o sistema; si no aparece ninguna voz en español, instálala desde los ajustes de accesibilidad del dispositivo.
 
-> En la demo, los lectores de PDF y EPUB (PDF.js y JSZip) se descargan desde CDN la primera vez y quedan cacheados por el Service Worker para próximas importaciones sin conexión. Por eso la primera importación de un PDF/EPUB necesita conexión.
+> En la versión web, los lectores de PDF y EPUB (PDF.js y JSZip) se cargan desde archivos incluidos en `docs/static/vendor/` y quedan cacheados por el Service Worker.
 
 ### Cómo se publica
 
 1. Sube el repositorio a GitHub (público).
 2. En **Settings → Pages**, elige **Deploy from a branch**, rama `main` y carpeta `/docs`.
-3. La demo queda en `https://<usuario>.github.io/<repositorio>/`.
+3. El sitio queda en `https://<usuario>.github.io/<repositorio>/`.
 
-El archivo `docs/.nojekyll` evita que Pages procese la carpeta con Jekyll. La demo ocupa ~205 MB (audio por capítulos y exportaciones); GitHub acepta archivos de hasta 100 MB y Pages hasta 1 GB.
+El archivo `docs/.nojekyll` evita que Pages procese la carpeta con Jekyll.
 
 ### Cómo se regenera
 
-La demo se construye a partir de la biblioteca local (base de datos, texto y audio ya generados). Con el libro elegido en `data/`:
+El sitio se construye a partir de la biblioteca local (base de datos, texto y audio ya generados). Con el libro elegido en `data/`:
 
 ```bash
 # Genera docs/ (síntesis de la vista previa y exportaciones incluidas)
-.venv/bin/python scripts/build_demo.py \
+.venv/bin/python scripts/build_site.py \
   --site-url https://usuario.github.io/audiolibro/ \
   --repo-url https://github.com/usuario/audiolibro
 
-# Reconstrucción rápida (~0,2 s) reutilizando exportaciones y vista previa ya creadas
-.venv/bin/python scripts/build_demo.py \
+# Reconstrucción rápida reutilizando exportaciones y vista previa ya creadas
+.venv/bin/python scripts/build_site.py \
   --site-url https://usuario.github.io/audiolibro/ \
   --repo-url https://github.com/usuario/audiolibro \
-  --reuse-exports /ruta/a/out.{m4b,mp3,opus,srt,vtt,json} \
+  --reuse-exports /ruta/a/exports \
   --reuse-preview /ruta/preview.wav
 ```
 
-- `--site-url` añade las etiquetas Open Graph (vista previa al compartir el enlace) y `--repo-url` añade el enlace al repositorio en el modal de la demo.
+- `--site-url` añade las etiquetas Open Graph y `--repo-url` añade el enlace al repositorio en Ajustes/Acerca de.
 - `--book-id` y `--voice` permiten elegir otro libro o voz de la biblioteca local.
-- La demo es la propia interfaz de `web/` con rutas relativas más una capa de adaptación en `scripts/demo/`: `adapter.js` responde a las llamadas `/api/*` con los JSON de `docs/data/`, `ui.js` adapta textos y acciones, `reader.js` implementa la biblioteca, la importación en el navegador y los lectores (PDF con páginas reales y texto con voz del dispositivo), `sw.js` es el Service Worker estático (caché `audiolibro-demo-v4`), `demo.css` añade los temas y estilos propios, y `fonts/` contiene las fuentes woff2 autoalojadas que se copian a `docs/static/fonts/`.
+- La fuente del sitio está en `scripts/site/` (`index.html`, `static/css/site.css`, `static/js/core.js`, `library.js`, `reader.js`, `app.js`, `sw.js`, `manifest.webmanifest`, fuentes e iconos). `scripts/build_site.py` copia esa interfaz a `docs/`, inyecta los metadatos del libro y genera `docs/data/` + exportaciones.
+
+Claves de datos del navegador (localStorage): `al_web_theme_v1`, `al_web_prefs_v1`, `al_web_progress_v1`, `al_web_last_v1`, `al_web_marks_v1`, `al_sample_progress_v1`, `al_sample_marks_v1`, `al_sample_prefs_v1`. La biblioteca subida se guarda en IndexedDB (`audiolibro-web`).
 
 ---
 
@@ -118,9 +119,6 @@ Los modelos de Piper se descargan del proyecto oficial de voces de Piper (`rhass
 
 - En **Voces** puedes escuchar una vista previa y elegir la voz predeterminada.
 - Cada libro recuerda su propia voz (menú **··· → Cambiar voz**). El audio de cada voz se guarda por separado en `data/audio/<libro>/<voz>/`, así que puedes volver a una voz anterior sin regenerar nada.
-- Piper tarda aproximadamente 1–2 minutos por cada 10 minutos de audio en un equipo de escritorio; Kokoro es bastante más lento. El resto del libro se puede leer mientras se genera.
-
----
 
 ## 4. Usarla en laptop, Android e iOS
 
@@ -136,7 +134,7 @@ Notas importantes:
 - El móvil debe estar en la **misma red local** que el equipo que ejecuta el servidor. Si no carga, permite el puerto en el cortafuegos: `sudo ufw allow 8787/tcp`.
 - No expongas este servidor directamente a Internet. Si quieres escuchar fuera de casa, usa una VPN personal (por ejemplo WireGuard o Tailscale).
 - En iPhone, si no se oye el audio, comprueba que el interruptor de silencio no esté activado y que el volumen multimedia esté subido.
-- La demo pública de GitHub Pages se abre por HTTPS en cualquier móvil sin instalar nada; allí el audio se transmite desde el alojamiento estático y no requiere servidor propio.
+- El sitio público de GitHub Pages se abre por HTTPS en cualquier móvil sin instalar nada; el audiolibro incluido se transmite desde el alojamiento estático y no requiere servidor propio. También puedes subir tus propios libros para leerlos allí con la voz del dispositivo.
 
 ---
 
@@ -236,29 +234,17 @@ audiolibro/
 │   ├── textutil.py         Frases, tokens, limpieza y pronunciación
 │   ├── db.py               SQLite
 │   └── config.py           Rutas y parámetros
-├── web/                    Frontend sin build (HTML/CSS/JS vanilla) + PWA
+├── web/                    Frontend local sin build (HTML/CSS/JS vanilla) + PWA
 │   ├── index.html, styles.css, manifest.webmanifest, sw.js
 │   ├── icons/              Iconos PWA
 │   └── js/                 util · player · library · book · modals · misc · boot
 ├── scripts/
-│   ├── build_demo.py       Genera la demo estática en docs/
-│   └── demo/               Adaptador, UI, lector, Service Worker y estilos de la demo
-├── docs/                   Demo pública generada (lista para GitHub Pages)
-├── models/                 Modelos de voz (no versionados; piper/, kokoro/)
-└── data/                   Base de datos, libros, audio, caché y exportaciones (no versionado)
+│   ├── build_site.py       Genera el sitio estático ReadFlow en docs/
+│   └── site/               Fuente del sitio (HTML, CSS, JS, SW, fuentes, iconos, vendor)
+├── docs/                   Sitio público ReadFlow para GitHub Pages (salida generada)
+├── models/                 Modelos de voz Piper/Kokoro (no versionados)
+└── data/                   (se crea al usar) biblioteca, audio y cachés
 ```
-
-### Notas técnicas
-
-- Backend: FastAPI + uvicorn + SQLite; `ffmpeg`/`ffprobe` para audio y etiquetas; PyMuPDF, ebooklib, BeautifulSoup y python-docx para importar.
-- Cada capítulo se guarda como AAC mono 24 kHz 64 kbps en `data/audio/<book_id>/<voz>/ch_XXXX.m4a`, con los tiempos por frase y palabra en SQLite.
-- Frontend sin paso de compilación: scripts clásicos con `defer` (`util.js` → `player.js` → `library.js` → `book.js` → `modals.js` → `misc.js` → `boot.js`).
-- El Service Worker local cachea el shell de la interfaz (no la API ni el audio) solo en localhost/HTTPS; al cambiar estáticos se sube `CACHE_NAME` en `web/sw.js`.
-- En la demo de `docs/`, el Service Worker (`scripts/demo/sw.js`, caché `audiolibro-demo-v4`) usa rutas relativas, cachea el shell, las fuentes, los JSON ligeros y los lectores de PDF/EPUB (PDF.js y JSZip), y deja el audio y las exportaciones grandes directamente a la red. Los libros subidos (texto, páginas y PDF original) y su progreso viven en IndexedDB (`audiolibro-web`, versión 2)/`localStorage` del navegador.
-- Los capítulos y el audio de cada voz se almacenan por separado; las exportaciones se crean en una carpeta temporal dentro de `data/exports/` y se borran tras la descarga.
-
----
-
 ## 10. Solución de problemas
 
 | Problema | Solución |
@@ -270,14 +256,14 @@ audiolibro/
 | Error al exportar (409) | Falta audio de algún capítulo con la voz seleccionada: genera los restantes y reinténtalo. |
 | Un PDF no muestra texto | Es un PDF escaneado sin capa de texto; la app no incluye OCR. |
 | Una palabra se pronuncia mal | Añádela al diccionario del libro (**··· → Diccionario de pronunciación**) o a las reglas globales (**Ajustes**), y regenera el audio. |
-| La app instalada muestra una versión antigua | Recarga forzada o vuelve a abrirla; si has tocado el código, sube `CACHE_NAME` en `web/sw.js` (y en `scripts/demo/sw.js` para la demo). |
+| La app instalada muestra una versión antigua | Recarga forzada o vuelve a abrirla; si has tocado el código, sube `CACHE_NAME` en `web/sw.js` (y en `scripts/site/sw.js` / `docs/sw.js` para el sitio público). |
 | Kokoro tarda mucho | Es normal en CPU; usa Piper (Dave/Claude/Daniela) para mayor velocidad. |
-| La demo de Pages no genera audio ni exporta mis libros | La demo es estática: solo narra con voz neuronal y exporta el libro de muestra. Tus PDF/EPUB/TXT se leen con la voz del navegador. Para narrar tus propios audiolibros usa la versión local. |
-| La demo no lee en voz alta | El navegador no tiene voces instaladas o el sistema bloqueó la síntesis. Prueba con Chrome, Edge o Safari actualizados; en Android/iOS instala una voz en español en los ajustes de accesibilidad. |
-| Un PDF o EPUB no se abre en la demo | Comprueba la conexión (PDF.js/JSZip se descargan de CDN la primera vez) y que el archivo no tenga DRM ni sea un PDF escaneado sin texto. |
+| El sitio de Pages no genera audio ni exporta mis libros | Es estático: solo narra con voz neuronal y exporta el libro incluido. Tus PDF/EPUB/TXT se leen con la voz del navegador. Para narrar tus propios audiolibros usa la versión local. |
+| El sitio web no lee en voz alta | El navegador no tiene voces instaladas o el sistema bloqueó la síntesis. Prueba con Chrome, Edge o Safari actualizados; en Android/iOS instala una voz en español en los ajustes de accesibilidad. |
+| Un PDF o EPUB no se abre en la web | Comprueba que el archivo no tenga DRM ni contraseña. Los componentes de lectura (PDF.js/JSZip) van incluidos en el propio sitio. |
 
 ---
 
 ## 11. Privacidad y uso responsable
 
-En la versión local, los libros, el texto, las portadas, el audio y los ajustes se guardan únicamente en tu equipo. La aplicación no tiene cuentas, telemetría ni conexiones a servicios externos. En la demo pública, tu progreso, marcadores, preferencias y los libros que subas (texto, portada y PDF original) se guardan solo en el navegador (IndexedDB y almacenamiento local); los lectores de PDF/EPUB se piden a CDN la primera vez. Úsala solo con libros propios, de dominio público o sin DRM.
+En la versión local, los libros, el texto, las portadas, el audio y los ajustes se guardan únicamente en tu equipo. La aplicación no tiene cuentas, telemetría ni conexiones a servicios externos. En el sitio público, tu progreso, marcadores, preferencias y los libros que subas (texto, portada y PDF original) se guardan solo en el navegador (IndexedDB y almacenamiento local); los lectores de PDF/EPUB se piden a CDN la primera vez. Úsala solo con libros propios, de dominio público o sin DRM.

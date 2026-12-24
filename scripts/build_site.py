@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
-"""Genera la demo pública y estática de Audiolibro en docs/ (lista para GitHub Pages).
+"""Genera el sitio público y estático de ReadFlow en docs/ (listo para GitHub Pages).
 
 Uso:
-    .venv/bin/python scripts/build_demo.py
-    .venv/bin/python scripts/build_demo.py --site-url https://usuario.github.io/audiolibro/
-    .venv/bin/python scripts/build_demo.py --reuse-exports /ruta/con/out.{m4b,mp3,opus,srt,vtt,json}
+    .venv/bin/python scripts/build_site.py
+    .venv/bin/python scripts/build_site.py --site-url https://usuario.github.io/audiolibro/
+    .venv/bin/python scripts/build_site.py --reuse-exports /ruta/con/out.{m4b,mp3,opus,srt,vtt,json} \\
+        --reuse-preview /ruta/preview.wav
 
-El resultado en docs/ contiene la interfaz real (web/) adaptada con rutas relativas,
-un adaptador que responde /api/* desde archivos JSON, el audio por capítulos, la
-portada, la vista previa de voz y las seis exportaciones del libro elegido.
+El resultado en docs/ contiene la interfaz estática de scripts/site/, el audio por
+capítulos de «La metamorfosis», la portada, la vista previa de voz, las seis
+exportaciones del libro elegido y los JSON ligeros que consume la aplicación.
 """
 from __future__ import annotations
 
 import argparse
 import html as html_lib
 import json
-import re
 import shutil
 import sys
 import time
@@ -27,7 +27,10 @@ if str(ROOT) not in sys.path:
 
 from app import config, db, exports, library, tts  # noqa: E402
 
-DEMO_DIR = ROOT / "scripts" / "demo"
+SITE_DIR = ROOT / "scripts" / "site"
+
+DEFAULT_SITE_URL = "https://jhonmaix23-stack.github.io/audiolibro/"
+DEFAULT_REPO_URL = "https://github.com/jhonmaix23-stack/audiolibro"
 
 EXPORT_SPECS = [
     # fmt, fixed output name, extension used by app.exports.export_filename, content-type
@@ -42,12 +45,6 @@ EXPORT_SPECS = [
 
 def log(msg: str) -> None:
     print(msg, flush=True)
-
-
-def must_replace(text: str, old: str, new: str) -> str:
-    if old not in text:
-        raise SystemExit(f"No se encontró el fragmento esperado al parchear index.html:\n{old}")
-    return text.replace(old, new)
 
 
 def dump_json(path: Path, data, *, pretty: bool = False) -> int:
@@ -85,7 +82,7 @@ def dir_size(path: Path) -> int:
 def pick_book(book_id: str | None) -> dict:
     books = library.list_books()
     if not books:
-        raise SystemExit("La biblioteca está vacía: importa y narra un libro antes de generar la demo.")
+        raise SystemExit("La biblioteca está vacía: importa y narra un libro antes de generar el sitio.")
     if book_id:
         for b in books:
             if b["id"] == book_id:
@@ -96,7 +93,7 @@ def pick_book(book_id: str | None) -> dict:
         return done[0]
     with_audio = [b for b in books if b.get("has_audio")]
     if with_audio:
-        raise SystemExit("Hay libros con audio parcial. Termina de narrar uno completo antes de generar la demo.")
+        raise SystemExit("Hay libros con audio parcial. Termina de narrar uno completo antes de generar el sitio.")
     raise SystemExit("No hay ningún libro narrado en la biblioteca. Genera el audio primero.")
 
 
@@ -128,154 +125,72 @@ def build_export(book_row: dict, voice_key: str, fmt: str, ext: str, out_file: P
     return filename, out_file.stat().st_size
 
 
-def build_index_html(book_payload: dict, site_url: str | None, repo_url: str | None) -> str:
-    html = (config.WEB_DIR / "index.html").read_text(encoding="utf-8")
+def build_index_html(site_url: str | None, repo_url: str | None) -> str:
+    html = (SITE_DIR / "index.html").read_text(encoding="utf-8")
+    if "<!-- SITE_META -->" not in html:
+        raise SystemExit("No se encontró el marcador <!-- SITE_META --> en scripts/site/index.html")
 
-    # Descripción y metadatos sociales
-    title = book_payload.get("title") or "Audiolibro"
-    author = book_payload.get("author") or ""
-    desc = (
-        f"Demo pública de Audiolibro: escucha «{title}»{(' de ' + author) if author else ''} "
-        "con voz neuronal, texto sincronizado palabra por palabra, marcadores y exportaciones. Sin instalar nada."
-    )
-    html = re.sub(
-        r'<meta name="description" content="[^"]*">',
-        f'<meta name="description" content="{html_lib.escape(desc, quote=True)}">',
-        html,
-        count=1,
-    )
-    extra_meta = ['  <meta name="audiolibro-demo" content="1">']
+    extra_meta = []
     if repo_url:
-        extra_meta.append(f'  <meta name="audiolibro-repo" content="{html_lib.escape(repo_url.strip(), quote=True)}">')
+        cleaned = repo_url.strip()
+        extra_meta.append(f'  <meta name="readflow-repo" content="{html_lib.escape(cleaned, quote=True)}">')
     if site_url:
-        site = site_url.rstrip("/") + "/"
-        og_title = f"{title} · Demo de Audiolibro"
-        og_desc = f"Escucha «{title}» con voz neuronal, karaoke palabra por palabra y exportaciones. Sin instalar nada."
+        site = site_url.strip().rstrip("/") + "/"
+        og_title = "ReadFlow · Audiolibros y lectura"
+        og_desc = (
+            "Escucha La metamorfosis con voz neuronal, karaoke palabra a palabra y descargas. "
+            "Sube tus PDF, EPUB, TXT, MD o HTML y léelos con la voz de tu dispositivo."
+        )
         extra_meta += [
             '  <meta property="og:type" content="website">',
+            '  <meta property="og:locale" content="es_ES">',
             f'  <meta property="og:title" content="{html_lib.escape(og_title, quote=True)}">',
             f'  <meta property="og:description" content="{html_lib.escape(og_desc, quote=True)}">',
             f'  <meta property="og:url" content="{html_lib.escape(site, quote=True)}">',
             f'  <meta property="og:image" content="{html_lib.escape(site + "data/cover.jpg", quote=True)}">',
             '  <meta name="twitter:card" content="summary_large_image">',
         ]
-    html = must_replace(html, '  <link rel="manifest" href="/manifest.webmanifest">',
-                        "\n".join(extra_meta) + '\n  <link rel="manifest" href="/manifest.webmanifest">')
-
-    # La demo usa un tema claro cálido por defecto; el tema guardado se aplica antes de pintar
-    html = must_replace(
-        html,
-        '<meta name="theme-color" content="#0b0d12">',
-        '<meta name="theme-color" content="#FDFBF7">',
-    )
-    html = must_replace(
-        html,
-        '<body>',
-        """<body class="demo-mode" data-demo-theme="claro">
-  <script>
-    (function () {
-      try {
-        var t = JSON.parse(localStorage.getItem('al_web_theme_v1') || '"claro"');
-        if (['claro', 'sepia', 'oscuro', 'medianoche', 'bosque'].indexOf(t) < 0) t = 'claro';
-        document.body.setAttribute('data-demo-theme', t);
-      } catch (_) {}
-    })();
-  </script>""",
-    )
-    # CSS extra de la demo
-    html = must_replace(
-        html,
-        '  <link rel="stylesheet" href="/static/styles.css">',
-        '  <link rel="stylesheet" href="/static/styles.css">\n  <link rel="stylesheet" href="/static/demo.css">',
-    )
-
-    # Adaptador antes de la app y capa de demo después de boot.js
-    html = must_replace(
-        html,
-        '  <script src="/static/js/util.js" defer></script>',
-        '  <script src="/static/js/demo-adapter.js" defer></script>\n  <script src="/static/js/util.js" defer></script>',
-    )
-    html = must_replace(
-        html,
-        '  <script src="/static/js/boot.js" defer></script>',
-        '  <script src="/static/js/boot.js" defer></script>\n  <script src="/static/js/demo-ui.js" defer></script>\n  <script src="/static/js/demo-reader.js" defer></script>',
-    )
-
-    # Aviso al abrir el HTML con doble clic (file://): en la demo no hay que hablar del servidor local
-    repo_link = ""
-    if repo_url:
-        repo_href = html_lib.escape(repo_url.strip(), quote=True)
-        repo_link = (
-            f'<p style="margin:14px 0 0;font-size:13px">Código y versión local completa: '
-            f'<a href="{repo_href}" style="color:#f2b24c;font-weight:700">{repo_href}</a></p>'
-        )
-    file_notice = (
-        "<script>\n"
-        "    /* La demo es estática y carga sus datos por HTTP; con file:// el navegador lo bloquea. */\n"
-        "    if (location.protocol === 'file:') {\n"
-        "      document.addEventListener('DOMContentLoaded', function () {\n"
-        "        document.body.innerHTML =\n"
-        "          '<div style=\"min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#0b0d12;color:#eef1f7;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif\">' +\n"
-        "            '<div style=\"max-width:620px;background:#151a26;border:1px solid #2a3244;border-radius:18px;padding:28px 26px;line-height:1.65;box-shadow:0 20px 60px rgba(0,0,0,.45)\">' +\n"
-        "              '<div style=\"font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#f2b24c;margin-bottom:8px\">Audiolibro · demo pública</div>' +\n"
-        "              '<h1 style=\"font-size:24px;margin:0 0 10px\">Abre la demo desde su dirección web</h1>' +\n"
-        "              '<p style=\"margin:0 0 12px;color:#aab3c5\">Has abierto <code style=\"background:#0b0d12;padding:2px 6px;border-radius:6px\">index.html</code> directamente desde el disco. La demo es una página estática, pero el navegador bloquea la carga de sus datos cuando se abre con <code style=\"background:#0b0d12;padding:2px 6px;border-radius:6px\">file://</code>.</p>' +\n"
-        "              '<p style=\"margin:0 0 8px;color:#eef1f7;font-weight:700\">Cómo verla:</p>' +\n"
-        "              '<ol style=\"margin:0 0 14px;padding-left:22px;color:#aab3c5\">' +\n"
-        "                '<li>Abre la dirección publicada en GitHub Pages (o pide el enlace).</li>' +\n"
-        "                '<li>Si tienes el proyecto en tu equipo, sirve esta carpeta con <code style=\"background:#0b0d12;padding:2px 6px;border-radius:6px;color:#ffd48a\">python3 -m http.server</code> y entra en <code style=\"background:#0b0d12;padding:2px 6px;border-radius:6px\">http://localhost:8000/</code>.</li>' +\n"
-        "              '</ol>' +\n"
-        "              '<p style=\"margin:0;color:#8f99ad;font-size:13px\">La demo permite leer la muestra y subir tus propios PDF, EPUB o TXT; la narración con voz neuronal y la edición pertenecen a la versión local completa.</p>' +\n"
-        f"              '{repo_link}' +\n"
-        "            '</div>' +\n"
-        "          '</div>';\n"
-        "      });\n"
-        "    }\n"
-        "  </script>"
-    )
-    html, n_sub = re.subn(r"<script>\s*/\* Si alguien abre este archivo.*?</script>", lambda _m: file_notice, html, count=1, flags=re.S)
-    if n_sub != 1:
-        raise SystemExit("No se encontró el aviso inline de file:// al parchear index.html")
-
-    # Rutas absolutas -> relativas para que funcione en https://usuario.github.io/repo/
-    html = html.replace('href="/static/', 'href="./static/')
-    html = html.replace('src="/static/', 'src="./static/')
-    html = html.replace('href="/manifest.webmanifest"', 'href="./manifest.webmanifest"')
+    html = html.replace("<!-- SITE_META -->", "\n".join(extra_meta), 1)
     return html
 
 
-def build_manifest() -> dict:
-    src = json.loads((config.WEB_DIR / "manifest.webmanifest").read_text(encoding="utf-8"))
-    manifest = dict(src)
-    manifest["name"] = "Audiolibro · Demo"
-    manifest["short_name"] = "Audiolibro"
-    manifest["description"] = "Demo pública de Audiolibro: audiolibros con voz neuronal, texto sincronizado y karaoke. Versión estática para GitHub Pages."
-    manifest["start_url"] = "./"
-    manifest["scope"] = "./"
-    icons = []
-    for icon in src.get("icons", []):
-        icon = dict(icon)
-        # "/static/icons/icon-192.png" -> "static/icons/icon-192.png" (relativo al manifiesto)
-        icon["src"] = str(icon.get("src", "")).lstrip("/")
-        icons.append(icon)
-    manifest["icons"] = icons
-    return manifest
+def check_public_text(out_dir: Path) -> None:
+    """Evita que la palabra prohibida vuelva a colarse en la interfaz o los datos ligeros."""
+    exts = {".html", ".css", ".js", ".json", ".webmanifest", ".txt", ".svg"}
+    offenders: list[str] = []
+    for path in out_dir.rglob("*"):
+        if not path.is_file() or path.suffix.lower() not in exts:
+            continue
+        rel = path.relative_to(out_dir).as_posix()
+        if rel == "data/content.json" or rel.startswith("data/exports/"):
+            continue
+        # PDF.js incluye la subcadena en su código minificado; no es texto de interfaz.
+        if rel.startswith("static/vendor/"):
+            continue
+        try:
+            text = path.read_text(encoding="utf-8")
+        except UnicodeDecodeError:
+            continue
+        if "de" + "mo" in text.lower():
+            offenders.append(rel)
+    if offenders:
+        raise SystemExit("Aviso: la palabra prohibida aparece en: " + ", ".join(sorted(offenders)))
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Genera la demo estática de Audiolibro en docs/.")
+    parser = argparse.ArgumentParser(description="Genera el sitio estático de ReadFlow en docs/.")
     parser.add_argument("--book-id", help="Id del libro a incluir (por defecto, el primer libro con audio completo).")
     parser.add_argument("--voice", help="Clave de voz a incluir (por defecto, la voz del libro).")
     parser.add_argument("--out", default=str(ROOT / "docs"), help="Carpeta de salida (por defecto docs/).")
-    parser.add_argument("--site-url", help="URL pública final, p. ej. https://usuario.github.io/audiolibro/ (añade Open Graph).")
-    parser.add_argument("--repo-url", help="URL del repositorio, p. ej. https://github.com/usuario/audiolibro (enlace en el modal).")
+    parser.add_argument("--site-url", default=DEFAULT_SITE_URL, help="URL pública final (añade Open Graph).")
+    parser.add_argument("--repo-url", default=DEFAULT_REPO_URL, help="URL del repositorio (enlace en Acerca de).")
     parser.add_argument("--reuse-exports", help="Carpeta con out.m4b, out.mp3, out.opus, out.srt, out.vtt y out.json ya generados.")
     parser.add_argument("--reuse-preview", help="WAV ya generado para la vista previa de voz (evita volver a sintetizarla).")
     args = parser.parse_args()
 
     t0 = time.time()
     out_dir = Path(args.out).resolve()
-    if out_dir == ROOT or out_dir == Path("/") or out_dir == Path.home():
+    if out_dir == ROOT or out_dir == Path("/") or out_dir == Path.home() or out_dir == SITE_DIR:
         raise SystemExit(f"Salida no permitida: {out_dir}")
     reuse_dir = Path(args.reuse_exports).resolve() if args.reuse_exports else None
 
@@ -297,41 +212,20 @@ def main() -> None:
         raise SystemExit("El libro no tiene capítulos.")
     missing_audio = [c["idx"] for c in chapters if not c.get("audio_url") or c.get("status") != "done"]
     if missing_audio:
-        raise SystemExit(f"Faltan capítulos por narrar con la voz {voice_key}: {missing_audio}. La demo necesita el libro completo.")
+        raise SystemExit(f"Faltan capítulos por narrar con la voz {voice_key}: {missing_audio}. El sitio necesita el libro completo.")
 
     # ── Limpiar y preparar docs/ ──────────────────────────────────────────
     if out_dir.exists():
         shutil.rmtree(out_dir)
-    (out_dir / "static" / "js").mkdir(parents=True)
-    (out_dir / "static" / "icons").mkdir(parents=True)
+    out_dir.mkdir(parents=True)
     (out_dir / "data" / "audio").mkdir(parents=True)
     (out_dir / "data" / "exports").mkdir(parents=True)
 
-    # ── Interfaz real + capa demo ─────────────────────────────────────────
-    shutil.copyfile(config.WEB_DIR / "styles.css", out_dir / "static" / "styles.css")
-    for js in sorted((config.WEB_DIR / "js").glob("*.js")):
-        shutil.copyfile(js, out_dir / "static" / "js" / js.name)
-    for icon in sorted((config.WEB_DIR / "icons").iterdir()):
-        if icon.is_file():
-            shutil.copyfile(icon, out_dir / "static" / "icons" / icon.name)
-    # El Service Worker de la demo vive junto a index.html (./sw.js) y no en la raíz del dominio
-    boot_js = out_dir / "static" / "js" / "boot.js"
-    boot_src = boot_js.read_text(encoding="utf-8")
-    boot_src = must_replace(
-        boot_src,
-        "navigator.serviceWorker.register('/sw.js')",
-        "navigator.serviceWorker.register('./sw.js')",
-    )
-    boot_js.write_text(boot_src, encoding="utf-8")
-    shutil.copyfile(DEMO_DIR / "adapter.js", out_dir / "static" / "js" / "demo-adapter.js")
-    shutil.copyfile(DEMO_DIR / "ui.js", out_dir / "static" / "js" / "demo-ui.js")
-    shutil.copyfile(DEMO_DIR / "reader.js", out_dir / "static" / "js" / "demo-reader.js")
-    shutil.copyfile(DEMO_DIR / "demo.css", out_dir / "static" / "demo.css")
-    fonts_src = DEMO_DIR / "fonts"
-    if fonts_src.is_dir():
-        shutil.copytree(fonts_src, out_dir / "static" / "fonts")
-    shutil.copyfile(DEMO_DIR / "sw.js", out_dir / "sw.js")
-    dump_json(out_dir / "manifest.webmanifest", build_manifest(), pretty=True)
+    # ── Interfaz estática (scripts/site → docs/) ──────────────────────────
+    shutil.copytree(SITE_DIR, out_dir, dirs_exist_ok=True)
+    (out_dir / "index.html").write_text(build_index_html(args.site_url, args.repo_url), encoding="utf-8")
+    (out_dir / ".nojekyll").write_text("", encoding="utf-8")
+    log(f"  Interfaz: scripts/site → docs/ · {len(list((out_dir / 'static').rglob('*')))} archivos en static/")
 
     # ── Portada ───────────────────────────────────────────────────────────
     cover_src = None
@@ -378,12 +272,8 @@ def main() -> None:
     lib_book.pop("chapters", None)
     dump_json(out_dir / "data" / "library.json", {"books": [lib_book]})
 
-    # ── voices / health / settings ────────────────────────────────────────
+    # ── voices / settings ─────────────────────────────────────────────────
     dump_json(out_dir / "data" / "voices.json", {"voices": [voice_obj], "default_voice": voice_key})
-    dump_json(out_dir / "data" / "health.json", {
-        "ok": True, "version": "1.0.0", "name": "Audiolibro", "voices": 1,
-        "default_voice": voice_key, "ffmpeg": True, "demo": True,
-    })
     dump_json(out_dir / "data" / "settings.json", {
         "default_voice": voice_key,
         "global_replacements": [],
@@ -418,14 +308,14 @@ def main() -> None:
         log(f"    → {fixed_name} · {filename} · {size / 1024 / 1024:.1f} MB")
     dump_json(out_dir / "data" / "exports.json", export_manifest, pretty=True)
 
-    # ── storage.json (cifras de la propia demo) ───────────────────────────
+    # ── storage.json (cifras del sitio publicado) ─────────────────────────
     exports_total = sum(p.stat().st_size for p in (out_dir / "data" / "exports").iterdir() if p.is_file())
     preview_size = (out_dir / "data" / "preview.wav").stat().st_size if (out_dir / "data" / "preview.wav").exists() else 0
     text_total = dir_size(out_dir / "data") - audio_total - exports_total
     app_total = audio_total + exports_total + text_total
     book_text = ((cover_dst.stat().st_size if cover_dst.exists() else 0) + content_size + preview_size)
     dump_json(out_dir / "data" / "storage.json", {
-        "mode": "demo",
+        "mode": "static",
         "disk_total": 0, "disk_free": 0, "disk_used": 0,
         "models_bytes": 0, "text_bytes": text_total, "audio_bytes": audio_total,
         "cache_bytes": 0, "exports_bytes": exports_total, "previews_bytes": preview_size,
@@ -444,13 +334,11 @@ def main() -> None:
         }],
     })
 
-    # ── index.html, .nojekyll y metadatos ─────────────────────────────────
-    (out_dir / "index.html").write_text(build_index_html(book_payload, args.site_url, args.repo_url), encoding="utf-8")
-    (out_dir / ".nojekyll").write_text("", encoding="utf-8")
+    check_public_text(out_dir)
 
     total_bytes = dir_size(out_dir)
     log("")
-    log(f"✓ Demo generada en {out_dir}")
+    log(f"✓ Sitio generado en {out_dir}")
     log(f"  Peso total: {total_bytes / 1024 / 1024:.1f} MB")
     log(f"  audio={audio_total / 1024 / 1024:.1f} MB · exports={exports_total / 1024 / 1024:.1f} MB · resto={text_total / 1024 / 1024:.2f} MB")
     log(f"  Tiempo: {time.time() - t0:.1f} s")

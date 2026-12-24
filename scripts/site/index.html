@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es" data-theme="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FDFBF7">
+  <title>ReadFlow · Audiolibros y lectura</title>
+  <meta name="description" content="ReadFlow: escucha La metamorfosis con voz neuronal y texto sincronizado, y sube tus PDF, EPUB, TXT, MD o HTML para leerlos con la voz de tu dispositivo. Gratis, privado y sin instalar nada.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="ReadFlow">
+  <meta name="format-detection" content="telephone=no">
+  <!-- SITE_META -->
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./static/icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="./static/icons/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./static/icons/icon-192.png">
+  <link rel="preload" href="./static/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./static/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./static/css/site.css">
+  <script>
+    /* Aplica el tema guardado antes de pintar para evitar destellos. */
+    (function () {
+      try {
+        var t = JSON.parse(localStorage.getItem('al_web_theme_v1') || '"claro"');
+        var ok = ['claro', 'sepia', 'oscuro', 'medianoche', 'bosque'];
+        if (ok.indexOf(t) < 0) t = 'claro';
+        document.documentElement.setAttribute('data-theme', t);
+        var colors = { claro: '#FDFBF7', sepia: '#F6EDDD', oscuro: '#12161F', medianoche: '#0B1120', bosque: '#0E1A14' };
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', colors[t]);
+      } catch (_) {}
+    })();
+  </script>
+</head>
+<body>
+  <script>
+    /* El sitio es estático y carga sus datos por HTTP; con file:// el navegador lo bloquea. */
+    if (location.protocol === 'file:') {
+      document.addEventListener('DOMContentLoaded', function () {
+        var repo = document.querySelector('meta[name="readflow-repo"]');
+        var repoUrl = repo ? repo.getAttribute('content') : '';
+        var link = repoUrl
+          ? '<p style="margin:16px 0 0;font-size:13px">Código del proyecto: <a href="' + repoUrl + '" style="color:#e2be86;font-weight:700;word-break:break-all">' + repoUrl + '</a></p>'
+          : '';
+        document.body.innerHTML =
+          '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#13221c;color:#f3efe6;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif">' +
+            '<div style="max-width:600px;background:#1b2c25;border:1px solid #33473f;border-radius:20px;padding:28px 26px;line-height:1.65;box-shadow:0 24px 60px rgba(0,0,0,.45)">' +
+              '<div style="font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#d9b67c;margin-bottom:10px">ReadFlow · Audiolibros y lectura</div>' +
+              '<h1 style="font-family:Georgia,serif;font-size:26px;margin:0 0 12px;color:#fbf7ef">Abre ReadFlow desde su dirección web</h1>' +
+              '<p style="margin:0 0 12px;color:#c2cdc7">Has abierto <code style="background:#13221c;padding:2px 6px;border-radius:6px">index.html</code> directamente desde el disco. ReadFlow es un sitio estático, pero el navegador bloquea la carga de sus datos cuando se abre con <code style="background:#13221c;padding:2px 6px;border-radius:6px">file://</code>.</p>' +
+              '<p style="margin:0 0 6px;color:#fbf7ef;font-weight:700">Cómo verlo:</p>' +
+              '<ol style="margin:0 0 14px;padding-left:22px;color:#c2cdc7">' +
+                '<li>Abre la dirección publicada en GitHub Pages.</li>' +
+                '<li>Si tienes el proyecto en tu equipo, sirve esta carpeta con <code style="background:#13221c;padding:2px 6px;border-radius:6px;color:#ffd48a">python3 -m http.server</code> y entra en <code style="background:#13221c;padding:2px 6px;border-radius:6px">http://localhost:8000/</code>.</li>' +
+              '</ol>' +
+              '<p style="margin:0;color:#a7b6af;font-size:13px">La muestra «La metamorfosis» viene narrada con voz neuronal; tus propios PDF, EPUB, TXT, MD o HTML se leen con la voz de tu dispositivo.</p>' +
+              link +
+            '</div>' +
+          '</div>';
+      });
+    }
+  </script>
+  <noscript>
+    <div style="padding:32px;font-family:system-ui,sans-serif;text-align:center">
+      <h1>ReadFlow</h1>
+      <p>Activa JavaScript para escuchar La metamorfosis y leer tus libros.</p>
+    </div>
+  </noscript>
+
+  <div id="app" class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Navegación principal">
+      <div class="side-brand">
+        <div class="brand-tile" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 0 6.5 23H19v-5"/><path d="M8.5 7.5h6"/><path d="M8.5 11h4"/></svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">ReadFlow</div>
+          <div class="brand-tag">Audiolibros y lectura</div>
+        </div>
+        <button class="icon-btn side-close" type="button" data-close-drawer aria-label="Cerrar menú">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <button class="btn btn-gold side-upload" type="button" data-action="upload">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg>
+        <span>Subir libro</span>
+      </button>
+
+      <nav class="side-nav" aria-label="Secciones">
+        <button class="side-link" type="button" data-nav="home">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+          <span>Inicio</span>
+        </button>
+        <button class="side-link" type="button" data-nav="library">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Biblioteca</span>
+          <span class="side-count" id="sideCount"></span>
+        </button>
+        <button class="side-link" type="button" data-nav="stats">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16v-5"/><path d="M12 16V8"/><path d="M17 16v-8"/></svg>
+          <span>Estadísticas</span>
+        </button>
+        <button class="side-link" type="button" data-nav="marks">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span>Marcadores</span>
+          <span class="side-count" id="sideMarksCount"></span>
+        </button>
+        <button class="side-link" type="button" data-nav="settings">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10"/><path d="M18 6h2"/><circle cx="16" cy="6" r="2"/><path d="M4 12h4"/><path d="M12 12h8"/><circle cx="10" cy="12" r="2"/><path d="M4 18h12"/><path d="M20 18h0"/><circle cx="18" cy="18" r="2"/></svg>
+          <span>Ajustes</span>
+        </button>
+      </nav>
+
+      <div class="side-foot">
+        <div class="side-card" id="sideNow"></div>
+        <p class="side-note">Sin cuentas ni servidores. Tus libros se quedan en este navegador.</p>
+      </div>
+    </aside>
+
+    <div class="main" id="main">
+      <header class="topbar">
+        <div class="topbar-inner">
+          <button class="icon-btn topbar-menu" type="button" data-action="menu" aria-label="Abrir menú">
+            <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+          <h1 class="topbar-title" id="topbarTitle">Inicio</h1>
+          <div class="topbar-actions">
+            <span class="offline-pill hidden" id="offlinePill" role="status">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 2l20 20"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M5 12.9a10 10 0 0 1 5.2-2.7"/><path d="M12 5a14 14 0 0 1 9.4 3.6"/><path d="M2.6 8.6A14 14 0 0 1 7 6.3"/><circle cx="12" cy="20" r=".6" fill="currentColor"/></svg>
+              Sin conexión
+            </span>
+            <button class="icon-btn topbar-install" type="button" data-install aria-label="Instalar aplicación" title="Instalar aplicación">
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main class="view" id="view" tabindex="-1">
+        <div class="boot-loading">
+          <div class="spinner"></div>
+          <p>Cargando tu biblioteca…</p>
+        </div>
+      </main>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Navegación">
+      <button class="bnav-item" type="button" data-mnav="home">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></svg>
+        <span>Inicio</span>
+      </button>
+      <button class="bnav-item" type="button" data-mnav="book">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M9 7h7"/><path d="M9 11h5"/></svg>
+        <span>Libro</span>
+      </button>
+      <button class="bnav-item bnav-upload" type="button" data-mnav="upload">
+        <span class="bnav-upload-ic" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"/><path d="M5 12h14"/></svg>
+        </span>
+        <span>Subir</span>
+      </button>
+      <button class="bnav-item" type="button" data-mnav="settings">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10"/><path d="M18 6h2"/><circle cx="16" cy="6" r="2"/><path d="M4 12h4"/><path d="M12 12h8"/><circle cx="10" cy="12" r="2"/><path d="M4 18h12"/><circle cx="18" cy="18" r="2"/></svg>
+        <span>Ajustes</span>
+      </button>
+    </nav>
+    <div class="drawer-backdrop" id="drawerBackdrop" data-close-drawer></div>
+  </div>
+
+  <!-- Lector a pantalla completa (se construye en static/js/reader.js) -->
+  <div id="readerRoot"></div>
+  <div id="modalRoot"></div>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+
+  <input type="file" id="fileInput" class="sr-only" multiple tabindex="-1" aria-hidden="true"
+         accept=".pdf,.epub,.txt,.md,.markdown,.html,.htm,.xhtml,application/pdf,application/epub+zip,text/plain,text/html">
+
+  <div id="importOverlay" class="import-overlay hidden" role="alertdialog" aria-modal="true" aria-label="Importando libro">
+    <div class="import-card">
+      <div class="spinner"></div>
+      <div class="import-body">
+        <div class="import-title" id="importTitle">Preparando el libro…</div>
+        <div class="import-status" id="importStatus">Esto puede tardar unos segundos.</div>
+        <div class="import-bar"><i id="importBar"></i></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="dropOverlay" class="drop-overlay hidden" aria-hidden="true">
+    <div class="drop-card">
+      <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5"/><path d="M12 3v12"/></svg>
+      <b>Suelta para añadir a tu biblioteca</b>
+      <span>PDF · EPUB · TXT · MD · HTML</span>
+    </div>
+  </div>
+
+  <script src="./static/js/core.js"></script>
+  <script src="./static/js/library.js"></script>
+  <script src="./static/js/reader.js"></script>
+  <script src="./static/js/app.js"></script>
+</body>
+</html>
