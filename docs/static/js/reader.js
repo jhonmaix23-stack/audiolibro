@@ -281,7 +281,8 @@
     if (!S.root) return;
     $$('#rd [data-for]', S.root).forEach((el) => {
       const list = (el.getAttribute('data-for') || '').split(/\s+/);
-      el.classList.toggle('hidden', !list.includes(mode));
+      const hideBuiltinDelete = el.matches('[data-rd-delete]') && !!(W && W.meta && W.meta.builtin);
+      el.classList.toggle('hidden', !list.includes(mode) || hideBuiltinDelete);
     });
     // El contenedor PDF lo controla el modo; el resto de [data-for] también.
     if (S.ui.scroll) S.ui.scroll.classList.toggle('hidden', mode === 'pdf');
@@ -1909,6 +1910,7 @@
     W.id = id; W.meta = meta; W.paras = paras; W.sentCache = new Map();
     W.playing = false; W.finished = false; W.token++; stopSpeech(); W.utter = null;
     W.fallbackText = (meta.kind === 'PDF' && !hasPdf);
+    syncModeVisibility(hasPdf ? 'pdf' : 'text');
     S.ui.title.textContent = meta.title || 'Libro';
     S.ui.sub.textContent = [meta.author || '', RF.kindLabel(meta.kind), fmtMinutes(RF.estMinutes(meta.chars))].filter(Boolean).join(' · ');
     document.title = `${meta.title || 'Libro'} · ReadFlow`;

@@ -302,7 +302,7 @@
         <div class="book-meta">${esc(metaLine)}</div>
         <div class="book-actions">
           <button class="btn btn-soft btn-sm" type="button" data-open-web="${esc(m.id)}">${icon('eye', 15)}<span>${bookActionText(m)}</span></button>
-          <button class="btn btn-ghost btn-sm book-del" type="button" data-delete-book="${esc(m.id)}" aria-label="Eliminar «${esc(m.title)}» de este navegador" title="Eliminar de este navegador">${icon('trash', 15)}<span>Eliminar</span></button>
+          ${m.builtin ? '' : `<button class="btn btn-ghost btn-sm book-del" type="button" data-delete-book="${esc(m.id)}" aria-label="Eliminar «${esc(m.title)}» de este navegador" title="Eliminar de este navegador">${icon('trash', 15)}<span>Eliminar</span></button>`}
         </div>
       </div>
     </article>`;
@@ -1170,6 +1170,12 @@
     });
 
     window.addEventListener('rf:reader-closed', () => {
+      renderCurrentView({ keepScroll: true });
+    });
+
+    window.addEventListener('rf:library', () => {
+      updateSideCounts();
+      updateSideNow();
       renderCurrentView({ keepScroll: true });
     });
 

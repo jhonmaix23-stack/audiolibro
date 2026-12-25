@@ -4,7 +4,7 @@
    sin conexión. El audio por capítulos y las exportaciones grandes van
    siempre a la red (y a la caché HTTP del navegador).
    ═══════════════════════════════════════════════════════════════════════ */
-const CACHE_NAME = 'readflow-v2';
+const CACHE_NAME = 'readflow-v3';
 
 const SHELL = [
   './',

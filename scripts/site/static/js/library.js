@@ -741,14 +741,72 @@
     return coverHtml({ title: meta.title, author: meta.author, cover: meta.cover, kind: meta.kind }, cls);
   }
 
+  /* ─────────────────────────── Libros predeterminados ─────────────────────────── */
+  const BUILTIN_BOOKS = [
+    { id: 'builtin-metamorfosis-pdf', title: 'La metamorfosis', author: 'Franz Kafka', kind: 'PDF', url: './static/books/la-metamorfosis.pdf', fileName: 'La metamorfosis.pdf' },
+    { id: 'builtin-lotr-1', title: 'El Señor de los Anillos I: La Comunidad del Anillo', author: 'J. R. R. Tolkien', kind: 'PDF', url: './static/books/lotr-1-la-comunidad-del-anillo.pdf', fileName: 'El señor de los anillos 1 La Comunidad del Anillo.pdf' },
+    { id: 'builtin-lotr-2', title: 'El Señor de los Anillos II: Las Dos Torres', author: 'J. R. R. Tolkien', kind: 'PDF', url: './static/books/lotr-2-las-dos-torres.pdf', fileName: 'El señor de los anillos 2 Las Dos Torres.pdf' },
+  ];
+
+  async function ensureBuiltins() {
+    const missing = BUILTIN_BOOKS.filter((b) => !metaCache.some((m) => m.id === b.id));
+    if (!missing.length) return [];
+    const added = [];
+    for (const book of missing) {
+      let lastErr = null;
+      for (let attempt = 0; attempt < 2; attempt++) {
+        try {
+          const res = await fetch(book.url, { cache: 'default' });
+          if (!res.ok) throw new Error(`HTTP ${res.status}`);
+          const blob = await res.blob();
+          const file = new File([blob], book.fileName, { type: 'application/pdf' });
+          const report = () => {};
+          const parsed = await parsePDF(file, report);
+          const meta = {
+            id: book.id,
+            title: book.title || parsed.title || titleFromFile(book.fileName),
+            author: book.author || parsed.author || '',
+            kind: 'PDF',
+            pages: parsed.pages.length,
+            chars: parsed.paragraphs.reduce((n, p) => n + p.length, 0),
+            size: file.size,
+            addedAt: Date.now(),
+            updatedAt: Date.now(),
+            cover: parsed.cover || '',
+            builtin: true,
+          };
+          await saveRecord(meta, parsed.paragraphs, parsed.pages, file);
+          if (!metaCache.some((m) => m.id === meta.id)) metaCache.push(meta);
+          added.push(meta);
+          lastErr = null;
+          break;
+        } catch (err) {
+          lastErr = err;
+        }
+      }
+      if (lastErr) console.warn('No se pudo cargar el libro predeterminado:', book.title, lastErr);
+    }
+    if (added.length) {
+      metaCache.sort((a, b) => (b.updatedAt || 0) - (a.updatedAt || 0));
+      try { window.dispatchEvent(new CustomEvent('rf:library')); } catch (_) {}
+    }
+    return added;
+  }
+
   /* ─────────────────────────── API pública ─────────────────────────── */
   RF.Library = {
     MAX_BYTES,
     SUPPORTED,
     init() {
       initFileInput();
-      return loadMetaCache();
+      return loadMetaCache().then((res) => {
+        ensureBuiltins().then(() => {
+          try { window.dispatchEvent(new CustomEvent('rf:library')); } catch (_) {}
+        }).catch(() => {});
+        return res;
+      });
     },
+    ensureBuiltins,
     metas() { return metaCache.slice(); },
     getMeta(id) { return metaCache.find((m) => m.id === id) || null; },
     loadRecord(id) { return loadTextRecord(id); },
@@ -760,6 +818,8 @@
     metaCoverHtml,
     splitSentences,
     async removeBook(id) {
+      const meta = metaCache.find((m) => m.id === id);
+      if (meta && meta.builtin) return false;
       await removeRecord(id);
       const marks = RF.store.webMarks();
       if (id in marks) { delete marks[id]; RF.store.saveWebMarks(marks); }
@@ -768,6 +828,7 @@
       const last = RF.store.last();
       if (last && last.type === 'web' && last.id === id) RF.store.setLast({ type: 'sample' });
       metaCache = metaCache.filter((m) => m.id !== id);
+      return true;
     },
   };
 })();
